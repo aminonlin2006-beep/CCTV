@@ -1,0 +1,156 @@
+[
+  {
+    "target": "subwinA_f535",
+    "model": "span_x4",
+    "infer_s": 0.536,
+    "out_shape": [
+      1040,
+      1040,
+      3
+    ],
+    "risk": "4x neural edge synthesis"
+  },
+  {
+    "target": "subwinA_f535",
+    "model": "real_esrgan_x2",
+    "infer_s": 2.904,
+    "out_shape": [
+      400,
+      400,
+      3
+    ],
+    "risk": "GAN texture smoothing/invention"
+  },
+  {
+    "target": "subwinA_f535",
+    "model": "gfpgan_1.4",
+    "infer_s": 3.441,
+    "out_shape": [
+      512,
+      512,
+      3
+    ],
+    "risk": "HIGH: StyleGAN face prior may hallucinate occluded eyes/skin/brow"
+  },
+  {
+    "target": "subwinA_f535",
+    "model": "codeformer_w0.5",
+    "infer_s": 8.517,
+    "out_shape": [
+      512,
+      512,
+      3
+    ],
+    "risk": "HIGH: Heavy codebook hallucination under occlusion"
+  },
+  {
+    "target": "subwinA_f535",
+    "model": "codeformer_w0.75",
+    "infer_s": 9.105,
+    "out_shape": [
+      512,
+      512,
+      3
+    ],
+    "risk": "MOD-HIGH: Blended codebook prior"
+  },
+  {
+    "target": "subwinA_f535",
+    "model": "codeformer_w0.9",
+    "infer_s": 5.023,
+    "out_shape": [
+      512,
+      512,
+      3
+    ],
+    "risk": "MODERATE: High-fidelity codebook prior"
+  },
+  {
+    "target": "subwinA_f535",
+    "model": "restoreformer_pp",
+    "infer_s": 9.027,
+    "out_shape": [
+      512,
+      512,
+      3
+    ],
+    "risk": "HIGH: Independent dictionary/transformer hallucination"
+  },
+  {
+    "target": "subwinB_f542",
+    "model": "span_x4",
+    "infer_s": 0.518,
+    "out_shape": [
+      1040,
+      1040,
+      3
+    ],
+    "risk": "4x neural edge synthesis"
+  },
+  {
+    "target": "subwinB_f542",
+    "model": "real_esrgan_x2",
+    "infer_s": 2.314,
+    "out_shape": [
+      400,
+      400,
+      3
+    ],
+    "risk": "GAN texture smoothing/invention"
+  },
+  {
+    "target": "subwinB_f542",
+    "model": "gfpgan_1.4",
+    "infer_s": 3.545,
+    "out_shape": [
+      512,
+      512,
+      3
+    ],
+    "risk": "HIGH: StyleGAN face prior may hallucinate occluded eyes/skin/brow"
+  },
+  {
+    "target": "subwinB_f542",
+    "model": "codeformer_w0.5",
+    "infer_s": 4.782,
+    "out_shape": [
+      512,
+      512,
+      3
+    ],
+    "risk": "HIGH: Heavy codebook hallucination under occlusion"
+  },
+  {
+    "target": "subwinB_f542",
+    "model": "codeformer_w0.75",
+    "infer_s": 4.932,
+    "out_shape": [
+      512,
+      512,
+      3
+    ],
+    "risk": "MOD-HIGH: Blended codebook prior"
+  },
+  {
+    "target": "subwinB_f542",
+    "model": "codeformer_w0.9",
+    "infer_s": 4.615,
+    "out_shape": [
+      512,
+      512,
+      3
+    ],
+    "risk": "MODERATE: High-fidelity codebook prior"
+  },
+  {
+    "target": "subwinB_f542",
+    "model": "restoreformer_pp",
+    "infer_s": 9.463,
+    "out_shape": [
+      512,
+      512,
+      3
+    ],
+    "risk": "HIGH: Independent dictionary/transformer hallucination"
+  }
+]

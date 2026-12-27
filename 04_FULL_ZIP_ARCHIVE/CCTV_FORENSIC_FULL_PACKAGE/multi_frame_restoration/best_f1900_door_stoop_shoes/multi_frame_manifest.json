@@ -1,0 +1,122 @@
+{
+  "roi": "best_f1900_door_stoop_shoes",
+  "box": [
+    1760,
+    420,
+    160,
+    220
+  ],
+  "total_input_frames": 15,
+  "accepted_frames": 15,
+  "rejected_frames": 0,
+  "single_frame_noise_sigma": 1.5424,
+  "median_noise_sigma": 1.4661,
+  "trimmed_mean_noise_sigma": 1.4192,
+  "frames": [
+    {
+      "frame_idx": 1900,
+      "dx": 0.0,
+      "dy": 0.0,
+      "ecc_corr": 1.0,
+      "accepted": true
+    },
+    {
+      "frame_idx": 1901,
+      "dx": -0.002,
+      "dy": -0.0025,
+      "ecc_corr": 0.9999,
+      "accepted": true
+    },
+    {
+      "frame_idx": 1902,
+      "dx": -0.0035,
+      "dy": -0.0015,
+      "ecc_corr": 0.99989,
+      "accepted": true
+    },
+    {
+      "frame_idx": 1903,
+      "dx": -0.0038,
+      "dy": -0.0032,
+      "ecc_corr": 0.99984,
+      "accepted": true
+    },
+    {
+      "frame_idx": 1904,
+      "dx": -0.0037,
+      "dy": -0.0018,
+      "ecc_corr": 0.99981,
+      "accepted": true
+    },
+    {
+      "frame_idx": 1905,
+      "dx": -0.003,
+      "dy": -0.0003,
+      "ecc_corr": 0.99977,
+      "accepted": true
+    },
+    {
+      "frame_idx": 1906,
+      "dx": -0.003,
+      "dy": -0.0009,
+      "ecc_corr": 0.99975,
+      "accepted": true
+    },
+    {
+      "frame_idx": 1907,
+      "dx": -0.003,
+      "dy": -0.001,
+      "ecc_corr": 0.99975,
+      "accepted": true
+    },
+    {
+      "frame_idx": 1908,
+      "dx": -0.0058,
+      "dy": -0.002,
+      "ecc_corr": 0.99969,
+      "accepted": true
+    },
+    {
+      "frame_idx": 1909,
+      "dx": -0.0055,
+      "dy": -0.0038,
+      "ecc_corr": 0.99967,
+      "accepted": true
+    },
+    {
+      "frame_idx": 1910,
+      "dx": -0.0055,
+      "dy": -0.0045,
+      "ecc_corr": 0.99968,
+      "accepted": true
+    },
+    {
+      "frame_idx": 1911,
+      "dx": -0.0068,
+      "dy": -0.0053,
+      "ecc_corr": 0.99962,
+      "accepted": true
+    },
+    {
+      "frame_idx": 1912,
+      "dx": -0.0067,
+      "dy": -0.0038,
+      "ecc_corr": 0.9996,
+      "accepted": true
+    },
+    {
+      "frame_idx": 1913,
+      "dx": -0.0064,
+      "dy": -0.0045,
+      "ecc_corr": 0.99953,
+      "accepted": true
+    },
+    {
+      "frame_idx": 1914,
+      "dx": -0.0055,
+      "dy": -0.0036,
+      "ecc_corr": 0.99956,
+      "accepted": true
+    }
+  ]
+}

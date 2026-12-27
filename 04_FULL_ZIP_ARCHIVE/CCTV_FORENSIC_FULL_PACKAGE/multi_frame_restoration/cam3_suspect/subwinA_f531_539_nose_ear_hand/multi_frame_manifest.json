@@ -1,0 +1,75 @@
+{
+  "tag": "subwinA_f531_539_nose_ear_hand",
+  "anchor_frame": 535,
+  "total_candidates": 9,
+  "accepted": 7,
+  "rejected": 2,
+  "noise_orig": 0.7012,
+  "noise_median": 0.7499,
+  "noise_tmean": 0.4543,
+  "frames": [
+    {
+      "frame_idx": 535,
+      "dx": 0.0,
+      "dy": 0.0,
+      "ecc_corr": 1.0,
+      "accepted": true
+    },
+    {
+      "frame_idx": 531,
+      "dx": -1.637,
+      "dy": 2.651,
+      "ecc_corr": 0.84864,
+      "accepted": true
+    },
+    {
+      "frame_idx": 532,
+      "dx": -0.248,
+      "dy": 2.561,
+      "ecc_corr": 0.85784,
+      "accepted": true
+    },
+    {
+      "frame_idx": 533,
+      "dx": -0.1,
+      "dy": 2.294,
+      "ecc_corr": 0.87219,
+      "accepted": true
+    },
+    {
+      "frame_idx": 534,
+      "dx": 3.531,
+      "dy": 2.545,
+      "ecc_corr": 0.91902,
+      "accepted": true
+    },
+    {
+      "frame_idx": 536,
+      "dx": -7.097,
+      "dy": -4.772,
+      "ecc_corr": 0.91071,
+      "accepted": true
+    },
+    {
+      "frame_idx": 537,
+      "dx": -2.484,
+      "dy": -2.961,
+      "ecc_corr": 0.80436,
+      "accepted": true
+    },
+    {
+      "frame_idx": 538,
+      "dx": -5.099,
+      "dy": -4.787,
+      "ecc_corr": 0.73446,
+      "accepted": false
+    },
+    {
+      "frame_idx": 539,
+      "dx": -4.945,
+      "dy": -7.138,
+      "ecc_corr": 0.63808,
+      "accepted": false
+    }
+  ]
+}

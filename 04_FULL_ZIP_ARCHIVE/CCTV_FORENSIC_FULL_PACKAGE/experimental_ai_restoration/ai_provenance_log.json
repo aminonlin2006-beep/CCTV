@@ -1,0 +1,184 @@
+[
+  {
+    "roi": "gate_alcove",
+    "model": "span_kendata_x4.onnx",
+    "input": "mf_median(f1900-f1914)",
+    "params": "scale=4",
+    "infer_s": 1.489,
+    "out_shape": [
+      1440,
+      1520,
+      3
+    ],
+    "risk": "Edge hallucination / texture synthesis at 4x"
+  },
+  {
+    "roi": "gate_alcove",
+    "model": "real_esrgan_x2.onnx",
+    "input": "mf_median(f1900-f1914) 240x226",
+    "params": "scale=2",
+    "infer_s": 2.943,
+    "out_shape": [
+      452,
+      480,
+      3
+    ],
+    "risk": "GAN sharpening/texture invention"
+  },
+  {
+    "roi": "door_stoop_shoes",
+    "model": "span_kendata_x4.onnx",
+    "input": "mf_median(f1900-f1914)",
+    "params": "scale=4",
+    "infer_s": 0.225,
+    "out_shape": [
+      880,
+      640,
+      3
+    ],
+    "risk": "Edge hallucination / texture synthesis at 4x"
+  },
+  {
+    "roi": "door_stoop_shoes",
+    "model": "real_esrgan_x2.onnx",
+    "input": "mf_median(f1900-f1914) 160x220",
+    "params": "scale=2",
+    "infer_s": 1.602,
+    "out_shape": [
+      440,
+      320,
+      3
+    ],
+    "risk": "GAN sharpening/texture invention"
+  },
+  {
+    "roi": "tree_camera",
+    "model": "span_kendata_x4.onnx",
+    "input": "mf_median(f1900-f1914)",
+    "params": "scale=4",
+    "infer_s": 0.151,
+    "out_shape": [
+      480,
+      480,
+      3
+    ],
+    "risk": "Edge hallucination / texture synthesis at 4x"
+  },
+  {
+    "roi": "tree_camera",
+    "model": "real_esrgan_x2.onnx",
+    "input": "mf_median(f1900-f1914) 120x120",
+    "params": "scale=2",
+    "infer_s": 0.756,
+    "out_shape": [
+      240,
+      240,
+      3
+    ],
+    "risk": "GAN sharpening/texture invention"
+  },
+  {
+    "roi": "left_yard_chairs",
+    "model": "span_kendata_x4.onnx",
+    "input": "mf_median(f1900-f1914)",
+    "params": "scale=4",
+    "infer_s": 0.553,
+    "out_shape": [
+      1120,
+      1040,
+      3
+    ],
+    "risk": "Edge hallucination / texture synthesis at 4x"
+  },
+  {
+    "roi": "left_yard_chairs",
+    "model": "real_esrgan_x2.onnx",
+    "input": "mf_median(f1900-f1914) 222x240",
+    "params": "scale=2",
+    "infer_s": 2.275,
+    "out_shape": [
+      480,
+      444,
+      3
+    ],
+    "risk": "GAN sharpening/texture invention"
+  },
+  {
+    "roi": "gate_yunet_fp",
+    "model": "span_kendata_x4.onnx",
+    "input": "mf_median(f1900-f1914)",
+    "params": "scale=4",
+    "infer_s": 0.179,
+    "out_shape": [
+      640,
+      640,
+      3
+    ],
+    "risk": "Edge hallucination / texture synthesis at 4x"
+  },
+  {
+    "roi": "gate_yunet_fp",
+    "model": "real_esrgan_x2.onnx",
+    "input": "mf_median(f1900-f1914) 160x160",
+    "params": "scale=2",
+    "infer_s": 1.155,
+    "out_shape": [
+      320,
+      320,
+      3
+    ],
+    "risk": "GAN sharpening/texture invention"
+  },
+  {
+    "roi": "gate_yunet_fp",
+    "model": "gfpgan_1.4",
+    "input": "mf_median(f1900-f1914) gate_yunet_fp (non-face FP test)",
+    "params": "512x512 RGB [-1,1]",
+    "infer_s": 2.951,
+    "out_shape": [
+      512,
+      512,
+      3
+    ],
+    "risk": "SEVERE: Generative face prior hallucinates human facial features on metal gate bars!"
+  },
+  {
+    "roi": "gate_yunet_fp",
+    "model": "codeformer_w0.5",
+    "input": "mf_median(f1900-f1914) gate_yunet_fp (non-face FP test)",
+    "params": "512x512 RGB [-1,1]",
+    "infer_s": 7.225,
+    "out_shape": [
+      512,
+      512,
+      3
+    ],
+    "risk": "SEVERE: Generative face prior hallucinates human facial features on metal gate bars!"
+  },
+  {
+    "roi": "gate_yunet_fp",
+    "model": "codeformer_w0.9",
+    "input": "mf_median(f1900-f1914) gate_yunet_fp (non-face FP test)",
+    "params": "512x512 RGB [-1,1]",
+    "infer_s": 6.905,
+    "out_shape": [
+      512,
+      512,
+      3
+    ],
+    "risk": "SEVERE: Generative face prior hallucinates human facial features on metal gate bars!"
+  },
+  {
+    "roi": "gate_yunet_fp",
+    "model": "restoreformer_pp",
+    "input": "mf_median(f1900-f1914) gate_yunet_fp (non-face FP test)",
+    "params": "512x512 RGB [-1,1]",
+    "infer_s": 8.442,
+    "out_shape": [
+      512,
+      512,
+      3
+    ],
+    "risk": "SEVERE: Generative face prior hallucinates human facial features on metal gate bars!"
+  }
+]
