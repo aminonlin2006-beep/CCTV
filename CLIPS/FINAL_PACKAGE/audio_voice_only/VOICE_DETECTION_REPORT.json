@@ -1,0 +1,1174 @@
+{
+  "method": "Facebook DNS64 neural speech isolator (20s OLA) + non-stationary noisereduce (0.65) + soft speech bandpass (110-4000 Hz) + Silero VAD ONNX",
+  "files_scanned": [
+    {
+      "dav": "cam3_01-50_01-55.dav",
+      "duration_s": 299.92,
+      "raw_rms_db": -24.7,
+      "clean_rms_db": -62.0,
+      "count_thr035": 9,
+      "count_thr055": 3
+    },
+    {
+      "dav": "cam3_01-55_02-00.dav",
+      "duration_s": 298.08,
+      "raw_rms_db": -31.0,
+      "clean_rms_db": -58.5,
+      "count_thr035": 11,
+      "count_thr055": 9
+    },
+    {
+      "dav": "cam3_02-00_02-05.dav",
+      "duration_s": 300.16,
+      "raw_rms_db": -38.7,
+      "clean_rms_db": -66.2,
+      "count_thr035": 11,
+      "count_thr055": 9
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "duration_s": 300.0,
+      "raw_rms_db": -36.2,
+      "clean_rms_db": -61.6,
+      "count_thr035": 24,
+      "count_thr055": 15
+    }
+  ],
+  "total_vad_hits_20min_thr035": 55,
+  "total_voice_dur_s_thr035": 55.77,
+  "total_vad_hits_20min_thr055": 36,
+  "total_voice_dur_s_thr055": 37.68,
+  "all_vad_hits_thr035": [
+    {
+      "dav": "cam3_01-50_01-55.dav",
+      "start_s": 30.18,
+      "end_s": 30.46,
+      "start_time": "01:50:30",
+      "end_time": "01:50:30",
+      "dur_s": 0.28,
+      "rms_raw_db": -15.8,
+      "rms_clean_db": -55.6
+    },
+    {
+      "dav": "cam3_01-50_01-55.dav",
+      "start_s": 45.76,
+      "end_s": 46.21,
+      "start_time": "01:50:46",
+      "end_time": "01:50:46",
+      "dur_s": 0.44,
+      "rms_raw_db": -7.4,
+      "rms_clean_db": -39.8
+    },
+    {
+      "dav": "cam3_01-50_01-55.dav",
+      "start_s": 94.66,
+      "end_s": 95.42,
+      "start_time": "01:51:35",
+      "end_time": "01:51:35",
+      "dur_s": 0.76,
+      "rms_raw_db": -29.6,
+      "rms_clean_db": -64.0
+    },
+    {
+      "dav": "cam3_01-50_01-55.dav",
+      "start_s": 143.91,
+      "end_s": 144.73,
+      "start_time": "01:52:24",
+      "end_time": "01:52:25",
+      "dur_s": 0.83,
+      "rms_raw_db": -42.9,
+      "rms_clean_db": -52.1
+    },
+    {
+      "dav": "cam3_01-50_01-55.dav",
+      "start_s": 205.44,
+      "end_s": 205.82,
+      "start_time": "01:53:25",
+      "end_time": "01:53:26",
+      "dur_s": 0.38,
+      "rms_raw_db": -40.0,
+      "rms_clean_db": -62.6
+    },
+    {
+      "dav": "cam3_01-50_01-55.dav",
+      "start_s": 206.15,
+      "end_s": 206.88,
+      "start_time": "01:53:26",
+      "end_time": "01:53:27",
+      "dur_s": 0.73,
+      "rms_raw_db": -39.2,
+      "rms_clean_db": -61.7
+    },
+    {
+      "dav": "cam3_01-50_01-55.dav",
+      "start_s": 247.49,
+      "end_s": 248.57,
+      "start_time": "01:54:07",
+      "end_time": "01:54:09",
+      "dur_s": 1.08,
+      "rms_raw_db": -27.5,
+      "rms_clean_db": -50.0
+    },
+    {
+      "dav": "cam3_01-50_01-55.dav",
+      "start_s": 284.03,
+      "end_s": 284.64,
+      "start_time": "01:54:44",
+      "end_time": "01:54:45",
+      "dur_s": 0.6,
+      "rms_raw_db": -32.0,
+      "rms_clean_db": -66.5
+    },
+    {
+      "dav": "cam3_01-50_01-55.dav",
+      "start_s": 290.05,
+      "end_s": 290.4,
+      "start_time": "01:54:50",
+      "end_time": "01:54:50",
+      "dur_s": 0.35,
+      "rms_raw_db": -46.4,
+      "rms_clean_db": -62.0
+    },
+    {
+      "dav": "cam3_01-55_02-00.dav",
+      "start_s": 3.87,
+      "end_s": 4.16,
+      "start_time": "01:55:04",
+      "end_time": "01:55:04",
+      "dur_s": 0.28,
+      "rms_raw_db": -42.9,
+      "rms_clean_db": -64.3
+    },
+    {
+      "dav": "cam3_01-55_02-00.dav",
+      "start_s": 41.57,
+      "end_s": 41.95,
+      "start_time": "01:55:42",
+      "end_time": "01:55:42",
+      "dur_s": 0.38,
+      "rms_raw_db": -46.0,
+      "rms_clean_db": -55.1
+    },
+    {
+      "dav": "cam3_01-55_02-00.dav",
+      "start_s": 43.46,
+      "end_s": 45.09,
+      "start_time": "01:55:43",
+      "end_time": "01:55:45",
+      "dur_s": 1.63,
+      "rms_raw_db": -43.5,
+      "rms_clean_db": -55.2
+    },
+    {
+      "dav": "cam3_01-55_02-00.dav",
+      "start_s": 46.21,
+      "end_s": 49.57,
+      "start_time": "01:55:46",
+      "end_time": "01:55:50",
+      "dur_s": 3.36,
+      "rms_raw_db": -45.3,
+      "rms_clean_db": -57.0
+    },
+    {
+      "dav": "cam3_01-55_02-00.dav",
+      "start_s": 123.46,
+      "end_s": 124.03,
+      "start_time": "01:57:03",
+      "end_time": "01:57:04",
+      "dur_s": 0.57,
+      "rms_raw_db": -45.7,
+      "rms_clean_db": -55.7
+    },
+    {
+      "dav": "cam3_01-55_02-00.dav",
+      "start_s": 134.24,
+      "end_s": 134.59,
+      "start_time": "01:57:14",
+      "end_time": "01:57:15",
+      "dur_s": 0.35,
+      "rms_raw_db": -36.6,
+      "rms_clean_db": -39.1
+    },
+    {
+      "dav": "cam3_01-55_02-00.dav",
+      "start_s": 181.22,
+      "end_s": 184.06,
+      "start_time": "01:58:01",
+      "end_time": "01:58:04",
+      "dur_s": 2.84,
+      "rms_raw_db": -35.0,
+      "rms_clean_db": -57.2
+    },
+    {
+      "dav": "cam3_01-55_02-00.dav",
+      "start_s": 192.99,
+      "end_s": 194.94,
+      "start_time": "01:58:13",
+      "end_time": "01:58:15",
+      "dur_s": 1.95,
+      "rms_raw_db": -37.6,
+      "rms_clean_db": -48.6
+    },
+    {
+      "dav": "cam3_01-55_02-00.dav",
+      "start_s": 197.83,
+      "end_s": 200.35,
+      "start_time": "01:58:18",
+      "end_time": "01:58:20",
+      "dur_s": 2.52,
+      "rms_raw_db": -43.3,
+      "rms_clean_db": -55.6
+    },
+    {
+      "dav": "cam3_01-55_02-00.dav",
+      "start_s": 201.15,
+      "end_s": 201.57,
+      "start_time": "01:58:21",
+      "end_time": "01:58:22",
+      "dur_s": 0.41,
+      "rms_raw_db": -43.9,
+      "rms_clean_db": -55.0
+    },
+    {
+      "dav": "cam3_01-55_02-00.dav",
+      "start_s": 284.16,
+      "end_s": 284.77,
+      "start_time": "01:59:44",
+      "end_time": "01:59:45",
+      "dur_s": 0.6,
+      "rms_raw_db": -37.7,
+      "rms_clean_db": -59.7
+    },
+    {
+      "dav": "cam3_02-00_02-05.dav",
+      "start_s": 2.27,
+      "end_s": 6.81,
+      "start_time": "02:00:02",
+      "end_time": "02:00:07",
+      "dur_s": 4.54,
+      "rms_raw_db": -45.6,
+      "rms_clean_db": -60.7
+    },
+    {
+      "dav": "cam3_02-00_02-05.dav",
+      "start_s": 13.83,
+      "end_s": 15.1,
+      "start_time": "02:00:14",
+      "end_time": "02:00:15",
+      "dur_s": 1.28,
+      "rms_raw_db": -42.9,
+      "rms_clean_db": -62.6
+    },
+    {
+      "dav": "cam3_02-00_02-05.dav",
+      "start_s": 84.99,
+      "end_s": 86.27,
+      "start_time": "02:01:25",
+      "end_time": "02:01:26",
+      "dur_s": 1.28,
+      "rms_raw_db": -38.4,
+      "rms_clean_db": -52.0
+    },
+    {
+      "dav": "cam3_02-00_02-05.dav",
+      "start_s": 87.81,
+      "end_s": 88.16,
+      "start_time": "02:01:28",
+      "end_time": "02:01:28",
+      "dur_s": 0.35,
+      "rms_raw_db": -30.1,
+      "rms_clean_db": -52.4
+    },
+    {
+      "dav": "cam3_02-00_02-05.dav",
+      "start_s": 91.36,
+      "end_s": 92.41,
+      "start_time": "02:01:31",
+      "end_time": "02:01:32",
+      "dur_s": 1.05,
+      "rms_raw_db": -29.5,
+      "rms_clean_db": -52.9
+    },
+    {
+      "dav": "cam3_02-00_02-05.dav",
+      "start_s": 178.24,
+      "end_s": 178.62,
+      "start_time": "02:02:58",
+      "end_time": "02:02:59",
+      "dur_s": 0.38,
+      "rms_raw_db": -38.4,
+      "rms_clean_db": -57.1
+    },
+    {
+      "dav": "cam3_02-00_02-05.dav",
+      "start_s": 186.31,
+      "end_s": 186.97,
+      "start_time": "02:03:06",
+      "end_time": "02:03:07",
+      "dur_s": 0.67,
+      "rms_raw_db": -43.8,
+      "rms_clean_db": -54.7
+    },
+    {
+      "dav": "cam3_02-00_02-05.dav",
+      "start_s": 187.97,
+      "end_s": 188.7,
+      "start_time": "02:03:08",
+      "end_time": "02:03:09",
+      "dur_s": 0.73,
+      "rms_raw_db": -43.3,
+      "rms_clean_db": -52.9
+    },
+    {
+      "dav": "cam3_02-00_02-05.dav",
+      "start_s": 216.32,
+      "end_s": 216.7,
+      "start_time": "02:03:36",
+      "end_time": "02:03:37",
+      "dur_s": 0.38,
+      "rms_raw_db": -43.3,
+      "rms_clean_db": -56.6
+    },
+    {
+      "dav": "cam3_02-00_02-05.dav",
+      "start_s": 266.56,
+      "end_s": 266.91,
+      "start_time": "02:04:27",
+      "end_time": "02:04:27",
+      "dur_s": 0.35,
+      "rms_raw_db": -43.5,
+      "rms_clean_db": -58.8
+    },
+    {
+      "dav": "cam3_02-00_02-05.dav",
+      "start_s": 298.63,
+      "end_s": 300.16,
+      "start_time": "02:04:59",
+      "end_time": "02:05:00",
+      "dur_s": 1.53,
+      "rms_raw_db": -39.5,
+      "rms_clean_db": -51.5
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 0.74,
+      "end_s": 1.09,
+      "start_time": "02:05:01",
+      "end_time": "02:05:01",
+      "dur_s": 0.35,
+      "rms_raw_db": -41.5,
+      "rms_clean_db": -51.9
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 1.92,
+      "end_s": 4.19,
+      "start_time": "02:05:02",
+      "end_time": "02:05:04",
+      "dur_s": 2.27,
+      "rms_raw_db": -36.4,
+      "rms_clean_db": -50.0
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 9.03,
+      "end_s": 10.3,
+      "start_time": "02:05:09",
+      "end_time": "02:05:10",
+      "dur_s": 1.28,
+      "rms_raw_db": -34.7,
+      "rms_clean_db": -44.2
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 12.29,
+      "end_s": 12.73,
+      "start_time": "02:05:12",
+      "end_time": "02:05:13",
+      "dur_s": 0.44,
+      "rms_raw_db": -40.8,
+      "rms_clean_db": -52.8
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 13.19,
+      "end_s": 14.72,
+      "start_time": "02:05:13",
+      "end_time": "02:05:15",
+      "dur_s": 1.53,
+      "rms_raw_db": -42.7,
+      "rms_clean_db": -57.0
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 39.2,
+      "end_s": 40.89,
+      "start_time": "02:05:39",
+      "end_time": "02:05:41",
+      "dur_s": 1.69,
+      "rms_raw_db": -43.5,
+      "rms_clean_db": -53.9
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 41.7,
+      "end_s": 42.01,
+      "start_time": "02:05:42",
+      "end_time": "02:05:42",
+      "dur_s": 0.32,
+      "rms_raw_db": -44.6,
+      "rms_clean_db": -55.7
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 45.12,
+      "end_s": 45.79,
+      "start_time": "02:05:45",
+      "end_time": "02:05:46",
+      "dur_s": 0.67,
+      "rms_raw_db": -38.7,
+      "rms_clean_db": -43.5
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 126.88,
+      "end_s": 127.17,
+      "start_time": "02:07:07",
+      "end_time": "02:07:07",
+      "dur_s": 0.28,
+      "rms_raw_db": -43.6,
+      "rms_clean_db": -53.9
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 128.19,
+      "end_s": 128.61,
+      "start_time": "02:07:08",
+      "end_time": "02:07:09",
+      "dur_s": 0.41,
+      "rms_raw_db": -41.3,
+      "rms_clean_db": -47.3
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 129.83,
+      "end_s": 130.33,
+      "start_time": "02:07:10",
+      "end_time": "02:07:10",
+      "dur_s": 0.51,
+      "rms_raw_db": -38.2,
+      "rms_clean_db": -45.6
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 130.82,
+      "end_s": 131.93,
+      "start_time": "02:07:11",
+      "end_time": "02:07:12",
+      "dur_s": 1.12,
+      "rms_raw_db": -44.3,
+      "rms_clean_db": -56.1
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 143.75,
+      "end_s": 144.03,
+      "start_time": "02:07:24",
+      "end_time": "02:07:24",
+      "dur_s": 0.28,
+      "rms_raw_db": -40.5,
+      "rms_clean_db": -61.6
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 155.52,
+      "end_s": 155.84,
+      "start_time": "02:07:36",
+      "end_time": "02:07:36",
+      "dur_s": 0.32,
+      "rms_raw_db": -39.4,
+      "rms_clean_db": -58.5
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 157.67,
+      "end_s": 157.95,
+      "start_time": "02:07:38",
+      "end_time": "02:07:38",
+      "dur_s": 0.28,
+      "rms_raw_db": -40.6,
+      "rms_clean_db": -55.2
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 168.58,
+      "end_s": 171.81,
+      "start_time": "02:07:49",
+      "end_time": "02:07:52",
+      "dur_s": 3.23,
+      "rms_raw_db": -31.7,
+      "rms_clean_db": -59.5
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 175.27,
+      "end_s": 176.8,
+      "start_time": "02:07:55",
+      "end_time": "02:07:57",
+      "dur_s": 1.53,
+      "rms_raw_db": -40.9,
+      "rms_clean_db": -48.2
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 231.27,
+      "end_s": 231.87,
+      "start_time": "02:08:51",
+      "end_time": "02:08:52",
+      "dur_s": 0.6,
+      "rms_raw_db": -35.2,
+      "rms_clean_db": -60.2
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 265.92,
+      "end_s": 266.3,
+      "start_time": "02:09:26",
+      "end_time": "02:09:26",
+      "dur_s": 0.38,
+      "rms_raw_db": -27.0,
+      "rms_clean_db": -53.2
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 270.08,
+      "end_s": 271.04,
+      "start_time": "02:09:30",
+      "end_time": "02:09:31",
+      "dur_s": 0.96,
+      "rms_raw_db": -43.3,
+      "rms_clean_db": -59.4
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 278.5,
+      "end_s": 279.55,
+      "start_time": "02:09:38",
+      "end_time": "02:09:40",
+      "dur_s": 1.05,
+      "rms_raw_db": -43.0,
+      "rms_clean_db": -54.5
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 280.55,
+      "end_s": 282.01,
+      "start_time": "02:09:41",
+      "end_time": "02:09:42",
+      "dur_s": 1.47,
+      "rms_raw_db": -44.2,
+      "rms_clean_db": -56.5
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 294.02,
+      "end_s": 295.45,
+      "start_time": "02:09:54",
+      "end_time": "02:09:55",
+      "dur_s": 1.44,
+      "rms_raw_db": -45.0,
+      "rms_clean_db": -60.1
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 296.71,
+      "end_s": 297.18,
+      "start_time": "02:09:57",
+      "end_time": "02:09:57",
+      "dur_s": 0.48,
+      "rms_raw_db": -43.7,
+      "rms_clean_db": -58.5
+    }
+  ],
+  "all_vad_hits_thr055": [
+    {
+      "dav": "cam3_01-50_01-55.dav",
+      "start_s": 143.94,
+      "end_s": 144.51,
+      "start_time": "01:52:24",
+      "end_time": "01:52:25",
+      "dur_s": 0.57,
+      "rms_raw_db": -41.8,
+      "rms_clean_db": -50.6
+    },
+    {
+      "dav": "cam3_01-50_01-55.dav",
+      "start_s": 206.18,
+      "end_s": 206.81,
+      "start_time": "01:53:26",
+      "end_time": "01:53:27",
+      "dur_s": 0.64,
+      "rms_raw_db": -41.7,
+      "rms_clean_db": -61.1
+    },
+    {
+      "dav": "cam3_01-50_01-55.dav",
+      "start_s": 247.49,
+      "end_s": 248.51,
+      "start_time": "01:54:07",
+      "end_time": "01:54:09",
+      "dur_s": 1.02,
+      "rms_raw_db": -27.2,
+      "rms_clean_db": -49.7
+    },
+    {
+      "dav": "cam3_01-55_02-00.dav",
+      "start_s": 41.57,
+      "end_s": 41.92,
+      "start_time": "01:55:42",
+      "end_time": "01:55:42",
+      "dur_s": 0.35,
+      "rms_raw_db": -45.7,
+      "rms_clean_db": -54.8
+    },
+    {
+      "dav": "cam3_01-55_02-00.dav",
+      "start_s": 43.55,
+      "end_s": 45.05,
+      "start_time": "01:55:44",
+      "end_time": "01:55:45",
+      "dur_s": 1.5,
+      "rms_raw_db": -43.4,
+      "rms_clean_db": -55.0
+    },
+    {
+      "dav": "cam3_01-55_02-00.dav",
+      "start_s": 46.24,
+      "end_s": 48.25,
+      "start_time": "01:55:46",
+      "end_time": "01:55:48",
+      "dur_s": 2.01,
+      "rms_raw_db": -44.9,
+      "rms_clean_db": -56.7
+    },
+    {
+      "dav": "cam3_01-55_02-00.dav",
+      "start_s": 48.58,
+      "end_s": 49.37,
+      "start_time": "01:55:49",
+      "end_time": "01:55:49",
+      "dur_s": 0.8,
+      "rms_raw_db": -45.0,
+      "rms_clean_db": -55.4
+    },
+    {
+      "dav": "cam3_01-55_02-00.dav",
+      "start_s": 123.46,
+      "end_s": 123.9,
+      "start_time": "01:57:03",
+      "end_time": "01:57:04",
+      "dur_s": 0.44,
+      "rms_raw_db": -45.3,
+      "rms_clean_db": -54.7
+    },
+    {
+      "dav": "cam3_01-55_02-00.dav",
+      "start_s": 181.25,
+      "end_s": 183.39,
+      "start_time": "01:58:01",
+      "end_time": "01:58:03",
+      "dur_s": 2.14,
+      "rms_raw_db": -33.9,
+      "rms_clean_db": -56.1
+    },
+    {
+      "dav": "cam3_01-55_02-00.dav",
+      "start_s": 192.99,
+      "end_s": 194.88,
+      "start_time": "01:58:13",
+      "end_time": "01:58:15",
+      "dur_s": 1.88,
+      "rms_raw_db": -37.5,
+      "rms_clean_db": -48.5
+    },
+    {
+      "dav": "cam3_01-55_02-00.dav",
+      "start_s": 197.89,
+      "end_s": 198.27,
+      "start_time": "01:58:18",
+      "end_time": "01:58:18",
+      "dur_s": 0.38,
+      "rms_raw_db": -42.6,
+      "rms_clean_db": -54.2
+    },
+    {
+      "dav": "cam3_01-55_02-00.dav",
+      "start_s": 198.66,
+      "end_s": 200.32,
+      "start_time": "01:58:19",
+      "end_time": "01:58:20",
+      "dur_s": 1.66,
+      "rms_raw_db": -43.2,
+      "rms_clean_db": -55.2
+    },
+    {
+      "dav": "cam3_02-00_02-05.dav",
+      "start_s": 2.43,
+      "end_s": 4.09,
+      "start_time": "02:00:02",
+      "end_time": "02:00:04",
+      "dur_s": 1.66,
+      "rms_raw_db": -45.1,
+      "rms_clean_db": -58.5
+    },
+    {
+      "dav": "cam3_02-00_02-05.dav",
+      "start_s": 4.45,
+      "end_s": 6.59,
+      "start_time": "02:00:04",
+      "end_time": "02:00:07",
+      "dur_s": 2.14,
+      "rms_raw_db": -45.7,
+      "rms_clean_db": -61.7
+    },
+    {
+      "dav": "cam3_02-00_02-05.dav",
+      "start_s": 14.08,
+      "end_s": 15.04,
+      "start_time": "02:00:14",
+      "end_time": "02:00:15",
+      "dur_s": 0.96,
+      "rms_raw_db": -42.9,
+      "rms_clean_db": -64.4
+    },
+    {
+      "dav": "cam3_02-00_02-05.dav",
+      "start_s": 85.03,
+      "end_s": 86.21,
+      "start_time": "02:01:25",
+      "end_time": "02:01:26",
+      "dur_s": 1.18,
+      "rms_raw_db": -38.2,
+      "rms_clean_db": -51.8
+    },
+    {
+      "dav": "cam3_02-00_02-05.dav",
+      "start_s": 91.59,
+      "end_s": 92.35,
+      "start_time": "02:01:32",
+      "end_time": "02:01:32",
+      "dur_s": 0.76,
+      "rms_raw_db": -29.5,
+      "rms_clean_db": -52.3
+    },
+    {
+      "dav": "cam3_02-00_02-05.dav",
+      "start_s": 186.34,
+      "end_s": 186.91,
+      "start_time": "02:03:06",
+      "end_time": "02:03:07",
+      "dur_s": 0.57,
+      "rms_raw_db": -43.8,
+      "rms_clean_db": -54.5
+    },
+    {
+      "dav": "cam3_02-00_02-05.dav",
+      "start_s": 187.97,
+      "end_s": 188.61,
+      "start_time": "02:03:08",
+      "end_time": "02:03:09",
+      "dur_s": 0.64,
+      "rms_raw_db": -42.9,
+      "rms_clean_db": -52.2
+    },
+    {
+      "dav": "cam3_02-00_02-05.dav",
+      "start_s": 216.32,
+      "end_s": 216.67,
+      "start_time": "02:03:36",
+      "end_time": "02:03:37",
+      "dur_s": 0.35,
+      "rms_raw_db": -43.1,
+      "rms_clean_db": -56.2
+    },
+    {
+      "dav": "cam3_02-00_02-05.dav",
+      "start_s": 298.66,
+      "end_s": 300.16,
+      "start_time": "02:04:59",
+      "end_time": "02:05:00",
+      "dur_s": 1.5,
+      "rms_raw_db": -39.4,
+      "rms_clean_db": -51.5
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 2.08,
+      "end_s": 4.16,
+      "start_time": "02:05:02",
+      "end_time": "02:05:04",
+      "dur_s": 2.08,
+      "rms_raw_db": -36.2,
+      "rms_clean_db": -49.8
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 9.03,
+      "end_s": 10.27,
+      "start_time": "02:05:09",
+      "end_time": "02:05:10",
+      "dur_s": 1.24,
+      "rms_raw_db": -34.6,
+      "rms_clean_db": -44.1
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 12.29,
+      "end_s": 12.64,
+      "start_time": "02:05:12",
+      "end_time": "02:05:13",
+      "dur_s": 0.35,
+      "rms_raw_db": -40.1,
+      "rms_clean_db": -51.7
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 13.19,
+      "end_s": 13.66,
+      "start_time": "02:05:13",
+      "end_time": "02:05:14",
+      "dur_s": 0.48,
+      "rms_raw_db": -40.4,
+      "rms_clean_db": -52.8
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 14.08,
+      "end_s": 14.69,
+      "start_time": "02:05:14",
+      "end_time": "02:05:15",
+      "dur_s": 0.6,
+      "rms_raw_db": -44.4,
+      "rms_clean_db": -61.4
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 39.23,
+      "end_s": 40.32,
+      "start_time": "02:05:39",
+      "end_time": "02:05:40",
+      "dur_s": 1.08,
+      "rms_raw_db": -43.4,
+      "rms_clean_db": -52.2
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 45.12,
+      "end_s": 45.63,
+      "start_time": "02:05:45",
+      "end_time": "02:05:46",
+      "dur_s": 0.51,
+      "rms_raw_db": -37.8,
+      "rms_clean_db": -42.3
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 128.19,
+      "end_s": 128.57,
+      "start_time": "02:07:08",
+      "end_time": "02:07:09",
+      "dur_s": 0.38,
+      "rms_raw_db": -41.1,
+      "rms_clean_db": -47.0
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 129.86,
+      "end_s": 130.3,
+      "start_time": "02:07:10",
+      "end_time": "02:07:10",
+      "dur_s": 0.44,
+      "rms_raw_db": -37.7,
+      "rms_clean_db": -45.0
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 168.61,
+      "end_s": 171.2,
+      "start_time": "02:07:49",
+      "end_time": "02:07:51",
+      "dur_s": 2.59,
+      "rms_raw_db": -30.8,
+      "rms_clean_db": -58.7
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 175.27,
+      "end_s": 176.77,
+      "start_time": "02:07:55",
+      "end_time": "02:07:57",
+      "dur_s": 1.5,
+      "rms_raw_db": -40.9,
+      "rms_clean_db": -48.1
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 278.5,
+      "end_s": 279.39,
+      "start_time": "02:09:38",
+      "end_time": "02:09:39",
+      "dur_s": 0.89,
+      "rms_raw_db": -42.6,
+      "rms_clean_db": -53.8
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 280.58,
+      "end_s": 281.41,
+      "start_time": "02:09:41",
+      "end_time": "02:09:41",
+      "dur_s": 0.83,
+      "rms_raw_db": -43.8,
+      "rms_clean_db": -54.9
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 294.15,
+      "end_s": 295.29,
+      "start_time": "02:09:54",
+      "end_time": "02:09:55",
+      "dur_s": 1.15,
+      "rms_raw_db": -45.0,
+      "rms_clean_db": -59.8
+    },
+    {
+      "dav": "cam3_02-05_02-10.dav",
+      "start_s": 296.71,
+      "end_s": 297.12,
+      "start_time": "02:09:57",
+      "end_time": "02:09:57",
+      "dur_s": 0.41,
+      "rms_raw_db": -43.3,
+      "rms_clean_db": -57.9
+    }
+  ],
+  "windows": [
+    {
+      "window": "cam3_01-50-15_to_45_attack",
+      "dav": "cam3_01-50_01-55.dav",
+      "dur_s": 30,
+      "voice_sec_thr035": 0.32,
+      "n_segments_thr035": 1,
+      "voice_sec_thr055": 0,
+      "n_segments_thr055": 0,
+      "raw_rms_db": -15.9,
+      "clean_rms_db": -55.1,
+      "segments_thr035": [
+        {
+          "start": "01:50:30",
+          "end": "01:50:30",
+          "dur_s": 0.32
+        }
+      ],
+      "segments_thr055": []
+    },
+    {
+      "window": "cam3_01-55-40_to_54",
+      "dav": "cam3_01-55_02-00.dav",
+      "dur_s": 14,
+      "voice_sec_thr035": 5.3,
+      "n_segments_thr035": 3,
+      "voice_sec_thr055": 4.75,
+      "n_segments_thr055": 4,
+      "raw_rms_db": -46.4,
+      "clean_rms_db": -60.3,
+      "segments_thr035": [
+        {
+          "start": "01:55:42",
+          "end": "01:55:42",
+          "dur_s": 0.41
+        },
+        {
+          "start": "01:55:43",
+          "end": "01:55:45",
+          "dur_s": 1.63
+        },
+        {
+          "start": "01:55:46",
+          "end": "01:55:49",
+          "dur_s": 3.26
+        }
+      ],
+      "segments_thr055": [
+        {
+          "start": "01:55:42",
+          "end": "01:55:42",
+          "dur_s": 0.35
+        },
+        {
+          "start": "01:55:43",
+          "end": "01:55:45",
+          "dur_s": 1.6
+        },
+        {
+          "start": "01:55:46",
+          "end": "01:55:48",
+          "dur_s": 2.01
+        },
+        {
+          "start": "01:55:49",
+          "end": "01:55:49",
+          "dur_s": 0.8
+        }
+      ]
+    },
+    {
+      "window": "cam3_01-56-30_to_44_2nd_app",
+      "dav": "cam3_01-55_02-00.dav",
+      "dur_s": 14,
+      "voice_sec_thr035": 0.38,
+      "n_segments_thr035": 1,
+      "voice_sec_thr055": 0,
+      "n_segments_thr055": 0,
+      "raw_rms_db": -32.6,
+      "clean_rms_db": -68.9,
+      "segments_thr035": [
+        {
+          "start": "01:56:41",
+          "end": "01:56:42",
+          "dur_s": 0.38
+        }
+      ],
+      "segments_thr055": []
+    },
+    {
+      "window": "cam3_01-57-20_to_44_cloth",
+      "dav": "cam3_01-55_02-00.dav",
+      "dur_s": 24,
+      "voice_sec_thr035": 0.63,
+      "n_segments_thr035": 2,
+      "voice_sec_thr055": 0.32,
+      "n_segments_thr055": 1,
+      "raw_rms_db": -22.8,
+      "clean_rms_db": -49.1,
+      "segments_thr035": [
+        {
+          "start": "01:57:20",
+          "end": "01:57:21",
+          "dur_s": 0.35
+        },
+        {
+          "start": "01:57:26",
+          "end": "01:57:26",
+          "dur_s": 0.28
+        }
+      ],
+      "segments_thr055": [
+        {
+          "start": "01:57:20",
+          "end": "01:57:20",
+          "dur_s": 0.32
+        }
+      ]
+    },
+    {
+      "window": "cam3_01-59-44_to_53_burst1",
+      "dav": "cam3_01-55_02-00.dav",
+      "dur_s": 9,
+      "voice_sec_thr035": 0.28,
+      "n_segments_thr035": 1,
+      "voice_sec_thr055": 0,
+      "n_segments_thr055": 0,
+      "raw_rms_db": -20.8,
+      "clean_rms_db": -66.5,
+      "segments_thr035": [
+        {
+          "start": "01:59:44",
+          "end": "01:59:44",
+          "dur_s": 0.28
+        }
+      ],
+      "segments_thr055": []
+    },
+    {
+      "window": "cam3_02-04-58_to_05-07_burst",
+      "dav": "cam3_02-00_02-05.dav",
+      "dur_s": 9,
+      "voice_sec_thr035": 5.08,
+      "n_segments_thr035": 3,
+      "voice_sec_thr055": 4.05,
+      "n_segments_thr055": 3,
+      "raw_rms_db": -35.8,
+      "clean_rms_db": -54.0,
+      "segments_thr035": [
+        {
+          "start": "02:04:59",
+          "end": "02:05:00",
+          "dur_s": 1.72
+        },
+        {
+          "start": "02:05:01",
+          "end": "02:05:01",
+          "dur_s": 0.64
+        },
+        {
+          "start": "02:05:02",
+          "end": "02:05:04",
+          "dur_s": 2.72
+        }
+      ],
+      "segments_thr055": [
+        {
+          "start": "02:04:59",
+          "end": "02:05:00",
+          "dur_s": 1.66
+        },
+        {
+          "start": "02:05:01",
+          "end": "02:05:01",
+          "dur_s": 0.6
+        },
+        {
+          "start": "02:05:02",
+          "end": "02:05:04",
+          "dur_s": 1.79
+        }
+      ]
+    },
+    {
+      "window": "cam3_02-09-16_to_34_burst14s",
+      "dav": "cam3_02-05_02-10.dav",
+      "dur_s": 18,
+      "voice_sec_thr035": 1.88,
+      "n_segments_thr035": 3,
+      "voice_sec_thr055": 0.28,
+      "n_segments_thr055": 1,
+      "raw_rms_db": -26.5,
+      "clean_rms_db": -65.2,
+      "segments_thr035": [
+        {
+          "start": "02:09:26",
+          "end": "02:09:26",
+          "dur_s": 0.38
+        },
+        {
+          "start": "02:09:30",
+          "end": "02:09:31",
+          "dur_s": 1.08
+        },
+        {
+          "start": "02:09:33",
+          "end": "02:09:33",
+          "dur_s": 0.41
+        }
+      ],
+      "segments_thr055": [
+        {
+          "start": "02:09:26",
+          "end": "02:09:26",
+          "dur_s": 0.28
+        }
+      ]
+    }
+  ]
+}

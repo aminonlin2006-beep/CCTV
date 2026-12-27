@@ -1,0 +1,20 @@
+{
+  "f02348": {
+    "final_rmse_1x": 0.79,
+    "map_rmse_1x": 2.97,
+    "scunet_rmse_1x": 3.78,
+    "swinir_rmse_1x": 5.27
+  },
+  "f02433": {
+    "final_rmse_1x": 0.79,
+    "map_rmse_1x": 3.18,
+    "scunet_rmse_1x": 3.88,
+    "swinir_rmse_1x": 5.17
+  },
+  "f00530": {
+    "final_rmse_1x": 0.58,
+    "map_rmse_1x": 2.09,
+    "scunet_rmse_1x": 2.71,
+    "swinir_rmse_1x": 3.74
+  }
+}

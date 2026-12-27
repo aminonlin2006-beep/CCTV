@@ -1,0 +1,160 @@
+[
+  {
+    "file": "cam3_f02343_2353_nose_eye_lossless.mkv",
+    "bytes": 271686,
+    "mb": 0.259,
+    "frames": 11,
+    "crop": [
+      910,
+      695,
+      190,
+      170
+    ],
+    "codec": "ffv1 lossless",
+    "under_9mb": true
+  },
+  {
+    "file": "cam3_f02428_2438_ear_sideburn_lossless.mkv",
+    "bytes": 266793,
+    "mb": 0.254,
+    "frames": 11,
+    "crop": [
+      915,
+      695,
+      190,
+      170
+    ],
+    "codec": "ffv1 lossless",
+    "under_9mb": true
+  },
+  {
+    "file": "cam3_f00526_534_nose_hand_lossless.mkv",
+    "bytes": 295334,
+    "mb": 0.282,
+    "frames": 9,
+    "crop": [
+      1410,
+      860,
+      280,
+      220
+    ],
+    "codec": "ffv1 lossless",
+    "under_9mb": true
+  },
+  {
+    "file": "cam7_f00820_860_facing_cam_lossless.mkv",
+    "bytes": 296859,
+    "mb": 0.283,
+    "frames": 41,
+    "crop": [
+      760,
+      740,
+      200,
+      220
+    ],
+    "codec": "ffv1 lossless",
+    "under_9mb": true
+  },
+  {
+    "file": "cam1_01-42-40_55_brimmed_cap_lossless.mkv",
+    "bytes": 5068232,
+    "mb": 4.833,
+    "frames": 376,
+    "crop": [
+      1400,
+      355,
+      146,
+      160
+    ],
+    "codec": "libx264rgb lossless",
+    "under_9mb": true
+  },
+  {
+    "file": "cam7_02-10-03_07_follower_A_lossless.mkv",
+    "bytes": 8412805,
+    "mb": 8.023,
+    "frames": 101,
+    "crop": [
+      560,
+      620,
+      580,
+      460
+    ],
+    "codec": "libx264rgb lossless",
+    "under_9mb": true
+  },
+  {
+    "file": "cam7_02-10-34_37_follower_2person_lossless.mkv",
+    "bytes": 4075141,
+    "mb": 3.886,
+    "frames": 76,
+    "crop": [
+      640,
+      720,
+      420,
+      360
+    ],
+    "codec": "libx264rgb lossless",
+    "under_9mb": true
+  },
+  {
+    "file": "cam3_01-55-42_to_50_orig_hevc_audio.mp4",
+    "bytes": 1869713,
+    "mb": 1.783,
+    "source": "cam3_01-55_02-00.dav",
+    "ss_s": 40,
+    "dur_s": 12,
+    "codec": "HEVC stream copy (original bitstream)",
+    "under_9mb": true
+  },
+  {
+    "file": "cam3_01-56-32_to_41_orig_hevc_audio.mp4",
+    "bytes": 1867415,
+    "mb": 1.781,
+    "source": "cam3_01-55_02-00.dav",
+    "ss_s": 90,
+    "dur_s": 12,
+    "codec": "HEVC stream copy (original bitstream)",
+    "under_9mb": true
+  },
+  {
+    "file": "cam3_01-50-19_to_24_orig_hevc_audio.mp4",
+    "bytes": 1324992,
+    "mb": 1.264,
+    "source": "cam3_01-50_01-55.dav",
+    "ss_s": 17,
+    "dur_s": 9,
+    "codec": "HEVC stream copy (original bitstream)",
+    "under_9mb": true
+  },
+  {
+    "file": "cam7_02-10-02_to_08_orig_hevc.mp4",
+    "bytes": 1288762,
+    "mb": 1.229,
+    "source": "cam7_02-10_02-14.dav",
+    "ss_s": 0,
+    "dur_s": 10,
+    "codec": "HEVC stream copy (original bitstream)",
+    "under_9mb": true
+  },
+  {
+    "file": "cam7_02-10-31_to_39_orig_hevc.mp4",
+    "bytes": 1679289,
+    "mb": 1.601,
+    "source": "cam7_02-10_02-14.dav",
+    "ss_s": 29,
+    "dur_s": 12,
+    "codec": "HEVC stream copy (original bitstream)",
+    "under_9mb": true
+  },
+  {
+    "file": "cam1_01-42-39_to_56_orig_hevc.mp4",
+    "bytes": 2584168,
+    "mb": 2.464,
+    "source": "cam1_01-40_01-45.dav",
+    "ss_s": 157,
+    "dur_s": 19,
+    "codec": "HEVC stream copy (original bitstream)",
+    "under_9mb": true
+  }
+]

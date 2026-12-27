@@ -1,0 +1,175 @@
+{
+  "step1_from_task777": {
+    "face_f02348": {
+      "dis_mean": 7.729,
+      "dis_anc": 6.566,
+      "raft_mean": 7.431,
+      "raft_anc": 6.833,
+      "winner": "RAFT",
+      "target": 4.22,
+      "rl_5_kept": true,
+      "rl_7_rejected": true,
+      "rl_10_rejected": true
+    },
+    "face_f02433": {
+      "dis_mean": 4.368,
+      "dis_anc": 4.479,
+      "raft_mean": 4.564,
+      "raft_anc": 4.714,
+      "winner": "DIS",
+      "target": 2.99,
+      "rl_5_kept": true,
+      "rl_7_rejected": true,
+      "rl_10_rejected": true
+    },
+    "nose_f00530": {
+      "dis_mean": 8.058,
+      "dis_anc": 8.294,
+      "raft_mean": 7.246,
+      "raft_anc": 7.095,
+      "winner": "RAFT",
+      "rl_checks": [
+        {
+          "iters": 5,
+          "halo_frac": 0.0009,
+          "halo_p99": 1.0,
+          "lap_ratio": 1.394,
+          "rejected": true
+        },
+        {
+          "iters": 7,
+          "halo_frac": 0.001,
+          "halo_p99": 1.0,
+          "lap_ratio": 1.456,
+          "rejected": true
+        },
+        {
+          "iters": 10,
+          "halo_frac": 0.0011,
+          "halo_p99": 1.0,
+          "lap_ratio": 1.539,
+          "rejected": true
+        }
+      ]
+    }
+  },
+  "step2_eye": {
+    "best_config": "DIS_all20_huber_ecc",
+    "best_score": {
+      "ncc_clahe": 0.949,
+      "chance_clahe": 0.004,
+      "ncc_raw": 0.945,
+      "chance_raw": 0.022,
+      "ncc_hp": 0.807,
+      "chance_hp": 0.001,
+      "delta_clahe": 0.945,
+      "delta_raw": 0.923,
+      "delta_hp": 0.806,
+      "config": "DIS_all20_huber_ecc",
+      "a1": 2348,
+      "a2": 2356
+    },
+    "baseline": 0.74,
+    "baseline_chance": 0.45,
+    "all_tests": [
+      {
+        "ncc_clahe": 0.947,
+        "chance_clahe": 0.005,
+        "ncc_raw": 0.942,
+        "chance_raw": 0.022,
+        "ncc_hp": 0.809,
+        "chance_hp": 0.001,
+        "delta_clahe": 0.942,
+        "delta_raw": 0.92,
+        "delta_hp": 0.809,
+        "config": "DIS_all20_mean",
+        "a1": 2348,
+        "a2": 2356
+      },
+      {
+        "ncc_clahe": 0.949,
+        "chance_clahe": 0.004,
+        "ncc_raw": 0.945,
+        "chance_raw": 0.022,
+        "ncc_hp": 0.807,
+        "chance_hp": 0.001,
+        "delta_clahe": 0.945,
+        "delta_raw": 0.923,
+        "delta_hp": 0.806,
+        "config": "DIS_all20_huber_ecc",
+        "a1": 2348,
+        "a2": 2356
+      },
+      {
+        "ncc_clahe": 0.95,
+        "chance_clahe": 0.005,
+        "ncc_raw": 0.947,
+        "chance_raw": 0.025,
+        "ncc_hp": 0.794,
+        "chance_hp": -0.0,
+        "delta_clahe": 0.945,
+        "delta_raw": 0.922,
+        "delta_hp": 0.794,
+        "config": "DIS_near7_huber_ecc",
+        "a1": 2348,
+        "a2": 2356
+      },
+      {
+        "ncc_clahe": 0.948,
+        "chance_clahe": 0.007,
+        "ncc_raw": 0.945,
+        "chance_raw": 0.025,
+        "ncc_hp": 0.789,
+        "chance_hp": -0.0,
+        "delta_clahe": 0.942,
+        "delta_raw": 0.92,
+        "delta_hp": 0.79,
+        "config": "DIS_top8_huber_ecc",
+        "a1": 2348,
+        "a2": 2356
+      },
+      {
+        "ncc_clahe": 0.667,
+        "chance_clahe": 0.005,
+        "ncc_raw": 0.669,
+        "chance_raw": 0.025,
+        "ncc_hp": 0.42,
+        "chance_hp": -0.0,
+        "delta_clahe": 0.662,
+        "delta_raw": 0.644,
+        "delta_hp": 0.42,
+        "config": "RAFT_near7_huber_ecc",
+        "a1": 2348,
+        "a2": 2356
+      },
+      {
+        "ncc_clahe": 0.668,
+        "chance_clahe": 0.009,
+        "ncc_raw": 0.67,
+        "chance_raw": 0.029,
+        "ncc_hp": 0.357,
+        "chance_hp": 0.002,
+        "delta_clahe": 0.659,
+        "delta_raw": 0.642,
+        "delta_hp": 0.355,
+        "config": "RAFT_top8_mean_ecc",
+        "a1": 2348,
+        "a2": 2356
+      },
+      {
+        "ncc_clahe": 0.68,
+        "chance_clahe": 0.009,
+        "ncc_raw": 0.688,
+        "chance_raw": 0.029,
+        "ncc_hp": 0.389,
+        "chance_hp": 0.002,
+        "delta_clahe": 0.671,
+        "delta_raw": 0.659,
+        "delta_hp": 0.387,
+        "config": "RAFT_top8_huber_ecc",
+        "a1": 2348,
+        "a2": 2356
+      }
+    ]
+  }
+}

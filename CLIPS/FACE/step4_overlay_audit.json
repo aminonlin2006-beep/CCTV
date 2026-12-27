@@ -1,0 +1,74 @@
+{
+  "cap_edge": {
+    "median_src_px": 0.33,
+    "p90_src_px": 1.33,
+    "max_src_px": 2.16,
+    "ok": true
+  },
+  "forehead_nose": {
+    "median_src_px": 0.17,
+    "p90_src_px": 0.9,
+    "max_src_px": 1.53,
+    "ok": true
+  },
+  "nostril": {
+    "median_src_px": 0.33,
+    "p90_src_px": 3.16,
+    "max_src_px": 3.39,
+    "ok": true
+  },
+  "ear_outer": {
+    "median_src_px": 0.17,
+    "p90_src_px": 1.93,
+    "max_src_px": 3.43,
+    "ok": true
+  },
+  "ear_inner": {
+    "median_src_px": 1.5,
+    "p90_src_px": 3.03,
+    "max_src_px": 3.42,
+    "ok": true
+  },
+  "sideburn_front": {
+    "median_src_px": 0.23,
+    "p90_src_px": 1.5,
+    "max_src_px": 2.36,
+    "ok": true
+  },
+  "sideburn_back": {
+    "median_src_px": 0.0,
+    "p90_src_px": 0.67,
+    "max_src_px": 1.3,
+    "ok": true
+  },
+  "eye_socket_hollow": {
+    "median_src_px": 0.37,
+    "p90_src_px": 1.0,
+    "max_src_px": 1.53,
+    "ok": true
+  },
+  "eye_socket_lower": {
+    "median_src_px": 0.0,
+    "p90_src_px": 1.26,
+    "max_src_px": 1.4,
+    "ok": true
+  },
+  "neck_back": {
+    "median_src_px": 0.47,
+    "p90_src_px": 0.83,
+    "max_src_px": 1.16,
+    "ok": true
+  },
+  "jacket_shoulder": {
+    "median_src_px": 2.29,
+    "p90_src_px": 3.59,
+    "max_src_px": 3.99,
+    "ok": false
+  },
+  "collar_line": {
+    "median_src_px": 0.0,
+    "p90_src_px": 0.37,
+    "max_src_px": 0.7,
+    "ok": true
+  }
+}
