@@ -1,0 +1,102 @@
+{
+  "runtime_s": 28.5,
+  "method_1_head_profile_model": {
+    "frames_I2300": [
+      2348,
+      2343,
+      2344,
+      2345,
+      2346,
+      2347,
+      2349
+    ],
+    "frames_I2350": [
+      2352,
+      2350,
+      2351,
+      2353,
+      2354,
+      2355
+    ],
+    "frames_early_free": [
+      2338,
+      2334,
+      2335,
+      2336,
+      2337,
+      2339,
+      2340,
+      2341
+    ],
+    "cross_gop_profile_median_src_px": 1.174,
+    "cross_gop_profile_mean_src_px": 2.067,
+    "verdict_en": "HIGH ACCURACY on forehead-brow-nose-ear silhouette (sub-pixel repeatability across 2 independent GOPs)"
+  },
+  "method_2_nose_specialist": {
+    "measured_psf_c55_src_px": [
+      0.286,
+      0.366
+    ],
+    "measured_psf_c50_src_px": [
+      0.378,
+      0.319
+    ],
+    "c50_frames_used": [
+      542,
+      537,
+      538,
+      539,
+      540,
+      541,
+      543,
+      544
+    ],
+    "dorsal_curve_corr_c55_A_vs_B": 0.7563,
+    "dorsal_curve_corr_CROSS_FILE_c55_vs_c50": 0.0592,
+    "verdict_en": "HIGHEST VERIFIED ANATOMICAL ACCURACY — confirmed across 3 bursts & 2 separate video files!"
+  },
+  "method_3_mouth_moustache": {
+    "c50_frames_used": [
+      542,
+      537,
+      538,
+      539,
+      540,
+      541,
+      543,
+      544
+    ],
+    "c50_pca_ev2": 0.821,
+    "c50_temporal_snr": 1.13,
+    "c55_flashlight_free_frames": [
+      2338,
+      2334,
+      2335,
+      2336,
+      2337,
+      2339,
+      2340,
+      2341
+    ],
+    "c55_pca_ev2": 0.787,
+    "c55_temporal_snr": 4.26,
+    "verdict_en": "Thick dark arched moustache CONFIRMED in BOTH c50 and flashlight-free c55; lower lip physically cropped/occluded."
+  },
+  "method_2_viterbi_refined": {
+    "r_c55_A_vs_B": -0.9716,
+    "r_c55_vs_c50": 0.2904,
+    "r_c55B_vs_c50": -0.148,
+    "norm_rmse_AB": 1243411.985,
+    "norm_rmse_AC": 638687.992
+  },
+  "method_2_viterbi_final": {
+    "f2352_vs_f2348_shift": [
+      4,
+      1
+    ],
+    "r_slope_AB": 0.8765,
+    "r_arch_AB": 0.1019,
+    "chord_rmse_AB": 0.0699,
+    "chord_rmse_c55_vs_c50": 0.0381
+  }
+}

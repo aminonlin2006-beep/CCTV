@@ -13,6 +13,7 @@
   - `CLIPS/FACE_V3/` — بازسازی طبیعی ۳ برابر چشم، ابرو، لب و نیم‌رخ بدون هیچ مدل چهره‌ساز (`eye_brow.png`, `mouth.png`, `profile_full.png`, `compare.png`, `report.md`)
   - `CLIPS/FACE_V4/` — بازسازی عکسی کامل از صفر بر اساس داده‌های واقعی `f02348/f02433/f00542` (**AI-ESTIMATED / سند قطعی نیست**) + انطباق کانتور روی فریم واقعی
   - `CLIPS/FACE_V5_80_20/` — ترکیب کنترل‌شده با **۸۹٫۶٪ داده واقعی / ۱۰٫۴٪ حدس AI** (فرکانس‌جداشده + `IBP` بدون خط دوگانه) + نقشه حرارتی و گزارش عددی
+  - `CLIPS/ADVANCED_3METHODS/` — ۳ روش مهندسی تصویر مجزا (۰٪ AI چهره‌ساز): برجستگی ۲٫۵ بعدی `Frankot–Chellappa`، دماغ `Viterbi+TV-L1` (`chord-RMSE=0.038`) و دهان `PCA+Retinex+log(R/G)`
   - `CLIPS/FINAL_PACKAGE/` — بسته نهایی شامل `images/` (۹ عکس)، `videos/` (۷ ویدیوی MP4 تقویت‌شده) و `audio_voice_only/` (جداسازی صدای انسان با `DNS64 + Silero VAD`)
 
 ## لینک‌های مرتبط در گوگل درایو
