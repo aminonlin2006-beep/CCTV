@@ -1,0 +1,4 @@
+_cache/
+_tmp*/
+*.tmp
+.DS_Store
