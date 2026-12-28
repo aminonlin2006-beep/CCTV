@@ -29,4 +29,15 @@
    - **`CodeFormer (w=0.5)`** drastically distorted both color and structure (**`SSIM = 0.5684`**, **`PSNR = 13.88 dB`**, **`RMSE = 51.61`**, **`edge_corr = 0.8055`**).
    - **`RestoreFormer++`** invented harsh synthetic contours (**`SSIM = 0.6970`**, **`RMSE = 38.07`**, **`sharpness_ratio = 1.970`**).
    - **`GFPGAN v1.4`** stayed closer pixel-wise (`SSIM = 0.8958`, `RMSE = 13.12`) but still applied facial-prior smoothing/sharpening to iron bars.
-   - This proves quantitatively why **blind face restorers must never be trusted on ambiguous low-res CCTV crops or false-positive detector hits**.
+   - This quantifies failure on this specific false-positive gate crop. It does **not** establish how these models perform on a genuine face crop, nor justify a blanket rejection of face-restoration models.
+
+
+---
+
+## Methodological clarification (2026-12-28)
+
+The table and false-positive audit above concern the metal-gate detection test. They must not be read as a complete evaluation of the models on CAM3 face imagery. The repository's separate `scripts/12_restore_cam3_suspect_face.py` also invokes SPAN, Real-ESRGAN, GFPGAN, CodeFormer (multiple weights), and RestoreFormer++ on two multi-frame CAM3 suspect crops (`subwinA_f535` and `subwinB_f542`). Those real-crop experiments are relevant and must be assessed from their own saved outputs, provenance log, and per-method metrics. The gate false-positive results cannot substitute for that assessment.
+
+The script's former directional Richardson–Lucy step used head displacement between adjacent frames to construct an exposure-blur PSF. That is not physically justified by inter-frame velocity alone. The script has therefore been corrected to skip that directional deblur unless an independently supported exposure-time PSF is available. The isotropic Gaussian-PSF result remains a separately labeled experiment, not a measured camera PSF.
+
+No family of restoration models is prohibited by this report. Conclusions must be limited to the tested inputs, model versions, settings, and observed artifacts.
