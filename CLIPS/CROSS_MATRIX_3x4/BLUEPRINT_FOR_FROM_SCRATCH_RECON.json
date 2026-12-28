@@ -1,0 +1,261 @@
+{
+  "purpose": "Verified multi-method consensus blueprint (0% generative face AI) to constrain future from-scratch facial reconstruction",
+  "runtime_s": 27.5,
+  "cross_matrix_metrics": {
+    "eye_brow_I2300": {
+      "n_frames": 7,
+      "frames": [
+        2348,
+        2343,
+        2344,
+        2345,
+        2346,
+        2347,
+        2349
+      ],
+      "anchor": 2348,
+      "scale": 4,
+      "m2_measured_psf_src_px": [
+        0.397,
+        0.294
+      ],
+      "m3_pca_ev2": 0.817,
+      "m3_temporal_snr": 5.27,
+      "pairwise_raw_ncc": {
+        "M1_M2": 0.9638,
+        "M1_M3": 0.9631,
+        "M2_M3": 0.9902
+      },
+      "pairwise_hp_ncc": {
+        "M1_M2": 0.8434,
+        "M1_M3": 0.8186,
+        "M2_M3": 0.8502
+      },
+      "hp_pairs_ge_045": 3,
+      "hp_pairs_ge_070": 3
+    },
+    "eye_brow_I2350": {
+      "n_frames": 6,
+      "frames": [
+        2352,
+        2350,
+        2351,
+        2353,
+        2354,
+        2355
+      ],
+      "anchor": 2352,
+      "scale": 4,
+      "m2_measured_psf_src_px": [
+        0.429,
+        0.283
+      ],
+      "m3_pca_ev2": 0.664,
+      "m3_temporal_snr": 5.15,
+      "pairwise_raw_ncc": {
+        "M1_M2": 0.958,
+        "M1_M3": 0.9584,
+        "M2_M3": 0.9931
+      },
+      "pairwise_hp_ncc": {
+        "M1_M2": 0.7946,
+        "M1_M3": 0.7967,
+        "M2_M3": 0.8607
+      },
+      "hp_pairs_ge_045": 3,
+      "hp_pairs_ge_070": 3
+    },
+    "nose_c55_I2300": {
+      "n_frames": 7,
+      "frames": [
+        2348,
+        2343,
+        2344,
+        2345,
+        2346,
+        2347,
+        2349
+      ],
+      "anchor": 2348,
+      "scale": 5,
+      "m2_measured_psf_src_px": [
+        0.417,
+        0.287
+      ],
+      "m3_pca_ev2": 0.845,
+      "m3_temporal_snr": 3.62,
+      "pairwise_raw_ncc": {
+        "M1_M2": 0.9724,
+        "M1_M3": 0.9647,
+        "M2_M3": 0.9893
+      },
+      "pairwise_hp_ncc": {
+        "M1_M2": 0.8128,
+        "M1_M3": 0.7157,
+        "M2_M3": 0.7405
+      },
+      "hp_pairs_ge_045": 3,
+      "hp_pairs_ge_070": 3
+    },
+    "nose_c50_close": {
+      "n_frames": 7,
+      "frames": [
+        542,
+        538,
+        539,
+        540,
+        541,
+        543,
+        544
+      ],
+      "anchor": 542,
+      "scale": 4,
+      "m2_measured_psf_src_px": [
+        0.298,
+        0.339
+      ],
+      "m3_pca_ev2": 0.777,
+      "m3_temporal_snr": 2.55,
+      "pairwise_raw_ncc": {
+        "M1_M2": 0.9867,
+        "M1_M3": 0.9817,
+        "M2_M3": 0.9905
+      },
+      "pairwise_hp_ncc": {
+        "M1_M2": 0.7789,
+        "M1_M3": 0.7279,
+        "M2_M3": 0.7077
+      },
+      "hp_pairs_ge_045": 3,
+      "hp_pairs_ge_070": 3
+    },
+    "mouth_c50_close": {
+      "n_frames": 8,
+      "frames": [
+        542,
+        537,
+        538,
+        539,
+        540,
+        541,
+        543,
+        544
+      ],
+      "anchor": 542,
+      "scale": 4,
+      "m2_measured_psf_src_px": [
+        0.296,
+        0.341
+      ],
+      "m3_pca_ev2": 0.814,
+      "m3_temporal_snr": 1.36,
+      "pairwise_raw_ncc": {
+        "M1_M2": 0.9846,
+        "M1_M3": 0.9733,
+        "M2_M3": 0.9891
+      },
+      "pairwise_hp_ncc": {
+        "M1_M2": 0.8285,
+        "M1_M3": 0.7757,
+        "M2_M3": 0.7504
+      },
+      "hp_pairs_ge_045": 3,
+      "hp_pairs_ge_070": 3
+    },
+    "mouth_c55_free": {
+      "n_frames": 8,
+      "frames": [
+        2338,
+        2334,
+        2335,
+        2336,
+        2337,
+        2339,
+        2340,
+        2341
+      ],
+      "anchor": 2338,
+      "scale": 4,
+      "m2_measured_psf_src_px": [
+        0.527,
+        0.255
+      ],
+      "m3_pca_ev2": 0.714,
+      "m3_temporal_snr": 3.1,
+      "pairwise_raw_ncc": {
+        "M1_M2": 0.9706,
+        "M1_M3": 0.9649,
+        "M2_M3": 0.9841
+      },
+      "pairwise_hp_ncc": {
+        "M1_M2": 0.8429,
+        "M1_M3": 0.7447,
+        "M2_M3": 0.7769
+      },
+      "hp_pairs_ge_045": 3,
+      "hp_pairs_ge_070": 3
+    }
+  },
+  "feature_constraints_for_reconstruction": {
+    "eyebrow": {
+      "status": "LOCKED (3/3 methods & 2 independent GOPs)",
+      "desc": "Thick, dark, gently arched brow ridge tucked right under white cloth cap edge",
+      "sources": [
+        "c55 f02343-2349 (I=2300)",
+        "c55 f02350-2355 (I=2350)"
+      ]
+    },
+    "eye_socket": {
+      "status": "LOCKED (3/3 methods & 2 independent GOPs)",
+      "desc": "Deep-set shaded orbital hollow directly beneath brow arch",
+      "sources": [
+        "c55 f02343-2349",
+        "c55 f02350-2355"
+      ]
+    },
+    "eyelid_iris": {
+      "status": "UNCERTAIN (keep neutral dark brown, natural eye opening)",
+      "desc": "Not resolvable beyond ~6-8 source px shadow",
+      "sources": []
+    },
+    "nose": {
+      "status": "LOCKED (HIGHEST ACCURACY — 3/3 methods, 2 independent GOPs & 2 files!)",
+      "desc": "Fairly large straight nose with slight mid-bridge hump and rounded fleshy tip; c55 vs c50 chord-RMSE=0.038",
+      "sources": [
+        "c55 f02343-2349",
+        "c55 f02350-2355",
+        "c50 f00538-544"
+      ]
+    },
+    "moustache": {
+      "status": "LOCKED (3/3 methods + log(R/G) hair-pigment proof + 2 files!)",
+      "desc": "Thick, dark, slightly drooping arched moustache immediately beneath nose",
+      "sources": [
+        "c50 f00537-544",
+        "c55 f02334-2341 (no flashlight)"
+      ]
+    },
+    "upper_lip": {
+      "status": "PARTIAL/UNCERTAIN",
+      "desc": "Covered/overlapped by dark moustache arch; subtle warm edge only",
+      "sources": [
+        "c50 f00542-543"
+      ]
+    },
+    "lower_lip": {
+      "status": "UNVERIFIABLE / OCCLUDED",
+      "desc": "Cropped at y=1080 in c50; behind flashlight/hand in c55 f02343+; partial open profile in c55 f02334-2341",
+      "sources": [
+        "c55 f02334-2341 (jaw/mouth contour only)"
+      ]
+    },
+    "ear_sideburn": {
+      "status": "LOCKED (I=2400 vs I=2300, HP=8.7x chance)",
+      "desc": "Clear right ear helix + long dark straight sideburn extending down cheek",
+      "sources": [
+        "c55 f02428-2435 (I=2400)",
+        "c55 f02345-2349 (I=2300)"
+      ]
+    }
+  }
+}
