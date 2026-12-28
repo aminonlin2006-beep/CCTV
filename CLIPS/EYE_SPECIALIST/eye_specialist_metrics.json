@@ -1,0 +1,34 @@
+{
+  "runtime_s": 0.6,
+  "methods": [
+    "Multi-Scale Hessian Valley/Ridge Filter (sigmas 1.6, 3.0, 4.8)",
+    "Kovesi-style Log-Gabor Phase Energy (3 scales x 6 orientations)",
+    "Bilateral Base/Detail Lift + CLAHE"
+  ],
+  "inputs": [
+    "CLIPS/CROSS_MATRIX_3x4/consensus_eye_brow_I2300.png",
+    "CLIPS/CROSS_MATRIX_3x4/consensus_eye_brow_I2350.png"
+  ],
+  "cross_gop_repeatability_I2300_vs_I2350": {
+    "eyebrow_arch": {
+      "lifted_ncc": 0.5154,
+      "hessian_valley_ncc": 0.1724,
+      "log_gabor_energy_ncc": 0.5855
+    },
+    "eye_socket_hollow": {
+      "lifted_ncc": 0.4466,
+      "hessian_valley_ncc": 0.1464,
+      "log_gabor_energy_ncc": 0.5315
+    },
+    "under_eye_trough": {
+      "lifted_ncc": 0.9036,
+      "hessian_valley_ncc": 0.5522,
+      "log_gabor_energy_ncc": 0.33
+    },
+    "inner_eyelid_core": {
+      "lifted_ncc": 0.5079,
+      "hessian_valley_ncc": 0.1679,
+      "log_gabor_energy_ncc": 0.4055
+    }
+  }
+}
