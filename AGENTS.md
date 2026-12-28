@@ -31,3 +31,14 @@ Make the strongest technically justified effort to improve and analyze the CCTV 
 
 ## Working style
 Be proactive. Read the source, run safe reproducible experiments when compute is available, install or propose suitable tools when missing, and explain concrete blockers. Prefer a measured experiment over a blanket refusal. When a method fails, report its exact input, configuration, metrics, visual artifacts, and scope of failure.
+
+
+## Mandatory end-to-end execution protocol
+- Before work, read `MODEL_GUIDANCE/END_TO_END_RECONSTRUCTION_PROTOCOL_FA.md`. It is the detailed operational protocol for every independent model/agent.
+- Each model/agent must execute the full workflow independently from repository/data audit through experiments, candidate generation, validation, iteration, and final report. Do not split the work by default, delegate the core task, or stop after a plan.
+- Do not impose a project-wide ban on generative or diffusion methods. The non-generative pipeline is a control/baseline, not a ceiling on the experiment.
+- Generate multiple candidate reconstructions and compare them under the same evidence and validation protocol. Keep model-estimated outputs as explicit experimental candidates.
+- Prevent iterative drift: every cycle must return to immutable original frames and reference images; never use a generated candidate as the sole source for the next cycle.
+- Use bounded, hypothesis-driven iterations. If repeated cycles do not improve validated results, change the method or stop with a documented reason rather than repeating the same operation.
+- Do not treat L2 mixture ratios as percentages of real information. Do not rank restoration quality using similarity-to-input metrics alone.
+- Preserve all originals and prior deliverables. Write new results to versioned output folders and log exact provenance.
