@@ -1,5 +1,5 @@
 {
-  "purpose": "Verified multi-method consensus blueprint (0% generative face AI) to constrain future from-scratch facial reconstruction",
+  "purpose": "Evidence-constrained multi-method reference baseline (non-generative 0% AI control); this blueprint is not a ban on generative/diffusion reconstruction. Future experiments must compare non-generative, multi-frame, super-resolution, face-restoration, and generative candidates independently.",
   "runtime_s": 27.5,
   "cross_matrix_metrics": {
     "eye_brow_I2300": {
@@ -257,5 +257,12 @@
         "c55 f02345-2349 (I=2300)"
       ]
     }
+  },
+  "methodology_note": "The feature constraints and cross-matrix values describe the specific source frames and experiments recorded here. They are not absolute ground truth and must not suppress alternate model-estimated hypotheses. Keep generated candidates separate, traceable, and validated against immutable source frames.",
+  "generative_methods_policy": {
+    "allowed_as_experimental_candidates": true,
+    "required_label": "MODEL-ESTIMATED / UNVERIFIED",
+    "must_not_be_used_as": "untouched camera pixels, ground truth, or identity determination",
+    "iteration_rule": "Every iteration must return to immutable source frames and original references; never chain only from a generated output."
   }
 }
