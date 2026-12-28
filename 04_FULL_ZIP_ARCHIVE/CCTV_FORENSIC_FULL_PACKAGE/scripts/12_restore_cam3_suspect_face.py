@@ -7,7 +7,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-PROJ = "/home/antigravity/CCTV_FORENSIC_PROJECT"
+PROJ = os.environ.get("CCTV_PROJECT_DIR", "/home/antigravity/CCTV_FORENSIC_PROJECT")
 IN_C3 = os.path.join(PROJ, "extracted_frames", "additional_cameras", "cam3_w1_dense_25fps")
 MODELS = os.path.join(PROJ, "models")
 OUT_FACE = os.path.join(PROJ, "face_regions", "cam3_tracked_heads")
@@ -17,7 +17,7 @@ OUT_AI = os.path.join(PROJ, "experimental_ai_restoration", "cam3_suspect")
 OUT_COMP = os.path.join(PROJ, "comparisons", "cam3_suspect")
 OUT_FINAL = os.path.join(PROJ, "final_deliverables", "cam3_suspect")
 
-for d in [OUT_FACE, OUT_CONS, OUT_MF, OUT_AI, OUT_COMP, OUT_FINAL]:
+for d in [OUT_FACE, OUT_CONS, OUT_MF, OUT_AI, OUT_COMP, OUT_FINAL, os.path.join(PROJ, "quality_analysis")]:
     os.makedirs(d, exist_ok=True)
 
 # ---------------------------------------------------------
@@ -390,7 +390,7 @@ heatmaps = {}
 for tag, anchor_fi, mf_obj in [("subwinA_f535", 535, mf_A), ("subwinB_f542", 542, mf_B)]:
     orig = tracked_crops[anchor_fi][0]
     val_rows.append(eval_pair(orig, cons_res[anchor_fi]["nlm"], tag, "cons_02_nlm"))
-    val_rows.append(eval_pair(orig, cons_res[anchor_fi]["motion_rl"], tag, "cons_04_motion_rl"))
+    val_rows.append(eval_pair(orig, cons_res[anchor_fi]["iso_rl"], tag, "cons_05_isotropic_rl_assumed_psf"))
     val_rows.append(eval_pair(orig, cons_res[anchor_fi]["final_1x"], tag, "cons_06_conservative_final"))
     val_rows.append(eval_pair(orig, mf_obj["median"], tag, "mf_01_temporal_median"))
     val_rows.append(eval_pair(orig, mf_obj["tmean"], tag, "mf_02_trimmed_mean"))
@@ -445,7 +445,7 @@ for tag, anchor_fi, mf_obj in [("subwinA_f535", 535, mf_A), ("subwinB_f542", 542
     panels = [
         (tracked_crops[anchor_fi][0], f"Original f{anchor_fi} [A]", (25,75,25)),
         (cons_res[anchor_fi]["nlm"], "Cons: NLM Denoise [B]", (25,60,100)),
-        (cons_res[anchor_fi]["motion_rl"], "Cons: Motion-RL Deblur [B]", (25,60,100)),
+        (cons_res[anchor_fi]["iso_rl"], "Isotropic RL (assumed PSF)", (25,60,100)),
         (mf_obj["tmean"], "MF 9f Trimmed Mean [B]", (25,90,90)),
         (mf_obj["sr2x_rl"], "MF 9f Shift+Add 2x [B]", (25,90,90)),
         (ai_out[tag]["real_esrgan_x2"], "AI: Real-ESRGAN x2 [C]", (130,25,25)),

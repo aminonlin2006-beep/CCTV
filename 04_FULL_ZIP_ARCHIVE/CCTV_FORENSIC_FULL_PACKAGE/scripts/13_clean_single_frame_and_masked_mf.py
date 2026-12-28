@@ -3,7 +3,7 @@ import onnxruntime as ort
 from skimage.metrics import structural_similarity as ssim, peak_signal_noise_ratio as psnr
 from PIL import Image, ImageDraw
 
-PROJ = "/home/antigravity/CCTV_FORENSIC_PROJECT"
+PROJ = os.environ.get("CCTV_PROJECT_DIR", "/home/antigravity/CCTV_FORENSIC_PROJECT")
 IN_C3 = os.path.join(PROJ, "extracted_frames", "additional_cameras", "cam3_w1_dense_25fps")
 IN_HEADS = os.path.join(PROJ, "face_regions", "cam3_tracked_heads")
 IN_CONS = os.path.join(PROJ, "conservative_restoration", "cam3_suspect")
@@ -138,12 +138,13 @@ clean_metrics = []
 for fi, desc in [(535, "Side profile: hat + ear + nose + hand"), (542, "Best lower face: nose + mustache + cheek + collar")]:
     orig = cv2.imread(os.path.join(IN_CONS, f"f{fi:05d}", "00_original.png"))
     nlm = cv2.imread(os.path.join(IN_CONS, f"f{fi:05d}", "02_denoised_nlm.png"))
-    mrl = cv2.imread(os.path.join(IN_CONS, f"f{fi:05d}", "04_directional_rl_deblur.png"))
+    # Script 12 no longer produces a directional motion-RL image (no valid exposure PSF).
+    irl = cv2.imread(os.path.join(IN_CONS, f"f{fi:05d}", "05_isotropic_rl_blend.png"))
     cons2x = cv2.imread(os.path.join(IN_CONS, f"f{fi:05d}", "06_conservative_final_lanczos2x.png"))
     required_images = {
         "original": orig,
         "nlm": nlm,
-        "motion_rl": mrl,
+        "isotropic_rl": irl,
         "conservative_2x": cons2x,
     }
     unreadable = [name for name, image in required_images.items() if image is None or image.size == 0]
@@ -172,7 +173,7 @@ for fi, desc in [(535, "Side profile: hat + ear + nose + hand"), (542, "Best low
             "edge_corr": round(edge_corr(orig, pb), 4),
         })
     # Also add conservative metrics
-    for mn, im_o in [("cons_nlm", nlm), ("cons_motion_rl", mrl)]:
+    for mn, im_o in [("cons_nlm", nlm), ("cons_isotropic_rl_assumed_psf", irl)]:
         clean_metrics.append({
             "frame": f"f{fi}", "model": mn,
             "ssim_vs_orig": round(float(ssim(orig, im_o, channel_axis=2)), 4),
@@ -190,7 +191,7 @@ for fi, desc in [(535, "Side profile: hat + ear + nose + hand"), (542, "Best low
     panels = [
         (orig, f"Original f{fi} [A]", (25,75,25)),
         (nlm, "Cons: NLM Denoise [B]", (25,60,100)),
-        (mrl, "Cons: Motion-RL Deblur [B]", (25,60,100)),
+        (irl, "Isotropic RL (assumed PSF)", (25,60,100)),
         (cons2x, "Cons: Final 2x [B]", (25,60,100)),
         (outs["span_x4"], "AI: SPAN x4 [C]", (130,25,25)),
         (outs["real_esrgan_x2"], "AI: Real-ESRGAN x2 [C]", (130,25,25)),
