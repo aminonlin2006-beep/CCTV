@@ -151,9 +151,9 @@ for fi in [534, 535, 536, 540, 544, 550]:
         cv2.imwrite(os.path.join(OUT_FINAL, f"cam3_full_original_f{fi:05d}.png"), im)
 
 # ---------------------------------------------------------
-# 2. Conservative Signal Processing + Directional Motion Deblur [B]
+# 2. Conservative Signal Processing; deconvolution kept experimental [B]
 # ---------------------------------------------------------
-print("=== 2. Running conservative restoration + directional motion deblur ===")
+print("=== 2. Running conservative restoration (no unvalidated directional PSF) ===")
 def make_gaussian_psf(size=5, sigma=0.8):
     ax = np.linspace(-(size//2), size//2, size)
     xx, yy = np.meshgrid(ax, ax)
