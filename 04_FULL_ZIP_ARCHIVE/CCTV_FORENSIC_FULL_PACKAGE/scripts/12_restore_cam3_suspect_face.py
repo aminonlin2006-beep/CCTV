@@ -197,14 +197,16 @@ def run_conservative_face(fi):
     l2 = clahe.apply(l)
     s3 = cv2.cvtColor(cv2.merge([l2, a, b]), cv2.COLOR_LAB2BGR)
     cv2.imwrite(os.path.join(d, "03_exposure_clahe_lab.png"), s3)
-    # 04 Directional Motion-Blur Richardson-Lucy (using measured head velocity!)
-    mpsf, mlen = make_motion_psf(vx, vy, shutter_frac=0.55)
+    # 04 Do NOT infer exposure blur from inter-frame head velocity.
+    # Frame-to-frame displacement is not the within-exposure motion path.
+    # Keep the conservative result as the default; evaluate deconvolution
+    # only in a separate experiment with an independently justified PSF.
     lf = np.clip(l2.astype(np.float32) / 255.0, 1e-4, 1.0)
-    mrl = richardson_lucy(lf, mpsf, num_iter=7, clip=True)
-    l4 = np.clip((0.5 * mrl + 0.5 * lf) * 255.0, 0, 255).astype(np.uint8)
-    s4 = cv2.cvtColor(cv2.merge([l4, a, b]), cv2.COLOR_LAB2BGR)
-    cv2.imwrite(os.path.join(d, "04_directional_rl_deblur.png"), s4)
-    # 05 Isotropic RL blend
+    s4 = s3.copy()
+    mlen = None
+    cv2.imwrite(os.path.join(d, "04_motion_rl_skipped_no_valid_exposure_psf.png"), s4)
+    # 05 Isotropic RL blend remains an experimental Gaussian-PSF variant only;
+    # it is not treated as a physically estimated camera blur model.
     gpsf = make_gaussian_psf(5, 0.8)
     grl = richardson_lucy(lf, gpsf, num_iter=6, clip=True)
     l5 = np.clip((0.5 * grl + 0.5 * lf) * 255.0, 0, 255).astype(np.uint8)
@@ -215,7 +217,7 @@ def run_conservative_face(fi):
     usm = cv2.addWeighted(s4, 1.20, blur, -0.20, 0)
     s6 = cv2.resize(usm, (crop.shape[1]*2, crop.shape[0]*2), interpolation=cv2.INTER_LANCZOS4)
     cv2.imwrite(os.path.join(d, "06_conservative_final_lanczos2x.png"), s6)
-    return {"orig": crop, "deblock": s1, "nlm": s2, "clahe": s3, "motion_rl": s4, "iso_rl": s5, "final_1x": usm, "final_2x": s6, "motion_psf_len": round(mlen, 2)}
+    return {"orig": crop, "deblock": s1, "nlm": s2, "clahe": s3, "motion_rl": s4, "iso_rl": s5, "final_1x": usm, "final_2x": s6, "motion_psf_len": mlen, "motion_rl_status": "skipped: no independently validated exposure-time PSF"}
 
 cons_res = {}
 for fi in [534, 535, 536, 538, 540, 542, 550]:
