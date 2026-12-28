@@ -16,6 +16,7 @@
   - `CLIPS/ADVANCED_3METHODS/` — ۳ روش مهندسی تصویر مجزا (۰٪ AI چهره‌ساز): برجستگی ۲٫۵ بعدی `Frankot–Chellappa`، دماغ `Viterbi+TV-L1` (`chord-RMSE=0.038`) و دهان `PCA+Retinex+log(R/G)`
   - `CLIPS/CROSS_MATRIX_3x4/` — ماتریس کامل توافق ۳ روش مستقل روی چشم/ابرو، دماغ، لب/سبیل (`6/6` هدف با اجماع قوی **`3/3`**, `HP-NCC = 0.708–0.861`) + نقشه مرجع بازسازی
   - `CLIPS/EYE_SPECIALIST/` — تحلیل تخصصی چشم، زیر چشم و کاسه چشم با **`Hessian Valley + Log-Gabor Phase + Bilateral Detail`** روی داده‌های اجماع‌شده (۰٪ AI)
+  - `CLIPS/EYE_PRO_RECON/` — بازسازی حرفه‌ای نزدیک ناحیه چشم، ابرو و زیر چشم بر اساس داده‌های واقعی `I=2300+2350` (**AI-ESTIMATED / سند قطعی نیست**)
   - `CLIPS/FINAL_PACKAGE/` — بسته نهایی شامل `images/` (۹ عکس)، `videos/` (۷ ویدیوی MP4 تقویت‌شده) و `audio_voice_only/` (جداسازی صدای انسان با `DNS64 + Silero VAD`)
 
 ## لینک‌های مرتبط در گوگل درایو
