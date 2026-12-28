@@ -1,0 +1,402 @@
+{
+ "bicubic": {
+  "eyes": {
+   "psnr": 23.88,
+   "ssim": 0.727,
+   "hf_ncc": 0.454,
+   "hf_energy": 0.36
+  },
+  "nose_mouth": {
+   "psnr": 24.86,
+   "ssim": 0.712,
+   "hf_ncc": 0.441,
+   "hf_energy": 0.33
+  },
+  "face": {
+   "psnr": 23.82,
+   "ssim": 0.687,
+   "hf_ncc": 0.454,
+   "hf_energy": 0.35
+  }
+ },
+ "gauss0.7_control": {
+  "eyes": {
+   "psnr": 22.57,
+   "ssim": 0.676,
+   "hf_ncc": 0.405,
+   "hf_energy": 0.23
+  },
+  "nose_mouth": {
+   "psnr": 23.71,
+   "ssim": 0.657,
+   "hf_ncc": 0.394,
+   "hf_energy": 0.21
+  },
+  "face": {
+   "psnr": 22.53,
+   "ssim": 0.629,
+   "hf_ncc": 0.41,
+   "hf_energy": 0.22
+  }
+ },
+ "NLM": {
+  "eyes": {
+   "psnr": 23.86,
+   "ssim": 0.727,
+   "hf_ncc": 0.457,
+   "hf_energy": 0.35
+  },
+  "nose_mouth": {
+   "psnr": 24.67,
+   "ssim": 0.698,
+   "hf_ncc": 0.44,
+   "hf_energy": 0.3
+  },
+  "face": {
+   "psnr": 23.76,
+   "ssim": 0.682,
+   "hf_ncc": 0.454,
+   "hf_energy": 0.35
+  }
+ },
+ "fusion9": {
+  "eyes": {
+   "psnr": 23.94,
+   "ssim": 0.729,
+   "hf_ncc": 0.465,
+   "hf_energy": 0.36
+  },
+  "nose_mouth": {
+   "psnr": 24.91,
+   "ssim": 0.715,
+   "hf_ncc": 0.447,
+   "hf_energy": 0.33
+  },
+  "face": {
+   "psnr": 23.88,
+   "ssim": 0.69,
+   "hf_ncc": 0.465,
+   "hf_energy": 0.35
+  }
+ },
+ "FBCNN": {
+  "eyes": {
+   "psnr": 23.88,
+   "ssim": 0.729,
+   "hf_ncc": 0.46,
+   "hf_energy": 0.35
+  },
+  "nose_mouth": {
+   "psnr": 24.85,
+   "ssim": 0.713,
+   "hf_ncc": 0.445,
+   "hf_energy": 0.32
+  },
+  "face": {
+   "psnr": 23.82,
+   "ssim": 0.688,
+   "hf_ncc": 0.46,
+   "hf_energy": 0.35
+  }
+ },
+ "SCUNet_psnr": {
+  "eyes": {
+   "psnr": 23.78,
+   "ssim": 0.728,
+   "hf_ncc": 0.454,
+   "hf_energy": 0.33
+  },
+  "nose_mouth": {
+   "psnr": 24.85,
+   "ssim": 0.714,
+   "hf_ncc": 0.467,
+   "hf_energy": 0.3
+  },
+  "face": {
+   "psnr": 23.84,
+   "ssim": 0.69,
+   "hf_ncc": 0.473,
+   "hf_energy": 0.34
+  }
+ },
+ "Restormer_motion": {
+  "eyes": {
+   "psnr": 23.88,
+   "ssim": 0.727,
+   "hf_ncc": 0.452,
+   "hf_energy": 0.37
+  },
+  "nose_mouth": {
+   "psnr": 24.97,
+   "ssim": 0.716,
+   "hf_ncc": 0.44,
+   "hf_energy": 0.35
+  },
+  "face": {
+   "psnr": 23.91,
+   "ssim": 0.69,
+   "hf_ncc": 0.451,
+   "hf_energy": 0.37
+  }
+ },
+ "Restormer_defocus": {
+  "eyes": {
+   "psnr": 23.73,
+   "ssim": 0.726,
+   "hf_ncc": 0.465,
+   "hf_energy": 0.39
+  },
+  "nose_mouth": {
+   "psnr": 24.62,
+   "ssim": 0.708,
+   "hf_ncc": 0.423,
+   "hf_energy": 0.35
+  },
+  "face": {
+   "psnr": 23.67,
+   "ssim": 0.688,
+   "hf_ncc": 0.459,
+   "hf_energy": 0.39
+  }
+ },
+ "SwinIR_psnr_x4": {
+  "eyes": {
+   "psnr": 24.32,
+   "ssim": 0.745,
+   "hf_ncc": 0.487,
+   "hf_energy": 0.6
+  },
+  "nose_mouth": {
+   "psnr": 25.57,
+   "ssim": 0.739,
+   "hf_ncc": 0.502,
+   "hf_energy": 0.48
+  },
+  "face": {
+   "psnr": 24.5,
+   "ssim": 0.713,
+   "hf_ncc": 0.531,
+   "hf_energy": 0.59
+  }
+ },
+ "RealESRGAN_x4plus": {
+  "eyes": {
+   "psnr": 23.51,
+   "ssim": 0.728,
+   "hf_ncc": 0.453,
+   "hf_energy": 0.67
+  },
+  "nose_mouth": {
+   "psnr": 25.31,
+   "ssim": 0.728,
+   "hf_ncc": 0.506,
+   "hf_energy": 0.64
+  },
+  "face": {
+   "psnr": 23.76,
+   "ssim": 0.69,
+   "hf_ncc": 0.497,
+   "hf_energy": 0.73
+  }
+ },
+ "realesr_general_x4v3": {
+  "eyes": {
+   "psnr": 23.68,
+   "ssim": 0.742,
+   "hf_ncc": 0.463,
+   "hf_energy": 0.69
+  },
+  "nose_mouth": {
+   "psnr": 25.72,
+   "ssim": 0.754,
+   "hf_ncc": 0.541,
+   "hf_energy": 0.59
+  },
+  "face": {
+   "psnr": 23.63,
+   "ssim": 0.704,
+   "hf_ncc": 0.52,
+   "hf_energy": 0.76
+  }
+ },
+ "SwinIR_gan_x4": {
+  "eyes": {
+   "psnr": 23.59,
+   "ssim": 0.717,
+   "hf_ncc": 0.449,
+   "hf_energy": 0.67
+  },
+  "nose_mouth": {
+   "psnr": 25.07,
+   "ssim": 0.715,
+   "hf_ncc": 0.445,
+   "hf_energy": 0.5
+  },
+  "face": {
+   "psnr": 23.9,
+   "ssim": 0.687,
+   "hf_ncc": 0.495,
+   "hf_energy": 0.62
+  }
+ },
+ "fusion9+SwinIR_psnr": {
+  "eyes": {
+   "psnr": 24.37,
+   "ssim": 0.747,
+   "hf_ncc": 0.485,
+   "hf_energy": 0.59
+  },
+  "nose_mouth": {
+   "psnr": 25.61,
+   "ssim": 0.741,
+   "hf_ncc": 0.5,
+   "hf_energy": 0.49
+  },
+  "face": {
+   "psnr": 24.5,
+   "ssim": 0.715,
+   "hf_ncc": 0.531,
+   "hf_energy": 0.6
+  }
+ },
+ "GFPGANv1.4": {
+  "eyes": {
+   "psnr": 22.43,
+   "ssim": 0.703,
+   "hf_ncc": 0.401,
+   "hf_energy": 0.71
+  },
+  "nose_mouth": {
+   "psnr": 24.43,
+   "ssim": 0.74,
+   "hf_ncc": 0.529,
+   "hf_energy": 0.77
+  },
+  "face": {
+   "psnr": 22.44,
+   "ssim": 0.679,
+   "hf_ncc": 0.411,
+   "hf_energy": 0.87
+  }
+ },
+ "CodeFormer_w0.5": {
+  "eyes": {
+   "psnr": 23.26,
+   "ssim": 0.738,
+   "hf_ncc": 0.414,
+   "hf_energy": 0.75
+  },
+  "nose_mouth": {
+   "psnr": 23.39,
+   "ssim": 0.705,
+   "hf_ncc": 0.388,
+   "hf_energy": 0.72
+  },
+  "face": {
+   "psnr": 22.96,
+   "ssim": 0.677,
+   "hf_ncc": 0.439,
+   "hf_energy": 0.84
+  }
+ },
+ "CodeFormer_w1.0": {
+  "eyes": {
+   "psnr": 23.66,
+   "ssim": 0.74,
+   "hf_ncc": 0.443,
+   "hf_energy": 0.78
+  },
+  "nose_mouth": {
+   "psnr": 24.71,
+   "ssim": 0.732,
+   "hf_ncc": 0.427,
+   "hf_energy": 0.71
+  },
+  "face": {
+   "psnr": 23.54,
+   "ssim": 0.694,
+   "hf_ncc": 0.468,
+   "hf_energy": 0.84
+  }
+ },
+ "RestoreFormer": {
+  "eyes": {
+   "psnr": 22.0,
+   "ssim": 0.637,
+   "hf_ncc": 0.291,
+   "hf_energy": 0.83
+  },
+  "nose_mouth": {
+   "psnr": 23.61,
+   "ssim": 0.65,
+   "hf_ncc": 0.288,
+   "hf_energy": 0.82
+  },
+  "face": {
+   "psnr": 22.44,
+   "ssim": 0.624,
+   "hf_ncc": 0.375,
+   "hf_energy": 0.88
+  }
+ },
+ "RestoreFormer++": {
+  "eyes": {
+   "psnr": 23.62,
+   "ssim": 0.712,
+   "hf_ncc": 0.443,
+   "hf_energy": 0.81
+  },
+  "nose_mouth": {
+   "psnr": 24.83,
+   "ssim": 0.71,
+   "hf_ncc": 0.474,
+   "hf_energy": 0.84
+  },
+  "face": {
+   "psnr": 23.13,
+   "ssim": 0.667,
+   "hf_ncc": 0.453,
+   "hf_energy": 0.89
+  }
+ },
+ "ResShift_seed0": {
+  "eyes": {
+   "psnr": 24.7,
+   "ssim": 0.749,
+   "hf_ncc": 0.529,
+   "hf_energy": 0.66
+  },
+  "nose_mouth": {
+   "psnr": 25.8,
+   "ssim": 0.756,
+   "hf_ncc": 0.563,
+   "hf_energy": 0.67
+  },
+  "face": {
+   "psnr": 24.24,
+   "ssim": 0.704,
+   "hf_ncc": 0.51,
+   "hf_energy": 0.73
+  }
+ },
+ "ResShift_seed1": {
+  "eyes": {
+   "psnr": 24.21,
+   "ssim": 0.752,
+   "hf_ncc": 0.454,
+   "hf_energy": 0.61
+  },
+  "nose_mouth": {
+   "psnr": 25.86,
+   "ssim": 0.757,
+   "hf_ncc": 0.569,
+   "hf_energy": 0.62
+  },
+  "face": {
+   "psnr": 24.28,
+   "ssim": 0.713,
+   "hf_ncc": 0.512,
+   "hf_energy": 0.67
+  }
+ }
+}

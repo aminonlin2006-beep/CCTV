@@ -1,0 +1,122 @@
+{
+ "raw_bicubic": {
+  "heldout_rmse": 9.0,
+  "hf_ncc": 0.91,
+  "chance_p95": 0.123,
+  "reproj_rmse": 1.37
+ },
+ "gauss0.5_control": {
+  "heldout_rmse": 8.67,
+  "hf_ncc": 0.921,
+  "chance_p95": 0.135,
+  "reproj_rmse": 3.54
+ },
+ "gauss0.8_control": {
+  "heldout_rmse": 9.34,
+  "hf_ncc": 0.928,
+  "chance_p95": 0.133,
+  "reproj_rmse": 6.88
+ },
+ "gauss1.2_control": {
+  "heldout_rmse": 11.43,
+  "hf_ncc": 0.919,
+  "chance_p95": 0.143,
+  "reproj_rmse": 10.44
+ },
+ "NLM": {
+  "heldout_rmse": 8.97,
+  "hf_ncc": 0.91,
+  "chance_p95": 0.135,
+  "reproj_rmse": 1.56
+ },
+ "FBCNN": {
+  "heldout_rmse": 8.96,
+  "hf_ncc": 0.911,
+  "chance_p95": 0.102,
+  "reproj_rmse": 1.69
+ },
+ "SCUNet_psnr": {
+  "heldout_rmse": 8.87,
+  "hf_ncc": 0.919,
+  "chance_p95": 0.127,
+  "reproj_rmse": 3.54
+ },
+ "Restormer_motion": {
+  "heldout_rmse": 9.18,
+  "hf_ncc": 0.905,
+  "chance_p95": 0.117,
+  "reproj_rmse": 1.65
+ },
+ "Restormer_defocus": {
+  "heldout_rmse": 11.6,
+  "hf_ncc": 0.887,
+  "chance_p95": 0.133,
+  "reproj_rmse": 6.0
+ },
+ "SwinIR_psnr_x4": {
+  "heldout_rmse": 10.14,
+  "hf_ncc": 0.901,
+  "chance_p95": 0.126,
+  "reproj_rmse": 3.69
+ },
+ "RealESRGAN_x4plus": {
+  "heldout_rmse": 10.02,
+  "hf_ncc": 0.879,
+  "chance_p95": 0.116,
+  "reproj_rmse": 5.55
+ },
+ "realesr_general_x4v3": {
+  "heldout_rmse": 10.81,
+  "hf_ncc": 0.888,
+  "chance_p95": 0.118,
+  "reproj_rmse": 4.86
+ },
+ "SwinIR_gan_x4": {
+  "heldout_rmse": 10.84,
+  "hf_ncc": 0.879,
+  "chance_p95": 0.098,
+  "reproj_rmse": 5.2
+ },
+ "GFPGANv1.4": {
+  "heldout_rmse": 11.91,
+  "hf_ncc": 0.849,
+  "chance_p95": 0.116,
+  "reproj_rmse": 5.82
+ },
+ "CodeFormer_w0.5": {
+  "heldout_rmse": 13.16,
+  "hf_ncc": 0.822,
+  "chance_p95": 0.11,
+  "reproj_rmse": 8.04
+ },
+ "CodeFormer_w1.0": {
+  "heldout_rmse": 14.1,
+  "hf_ncc": 0.841,
+  "chance_p95": 0.118,
+  "reproj_rmse": 7.72
+ },
+ "RestoreFormer": {
+  "heldout_rmse": 28.89,
+  "hf_ncc": 0.652,
+  "chance_p95": 0.082,
+  "reproj_rmse": 24.27
+ },
+ "RestoreFormer++": {
+  "heldout_rmse": 37.95,
+  "hf_ncc": 0.715,
+  "chance_p95": 0.092,
+  "reproj_rmse": 36.91
+ },
+ "fusion": {
+  "heldout_rmse": 8.69,
+  "hf_ncc": 0.915,
+  "chance_p95": 0.14,
+  "reproj_rmse": 3.21
+ },
+ "fusion+SwinIR_psnr": {
+  "heldout_rmse": 9.98,
+  "hf_ncc": 0.906,
+  "chance_p95": 0.13,
+  "reproj_rmse": 4.56
+ }
+}
