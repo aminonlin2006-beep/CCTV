@@ -12,16 +12,22 @@ OUT_MF = os.path.join(PROJ, "multi_frame_restoration", "cam3_suspect", "head_mas
 OUT_AI = os.path.join(PROJ, "experimental_ai_restoration", "cam3_suspect", "clean_single_frame")
 OUT_FINAL = os.path.join(PROJ, "final_deliverables", "cam3_suspect")
 OUT_COMP = os.path.join(PROJ, "comparisons", "cam3_suspect")
-for d in [OUT_MF, OUT_AI, OUT_COMP]:
+for d in [OUT_MF, OUT_AI, OUT_COMP, OUT_FINAL]:
     os.makedirs(d, exist_ok=True)
 
 # 1. Head-Only Masked Multi-Frame Fusion (f00528..f00534, anchor f00531 — completely clear of white doorframe!)
 print("=== 1. Head-only masked multi-frame fusion (f00528..f00534) ===")
 def load_head(fi):
-    return cv2.imread(os.path.join(IN_HEADS, f"cam3_f{fi:05d}_head.png"))
+    path = os.path.join(IN_HEADS, f"cam3_f{fi:05d}_head.png")
+    image = cv2.imread(path)
+    if image is None:
+        raise FileNotFoundError(f"Missing or unreadable tracked-head image: {path}")
+    return image
 
 anchor_fi = 532
 ref = load_head(anchor_fi)
+if ref is None or ref.size == 0:
+    raise RuntimeError(f"Anchor frame f{anchor_fi:05d} is empty or unreadable")
 h, w = ref.shape[:2]
 # Elliptical mask covering ONLY the head + hat + hand (excludes static floor & doorway!)
 mask = np.zeros((h, w), dtype=np.uint8)
@@ -33,6 +39,8 @@ shifts = [{"frame_idx": anchor_fi, "dx": 0.0, "dy": 0.0, "corr": 1.0, "accepted"
 criteria = (cv2.TERM_CRITERIA_EPS | cv2.TERM_CRITERIA_COUNT, 80, 1e-4)
 for fi in [528, 529, 530, 531, 533, 534]:
     im = load_head(fi)
+    if im.shape[:2] != (h, w):
+        raise ValueError(f"Tracked-head crop f{fi:05d} has shape {im.shape[:2]}, expected {(h, w)}")
     g = cv2.cvtColor(im, cv2.COLOR_BGR2GRAY).astype(np.float32)
     warp = np.eye(2, 3, dtype=np.float32)
     try:
@@ -67,6 +75,18 @@ print(f"  Head-masked MF: acc={sum(x['accepted'] for x in shifts)}/{len(shifts)}
 
 # 2. Clean Single-Frame AI Evaluation on f00542 (best mustache/nose/cheek view!) and f00535 (best side profile!)
 print("=== 2. Running AI models on CLEAN single-frame denoised crops (f535, f542) ===")
+model_names = [
+    "span_kendata_x4.onnx",
+    "real_esrgan_x2.onnx",
+    "gfpgan_1.4.onnx",
+    "codeformer.onnx",
+    "restoreformer_plus_plus.onnx",
+]
+missing_models = [os.path.join(MODELS, name) for name in model_names
+                  if not os.path.isfile(os.path.join(MODELS, name))]
+if missing_models:
+    raise FileNotFoundError("Required ONNX model files are missing:\n" + "\n".join(missing_models))
+
 opts = ort.SessionOptions()
 opts.intra_op_num_threads = 4
 sess_span = ort.InferenceSession(os.path.join(MODELS, "span_kendata_x4.onnx"), sess_options=opts, providers=["CPUExecutionProvider"])
@@ -120,6 +140,15 @@ for fi, desc in [(535, "Side profile: hat + ear + nose + hand"), (542, "Best low
     nlm = cv2.imread(os.path.join(IN_CONS, f"f{fi:05d}", "02_denoised_nlm.png"))
     mrl = cv2.imread(os.path.join(IN_CONS, f"f{fi:05d}", "04_directional_rl_deblur.png"))
     cons2x = cv2.imread(os.path.join(IN_CONS, f"f{fi:05d}", "06_conservative_final_lanczos2x.png"))
+    required_images = {
+        "original": orig,
+        "nlm": nlm,
+        "motion_rl": mrl,
+        "conservative_2x": cons2x,
+    }
+    unreadable = [name for name, image in required_images.items() if image is None or image.size == 0]
+    if unreadable:
+        raise FileNotFoundError(f"Missing or unreadable CAM3 f{fi:05d} inputs: {', '.join(unreadable)}")
     
     od = os.path.join(OUT_AI, f"f{fi:05d}")
     os.makedirs(os.path.join(od, "raw"), exist_ok=True)
