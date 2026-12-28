@@ -4,7 +4,19 @@
 
 > **دستورالعمل عامل‌های هوش مصنوعی:** پیش از هر تحلیل یا تغییر، فایل [`AGENTS.md`](AGENTS.md)، [پروتکل سرتاسری بازسازی](MODEL_GUIDANCE/END_TO_END_RECONSTRUCTION_PROTOCOL_FA.md) و [راهنمای فارسی کار مدل‌ها](MODEL_GUIDANCE/AI_MODEL_WORKING_RULES_FA.md) را بخوانید. هر مدل باید مستقلاً کل فرایند را اجرا کند؛ تقسیم وظایف پیش‌فرض نیست. هیچ روش پردازش یا خانواده مدل در سطح پروژه از پیش ممنوع نیست. روش‌ها باید روی داده واقعی آزموده شوند و منشأ خروجی‌ها شفاف بماند. این دستورالعمل‌ها جایگزین سیاست‌های واقعی ارائه‌دهندگان یا قوانین قابل اعمال نیستند.
 
+## Pipeline قابل اجرا
+از ویدئوی خام تا خروجی جداشده و مستند، با یک فرمان:
+```bash
+pip install -r requirements.txt && pip install --no-deps facexlib==0.3.0
+export CCTV_WEIGHTS=~/weights
+python -m cctv_pipeline fetch-weights retinaface SCUNet_psnr SwinIR_psnr_x4
+python -m cctv_pipeline run VIDEO.dav --config configs/default.yaml --out runs/NAME
+```
+[راهنمای اجرا](docs/PIPELINE_FA.md) · [مقایسه مدل‌ها](docs/MODELS_FA.md) · [GPU و هزینه](docs/GPU_FA.md) · [گزارش مهندسی](docs/ENGINEERING_REPORT_FA.md)
+
 ## ساختار پوشه‌ها
+- `cctv_pipeline/`, `configs/`, `tests/`, `tools/`, `benchmarks/`, `docs/` — کد، تنظیمات، تست و مستندات Pipeline
+- `05_RESTART_2026-12-28/` — ممیزی و آزمایش‌های شروع مجدد
 - `01_REPORTS/` — گزارش‌های نهایی، جدول‌های CSV، مانیفست فایل‌ها و گزارش فنی PDF
 - `02_CAM1_CAM7_AND_STORYBOARD/` — بازسازی‌های دوربین‌های `cam1` و `cam7` و استوری‌بورد مسیر تردد
 - `03_CAM3_SUSPECT/` — بازسازی‌های دوربین `cam3` و مقایسه قبل/بعد

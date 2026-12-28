@@ -1,0 +1,19 @@
+{
+  "source": "cam3_0155_01.mkv",
+  "empty_frames": [
+    0,
+    860
+  ],
+  "camera_shift": {
+    "dx": 0.002843119024646512,
+    "dy": -0.07739921886627599,
+    "response": 0.9384388057685192,
+    "usable": true
+  },
+  "wall_fit_residual_log_rgb": [
+    0.09012508189438408,
+    0.05640346208973529,
+    0.05365632360815673
+  ],
+  "assumption": "the wall is neutral grey; absolute colour is approximate"
+}

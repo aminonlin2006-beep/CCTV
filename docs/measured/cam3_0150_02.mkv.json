@@ -1,0 +1,44 @@
+{
+  "file": "cam3_0150_02.mkv",
+  "bytes": 1255385,
+  "sha256": "a44f8c0e44f54f6093069b7df7245c85e9d59d1e6577660ec1c8e04de4677a6d",
+  "container": "matroska,webm",
+  "codec": "hevc",
+  "profile": "Main",
+  "width": 1920,
+  "height": 1080,
+  "pixel_format": "yuv420p",
+  "color_range_tag": "tv",
+  "color_space_tag": null,
+  "color_primaries_tag": null,
+  "color_transfer_tag": null,
+  "declared_fps": "25/1",
+  "measured_fps": 25.0,
+  "frame_rate_mode": "variable",
+  "irregular_intervals": 2,
+  "timestamps_monotonic": true,
+  "first_pts": 0.0,
+  "last_pts": 9.521,
+  "duration_s": 9.561,
+  "frame_count": 232,
+  "video_kbps_measured": 1046.6,
+  "gop": {
+    "keyframes": 5,
+    "interval_min": 50,
+    "interval_max": 50,
+    "pattern_start": "IPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPIPPPPPPPPP",
+    "mean_bytes_by_type": {
+      "I": 92432.8,
+      "P": 3474.444933920705
+    }
+  },
+  "slice_qp": {
+    "slices": 232,
+    "min": 27,
+    "median": 29.0,
+    "max": 30,
+    "per_block_qp_varies": true,
+    "seconds_read": 20
+  },
+  "audio_streams": 0
+}

@@ -1,0 +1,12 @@
+# CAM3, segment cam3_01-55_02-00_from0s_01.mkv (frame n here = frame n+1400 of the earlier numbering)
+select: {start: 926, end: 966, max_window: 60, frames: [942, 945, 947, 958, 966]}
+color: {range: full}            # luma spans 0..255 with no step at 16/235 although the file is tagged "tv"
+face:
+  annotations: configs/cam3_0155_annotations.csv
+  detector: none                 # this small profile head is seeded by hand
+  roi: {frame: 947, x: 1010, y: 755, w: 62, h: 70}
+scene:
+  empty: [0, 860]                # nobody in view; checked against the camera position at run time
+  wall: [[[805, 730], [950, 730], [950, 940], [805, 940]], [[950, 700], [1150, 700], [1150, 810], [950, 810]]]
+render: {scale: 4, context: 2.0}
+models: {enhance: [SCUNet_psnr, SwinIR_psnr_x4], generative: []}

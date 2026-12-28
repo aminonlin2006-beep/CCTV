@@ -1,0 +1,8 @@
+{
+  "range": "full",
+  "range_reason": "set in config",
+  "luma_min": 0,
+  "luma_max": 255,
+  "matrix": "bt601",
+  "matrix_reason": "tag=None: ASSUMED bt601, absolute hue is approximate"
+}

@@ -2,3 +2,9 @@ _cache/
 _tmp*/
 *.tmp
 .DS_Store
+__pycache__/
+*.egg-info/
+.pytest_cache/
+runs/
+weights/
+bench_this_machine.json

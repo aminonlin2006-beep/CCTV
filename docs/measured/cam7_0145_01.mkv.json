@@ -1,0 +1,44 @@
+{
+  "file": "cam7_0145_01.mkv",
+  "bytes": 4284857,
+  "sha256": "44310c461c2b26476fd7afeb24b6c0cc2a475fb20f7b6ff0ca0f2af87087d65d",
+  "container": "matroska,webm",
+  "codec": "hevc",
+  "profile": "Main",
+  "width": 1920,
+  "height": 1080,
+  "pixel_format": "yuv420p",
+  "color_range_tag": "tv",
+  "color_space_tag": null,
+  "color_primaries_tag": null,
+  "color_transfer_tag": null,
+  "declared_fps": "25/1",
+  "measured_fps": 25.0,
+  "frame_rate_mode": "variable",
+  "irregular_intervals": 11,
+  "timestamps_monotonic": true,
+  "first_pts": 0.0,
+  "last_pts": 32.761,
+  "duration_s": 32.801,
+  "frame_count": 814,
+  "video_kbps_measured": 1041.6,
+  "gop": {
+    "keyframes": 17,
+    "interval_min": 50,
+    "interval_max": 50,
+    "pattern_start": "IPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPIPPPPPPPPP",
+    "mean_bytes_by_type": {
+      "I": 15688.35294117647,
+      "P": 5023.736511919699
+    }
+  },
+  "slice_qp": {
+    "slices": 501,
+    "min": 25,
+    "median": 29.0,
+    "max": 31,
+    "per_block_qp_varies": true,
+    "seconds_read": 20
+  },
+  "audio_streams": 0
+}

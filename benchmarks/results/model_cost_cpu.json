@@ -1,0 +1,58 @@
+{
+ "GFPGANv1.4": {
+  "model": "GFPGANv1.4",
+  "input_px": 512,
+  "cpu_seconds_2_threads": 2.51,
+  "gflops_2x_macs": 395.6,
+  "extra_ram_mb_float32": 481,
+  "weights_mb_float32": 330
+ },
+ "CodeFormer": {
+  "model": "CodeFormer",
+  "input_px": 512,
+  "cpu_seconds_2_threads": 5.04,
+  "gflops_2x_macs": 809.8,
+  "extra_ram_mb_float32": 299,
+  "weights_mb_float32": 359
+ },
+ "SwinIR_psnr_x4": {
+  "model": "SwinIR_psnr_x4",
+  "input_px": 128,
+  "cpu_seconds_2_threads": 5.23,
+  "gflops_2x_macs": 447.8,
+  "extra_ram_mb_float32": 269,
+  "weights_mb_float32": 45
+ },
+ "SCUNet_psnr": {
+  "model": "SCUNet_psnr",
+  "input_px": 128,
+  "cpu_seconds_2_threads": 0.41,
+  "gflops_2x_macs": 39.4,
+  "extra_ram_mb_float32": 37,
+  "weights_mb_float32": 68
+ },
+ "RealESRGAN_x4plus": {
+  "model": "RealESRGAN_x4plus",
+  "input_px": 128,
+  "cpu_seconds_2_threads": 2.58,
+  "gflops_2x_macs": 587.4,
+  "extra_ram_mb_float32": 218,
+  "weights_mb_float32": 64
+ },
+ "FBCNN": {
+  "model": "FBCNN",
+  "input_px": 128,
+  "cpu_seconds_2_threads": 0.34,
+  "gflops_2x_macs": 88.7,
+  "extra_ram_mb_float32": 0,
+  "weights_mb_float32": 274
+ },
+ "RestoreFormer": {
+  "model": "RestoreFormer",
+  "input_px": 512,
+  "cpu_seconds_2_threads": 4.36,
+  "gflops_2x_macs": 682.8,
+  "extra_ram_mb_float32": 532,
+  "weights_mb_float32": 277
+ }
+}

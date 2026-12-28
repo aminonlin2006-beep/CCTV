@@ -1,0 +1,700 @@
+{
+  "status": "ok",
+  "pipeline_version": "1.0.0",
+  "created_utc": "2026-12-28T23:27:22+00:00",
+  "source": "cam3_0155_01.mkv",
+  "source_sha256": "f769a603317cad89020dfcd0322160c5050c49963c146a92b8179d3e009854a3",
+  "source_unchanged": true,
+  "config": {
+    "select": {
+      "start": 926,
+      "end": 966,
+      "scan_step": 5,
+      "max_window": 60,
+      "frames": [
+        942,
+        945,
+        947,
+        958,
+        966
+      ]
+    },
+    "color": {
+      "range": "full",
+      "matrix": "auto"
+    },
+    "face": {
+      "detector": "none",
+      "min_score": 0.5,
+      "upscale": 1,
+      "roi": {
+        "frame": 947,
+        "x": 1010,
+        "y": 755,
+        "w": 62,
+        "h": 70
+      },
+      "parsing": false,
+      "annotations": "configs/cam3_0155_annotations.csv"
+    },
+    "scene": {
+      "empty": [
+        0,
+        860
+      ],
+      "empty_input": null,
+      "wall": [
+        [
+          [
+            805,
+            730
+          ],
+          [
+            950,
+            730
+          ],
+          [
+            950,
+            940
+          ],
+          [
+            805,
+            940
+          ]
+        ],
+        [
+          [
+            950,
+            700
+          ],
+          [
+            1150,
+            700
+          ],
+          [
+            1150,
+            810
+          ],
+          [
+            950,
+            810
+          ]
+        ]
+      ],
+      "white": 1.35,
+      "gamma": 0.42
+    },
+    "rank": {
+      "top": 5,
+      "min_face_px": 24,
+      "prefer_pose": null,
+      "weights": {
+        "visibility": 3.0,
+        "size": 2.0,
+        "exposure": 1.0,
+        "contrast": 1.0,
+        "sharpness": 1.0,
+        "motion": 1.0,
+        "confidence": 1.5,
+        "pose": 1.0
+      }
+    },
+    "render": {
+      "scale": 4,
+      "context": 2.0
+    },
+    "models": {
+      "enhance": [
+        "SCUNet_psnr",
+        "SwinIR_psnr_x4"
+      ],
+      "generative": [],
+      "codeformer_w": 1.0
+    },
+    "multiframe": {
+      "enabled": true,
+      "min_zncc": 0.9,
+      "max_frames": 9
+    },
+    "runtime": {
+      "device": "auto",
+      "half": true,
+      "batch": 4,
+      "tile": 512,
+      "threads": 0
+    }
+  },
+  "color": {
+    "range": "full",
+    "range_reason": "set in config",
+    "luma_min": 0,
+    "luma_max": 255,
+    "matrix": "bt601",
+    "matrix_reason": "tag=None: ASSUMED bt601, absolute hue is approximate"
+  },
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39",
+    "numpy": "2.5.5",
+    "cv2": "5.1.0",
+    "torch": "2.16.0+cu132",
+    "spandrel": "0.4.2",
+    "onnxruntime": "1.32.0",
+    "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers"
+  },
+  "seconds": 57.2,
+  "stage_seconds": {
+    "probe": 4.42,
+    "compression artefacts": 4.15,
+    "empty scene and light field": 4.25,
+    "track head 1": 0.09,
+    "extract evidence": 2.25,
+    "plain views, subject 1": 0.27,
+    "SCUNet_psnr, subject 1": 5.19,
+    "SwinIR_psnr_x4, subject 1": 33.23,
+    "multi-frame check, subject 1": 0.11
+  },
+  "skipped": [],
+  "outputs": [
+    {
+      "file": "B_non_generative_enhancement/subject1/f769a603_f000942_plain.png",
+      "group": "B",
+      "label": "PROCESSING-RECOVERED",
+      "output_sha256": "5ad483ea231ced6a6390ce40e18a5f01b27013db2b29f17469f4bd3420eeb7c3",
+      "scale": 4,
+      "input_enlarged": 1.0,
+      "method": "one Lanczos resampling of the original planes",
+      "frame_id": "f769a603_f000942",
+      "source_index": 942,
+      "head_center": [
+        1040.0386371910572,
+        791.2914635762572
+      ],
+      "crop_px": 140
+    },
+    {
+      "file": "B_non_generative_enhancement/subject1/f769a603_f000942_light.png",
+      "group": "B",
+      "label": "PROCESSING-RECOVERED",
+      "output_sha256": "91cc81ec39fa9277a165b20dc38bce11140a488fc32dd87974e571bf619e19eb",
+      "scale": 4,
+      "input_enlarged": 1.0,
+      "method": "light-normalised with the empty scene, one resampling",
+      "frame_id": "f769a603_f000942",
+      "source_index": 942,
+      "head_center": [
+        1040.0386371910572,
+        791.2914635762572
+      ],
+      "crop_px": 140
+    },
+    {
+      "file": "B_non_generative_enhancement/subject1/f769a603_f000945_plain.png",
+      "group": "B",
+      "label": "PROCESSING-RECOVERED",
+      "output_sha256": "256a109ee2391655a29e1820f86c48c00f01e812b3cf0d56ded2db13364c5dfb",
+      "scale": 4,
+      "input_enlarged": 1.0,
+      "method": "one Lanczos resampling of the original planes",
+      "frame_id": "f769a603_f000945",
+      "source_index": 945,
+      "head_center": [
+        1040.3476066887379,
+        789.6756462678313
+      ],
+      "crop_px": 140
+    },
+    {
+      "file": "B_non_generative_enhancement/subject1/f769a603_f000945_light.png",
+      "group": "B",
+      "label": "PROCESSING-RECOVERED",
+      "output_sha256": "68a5079187b1b689000c3f1c1227d232ac5acb431ebcdb9adc005544c1bb2347",
+      "scale": 4,
+      "input_enlarged": 1.0,
+      "method": "light-normalised with the empty scene, one resampling",
+      "frame_id": "f769a603_f000945",
+      "source_index": 945,
+      "head_center": [
+        1040.3476066887379,
+        789.6756462678313
+      ],
+      "crop_px": 140
+    },
+    {
+      "file": "B_non_generative_enhancement/subject1/f769a603_f000947_plain.png",
+      "group": "B",
+      "label": "PROCESSING-RECOVERED",
+      "output_sha256": "e8ec066b1eb9ee3d330f575a866d5586137a98a3b8527b5c8d5248a68409a092",
+      "scale": 4,
+      "input_enlarged": 1.0,
+      "method": "one Lanczos resampling of the original planes",
+      "frame_id": "f769a603_f000947",
+      "source_index": 947,
+      "head_center": [
+        1041.0,
+        790.0
+      ],
+      "crop_px": 140
+    },
+    {
+      "file": "B_non_generative_enhancement/subject1/f769a603_f000947_light.png",
+      "group": "B",
+      "label": "PROCESSING-RECOVERED",
+      "output_sha256": "7e42002f80e18c6f2ef2d27f12ee21df35c67fac5d489b2b76bf73a25dd97554",
+      "scale": 4,
+      "input_enlarged": 1.0,
+      "method": "light-normalised with the empty scene, one resampling",
+      "frame_id": "f769a603_f000947",
+      "source_index": 947,
+      "head_center": [
+        1041.0,
+        790.0
+      ],
+      "crop_px": 140
+    },
+    {
+      "file": "B_non_generative_enhancement/subject1/f769a603_f000958_plain.png",
+      "group": "B",
+      "label": "PROCESSING-RECOVERED",
+      "output_sha256": "9ce1739096be8e923728d86031df7d54a018e433cace93bd76915029b5fc3ee8",
+      "scale": 4,
+      "input_enlarged": 1.0,
+      "method": "one Lanczos resampling of the original planes",
+      "frame_id": "f769a603_f000958",
+      "source_index": 958,
+      "head_center": [
+        1048.3624157607555,
+        797.4902737447992
+      ],
+      "crop_px": 140
+    },
+    {
+      "file": "B_non_generative_enhancement/subject1/f769a603_f000958_light.png",
+      "group": "B",
+      "label": "PROCESSING-RECOVERED",
+      "output_sha256": "b1e1ba005d402f8df43e00a06732f7de3f9ebaf3c1e9ae6647826512b68eacc3",
+      "scale": 4,
+      "input_enlarged": 1.0,
+      "method": "light-normalised with the empty scene, one resampling",
+      "frame_id": "f769a603_f000958",
+      "source_index": 958,
+      "head_center": [
+        1048.3624157607555,
+        797.4902737447992
+      ],
+      "crop_px": 140
+    },
+    {
+      "file": "B_non_generative_enhancement/subject1/f769a603_f000966_plain.png",
+      "group": "B",
+      "label": "PROCESSING-RECOVERED",
+      "output_sha256": "80baa64850c58bac1b847910ce6c134321feedf25da5dbb82947b7894a7f48e9",
+      "scale": 4,
+      "input_enlarged": 1.0,
+      "method": "one Lanczos resampling of the original planes",
+      "frame_id": "f769a603_f000966",
+      "source_index": 966,
+      "head_center": [
+        1065.550776720047,
+        810.0277165612206
+      ],
+      "crop_px": 140
+    },
+    {
+      "file": "B_non_generative_enhancement/subject1/f769a603_f000966_light.png",
+      "group": "B",
+      "label": "PROCESSING-RECOVERED",
+      "output_sha256": "a625bc2986c5e92d09237ae385aaefbd56bb0628683c993e2a5ba1b19313c059",
+      "scale": 4,
+      "input_enlarged": 1.0,
+      "method": "light-normalised with the empty scene, one resampling",
+      "frame_id": "f769a603_f000966",
+      "source_index": 966,
+      "head_center": [
+        1065.550776720047,
+        810.0277165612206
+      ],
+      "crop_px": 140
+    },
+    {
+      "file": "B_non_generative_enhancement/subject1/f769a603_f000942_SCUNet_psnr.png",
+      "group": "B",
+      "label": "MODEL-ESTIMATED",
+      "output_sha256": "e08f59c0b4a1a5479a67bffc75799e8a55934ad20351ed416cd030074efdb278",
+      "scale": 4,
+      "input_enlarged": 1.0,
+      "alignment": null,
+      "seconds": 0.592,
+      "runtime": {
+        "device": "cpu",
+        "dtype": "torch.float32",
+        "peak_vram_mb": null
+      },
+      "model": "SCUNet_psnr",
+      "weights_sha256": "fa78899ba2caec9d235a900e91d96c689da71c42029230c2028b00f09f809c2e",
+      "licence": "Apache-2.0",
+      "family": "denoise",
+      "input": "light-normalised with the empty scene",
+      "frame_id": "f769a603_f000942",
+      "source_index": 942,
+      "head_center": [
+        1040.0386371910572,
+        791.2914635762572
+      ],
+      "crop_px": 140,
+      "change_vs_input": {
+        "consistency_psnr": 29.552838219756513,
+        "consistency_ssim": 0.9359214305877686,
+        "lpips_to_plain_upscale": null,
+        "geometry_shift": {
+          "median_px": 0.1058148518204689,
+          "p95_px": 0.2939360737800598
+        },
+        "fine_detail_ratio": 0.7534258281145764,
+        "meaning": "difference from the input image only; not accuracy, not identity"
+      }
+    },
+    {
+      "file": "B_non_generative_enhancement/subject1/f769a603_f000945_SCUNet_psnr.png",
+      "group": "B",
+      "label": "MODEL-ESTIMATED",
+      "output_sha256": "3cca74581131e6c4327fd9e4915679f7e9ff730b43d0105ebd9948b708d048e9",
+      "scale": 4,
+      "input_enlarged": 1.0,
+      "alignment": null,
+      "seconds": 0.592,
+      "runtime": {
+        "device": "cpu",
+        "dtype": "torch.float32",
+        "peak_vram_mb": null
+      },
+      "model": "SCUNet_psnr",
+      "weights_sha256": "fa78899ba2caec9d235a900e91d96c689da71c42029230c2028b00f09f809c2e",
+      "licence": "Apache-2.0",
+      "family": "denoise",
+      "input": "light-normalised with the empty scene",
+      "frame_id": "f769a603_f000945",
+      "source_index": 945,
+      "head_center": [
+        1040.3476066887379,
+        789.6756462678313
+      ],
+      "crop_px": 140,
+      "change_vs_input": {
+        "consistency_psnr": 29.550092024313205,
+        "consistency_ssim": 0.9410765171051025,
+        "lpips_to_plain_upscale": null,
+        "geometry_shift": {
+          "median_px": 0.07903489470481873,
+          "p95_px": 0.26484233140945435
+        },
+        "fine_detail_ratio": 0.7622083149821428,
+        "meaning": "difference from the input image only; not accuracy, not identity"
+      }
+    },
+    {
+      "file": "B_non_generative_enhancement/subject1/f769a603_f000947_SCUNet_psnr.png",
+      "group": "B",
+      "label": "MODEL-ESTIMATED",
+      "output_sha256": "0aaecddcc42fdfd53de1d29cc781b135c9b28e90807461fd647ed37b6d9ee256",
+      "scale": 4,
+      "input_enlarged": 1.0,
+      "alignment": null,
+      "seconds": 0.592,
+      "runtime": {
+        "device": "cpu",
+        "dtype": "torch.float32",
+        "peak_vram_mb": null
+      },
+      "model": "SCUNet_psnr",
+      "weights_sha256": "fa78899ba2caec9d235a900e91d96c689da71c42029230c2028b00f09f809c2e",
+      "licence": "Apache-2.0",
+      "family": "denoise",
+      "input": "light-normalised with the empty scene",
+      "frame_id": "f769a603_f000947",
+      "source_index": 947,
+      "head_center": [
+        1041.0,
+        790.0
+      ],
+      "crop_px": 140,
+      "change_vs_input": {
+        "consistency_psnr": 29.26267194929427,
+        "consistency_ssim": 0.9366093277931213,
+        "lpips_to_plain_upscale": null,
+        "geometry_shift": {
+          "median_px": 0.0705120861530304,
+          "p95_px": 0.2338593304157257
+        },
+        "fine_detail_ratio": 0.7502664441533055,
+        "meaning": "difference from the input image only; not accuracy, not identity"
+      }
+    },
+    {
+      "file": "B_non_generative_enhancement/subject1/f769a603_f000958_SCUNet_psnr.png",
+      "group": "B",
+      "label": "MODEL-ESTIMATED",
+      "output_sha256": "050aed4ebb5581da6fc0501adaeaa7e848232bb12fed11432827ec1d568dfa39",
+      "scale": 4,
+      "input_enlarged": 1.0,
+      "alignment": null,
+      "seconds": 0.592,
+      "runtime": {
+        "device": "cpu",
+        "dtype": "torch.float32",
+        "peak_vram_mb": null
+      },
+      "model": "SCUNet_psnr",
+      "weights_sha256": "fa78899ba2caec9d235a900e91d96c689da71c42029230c2028b00f09f809c2e",
+      "licence": "Apache-2.0",
+      "family": "denoise",
+      "input": "light-normalised with the empty scene",
+      "frame_id": "f769a603_f000958",
+      "source_index": 958,
+      "head_center": [
+        1048.3624157607555,
+        797.4902737447992
+      ],
+      "crop_px": 140,
+      "change_vs_input": {
+        "consistency_psnr": 30.848854239183026,
+        "consistency_ssim": 0.9459990859031677,
+        "lpips_to_plain_upscale": null,
+        "geometry_shift": {
+          "median_px": 0.09692039340734482,
+          "p95_px": 0.3374297022819519
+        },
+        "fine_detail_ratio": 0.7365573768755928,
+        "meaning": "difference from the input image only; not accuracy, not identity"
+      }
+    },
+    {
+      "file": "B_non_generative_enhancement/subject1/f769a603_f000966_SCUNet_psnr.png",
+      "group": "B",
+      "label": "MODEL-ESTIMATED",
+      "output_sha256": "2da557b412b1ea26f6fbc8cfcb91ce09083037e161625bf9ca48de453050038f",
+      "scale": 4,
+      "input_enlarged": 1.0,
+      "alignment": null,
+      "seconds": 0.592,
+      "runtime": {
+        "device": "cpu",
+        "dtype": "torch.float32",
+        "peak_vram_mb": null
+      },
+      "model": "SCUNet_psnr",
+      "weights_sha256": "fa78899ba2caec9d235a900e91d96c689da71c42029230c2028b00f09f809c2e",
+      "licence": "Apache-2.0",
+      "family": "denoise",
+      "input": "light-normalised with the empty scene",
+      "frame_id": "f769a603_f000966",
+      "source_index": 966,
+      "head_center": [
+        1065.550776720047,
+        810.0277165612206
+      ],
+      "crop_px": 140,
+      "change_vs_input": {
+        "consistency_psnr": 31.153428299494944,
+        "consistency_ssim": 0.9469085931777954,
+        "lpips_to_plain_upscale": null,
+        "geometry_shift": {
+          "median_px": 0.12063587456941605,
+          "p95_px": 0.38091111183166504
+        },
+        "fine_detail_ratio": 0.7238417401811461,
+        "meaning": "difference from the input image only; not accuracy, not identity"
+      }
+    },
+    {
+      "file": "B_non_generative_enhancement/subject1/f769a603_f000942_SwinIR_psnr_x4.png",
+      "group": "B",
+      "label": "MODEL-ESTIMATED",
+      "output_sha256": "bc9c22db1954ad42e3f799069bc4379b9867aea9e985b4b8e6421ee66135117b",
+      "scale": 4,
+      "input_enlarged": 1.0,
+      "alignment": null,
+      "seconds": 6.56,
+      "runtime": {
+        "device": "cpu",
+        "dtype": "torch.float32",
+        "peak_vram_mb": null
+      },
+      "model": "SwinIR_psnr_x4",
+      "weights_sha256": "1fd8fed99684bd271db55563e4906d36459cf535446820053f7a1081d4781dc5",
+      "licence": "Apache-2.0",
+      "family": "super_resolution",
+      "input": "light-normalised with the empty scene",
+      "frame_id": "f769a603_f000942",
+      "source_index": 942,
+      "head_center": [
+        1040.0386371910572,
+        791.2914635762572
+      ],
+      "crop_px": 140,
+      "change_vs_input": {
+        "consistency_psnr": 34.04860198986521,
+        "consistency_ssim": 0.9836646914482117,
+        "lpips_to_plain_upscale": null,
+        "geometry_shift": {
+          "median_px": 0.07616101950407028,
+          "p95_px": 0.2473658174276352
+        },
+        "fine_detail_ratio": 1.2426943639949644,
+        "meaning": "difference from the input image only; not accuracy, not identity"
+      }
+    },
+    {
+      "file": "B_non_generative_enhancement/subject1/f769a603_f000945_SwinIR_psnr_x4.png",
+      "group": "B",
+      "label": "MODEL-ESTIMATED",
+      "output_sha256": "bdb36ac92a067f58161362c05a18c96011998e8ab91809d77cf5cfb441b484f2",
+      "scale": 4,
+      "input_enlarged": 1.0,
+      "alignment": null,
+      "seconds": 6.56,
+      "runtime": {
+        "device": "cpu",
+        "dtype": "torch.float32",
+        "peak_vram_mb": null
+      },
+      "model": "SwinIR_psnr_x4",
+      "weights_sha256": "1fd8fed99684bd271db55563e4906d36459cf535446820053f7a1081d4781dc5",
+      "licence": "Apache-2.0",
+      "family": "super_resolution",
+      "input": "light-normalised with the empty scene",
+      "frame_id": "f769a603_f000945",
+      "source_index": 945,
+      "head_center": [
+        1040.3476066887379,
+        789.6756462678313
+      ],
+      "crop_px": 140,
+      "change_vs_input": {
+        "consistency_psnr": 34.092950046339936,
+        "consistency_ssim": 0.9861559271812439,
+        "lpips_to_plain_upscale": null,
+        "geometry_shift": {
+          "median_px": 0.07035215198993683,
+          "p95_px": 0.2665000259876251
+        },
+        "fine_detail_ratio": 1.225821343539143,
+        "meaning": "difference from the input image only; not accuracy, not identity"
+      }
+    },
+    {
+      "file": "B_non_generative_enhancement/subject1/f769a603_f000947_SwinIR_psnr_x4.png",
+      "group": "B",
+      "label": "MODEL-ESTIMATED",
+      "output_sha256": "52ea57e367fa3bc60ebefd4baf291475ba50867aec923491842b60b8bf715b08",
+      "scale": 4,
+      "input_enlarged": 1.0,
+      "alignment": null,
+      "seconds": 6.56,
+      "runtime": {
+        "device": "cpu",
+        "dtype": "torch.float32",
+        "peak_vram_mb": null
+      },
+      "model": "SwinIR_psnr_x4",
+      "weights_sha256": "1fd8fed99684bd271db55563e4906d36459cf535446820053f7a1081d4781dc5",
+      "licence": "Apache-2.0",
+      "family": "super_resolution",
+      "input": "light-normalised with the empty scene",
+      "frame_id": "f769a603_f000947",
+      "source_index": 947,
+      "head_center": [
+        1041.0,
+        790.0
+      ],
+      "crop_px": 140,
+      "change_vs_input": {
+        "consistency_psnr": 33.900054379233026,
+        "consistency_ssim": 0.9839166402816772,
+        "lpips_to_plain_upscale": null,
+        "geometry_shift": {
+          "median_px": 0.06760381162166595,
+          "p95_px": 0.19216975569725037
+        },
+        "fine_detail_ratio": 1.216920633435232,
+        "meaning": "difference from the input image only; not accuracy, not identity"
+      }
+    },
+    {
+      "file": "B_non_generative_enhancement/subject1/f769a603_f000958_SwinIR_psnr_x4.png",
+      "group": "B",
+      "label": "MODEL-ESTIMATED",
+      "output_sha256": "9405542522bb78acdff3c9cb89003de6b9753ebf686307c09efa96e5feda20e1",
+      "scale": 4,
+      "input_enlarged": 1.0,
+      "alignment": null,
+      "seconds": 6.56,
+      "runtime": {
+        "device": "cpu",
+        "dtype": "torch.float32",
+        "peak_vram_mb": null
+      },
+      "model": "SwinIR_psnr_x4",
+      "weights_sha256": "1fd8fed99684bd271db55563e4906d36459cf535446820053f7a1081d4781dc5",
+      "licence": "Apache-2.0",
+      "family": "super_resolution",
+      "input": "light-normalised with the empty scene",
+      "frame_id": "f769a603_f000958",
+      "source_index": 958,
+      "head_center": [
+        1048.3624157607555,
+        797.4902737447992
+      ],
+      "crop_px": 140,
+      "change_vs_input": {
+        "consistency_psnr": 35.63368951892592,
+        "consistency_ssim": 0.9889457821846008,
+        "lpips_to_plain_upscale": null,
+        "geometry_shift": {
+          "median_px": 0.05760762095451355,
+          "p95_px": 0.20888729393482208
+        },
+        "fine_detail_ratio": 1.1881033654516442,
+        "meaning": "difference from the input image only; not accuracy, not identity"
+      }
+    },
+    {
+      "file": "B_non_generative_enhancement/subject1/f769a603_f000966_SwinIR_psnr_x4.png",
+      "group": "B",
+      "label": "MODEL-ESTIMATED",
+      "output_sha256": "e3bf79b999e9c8732fdc4195ed4cc817155d297cd6f57257e464ee340b6ee74e",
+      "scale": 4,
+      "input_enlarged": 1.0,
+      "alignment": null,
+      "seconds": 6.56,
+      "runtime": {
+        "device": "cpu",
+        "dtype": "torch.float32",
+        "peak_vram_mb": null
+      },
+      "model": "SwinIR_psnr_x4",
+      "weights_sha256": "1fd8fed99684bd271db55563e4906d36459cf535446820053f7a1081d4781dc5",
+      "licence": "Apache-2.0",
+      "family": "super_resolution",
+      "input": "light-normalised with the empty scene",
+      "frame_id": "f769a603_f000966",
+      "source_index": 966,
+      "head_center": [
+        1065.550776720047,
+        810.0277165612206
+      ],
+      "crop_px": 140,
+      "change_vs_input": {
+        "consistency_psnr": 35.80106022691314,
+        "consistency_ssim": 0.9886139035224915,
+        "lpips_to_plain_upscale": null,
+        "geometry_shift": {
+          "median_px": 0.07310272753238678,
+          "p95_px": 0.3001355826854706
+        },
+        "fine_detail_ratio": 1.2092036625433793,
+        "meaning": "difference from the input image only; not accuracy, not identity"
+      }
+    }
+  ]
+}

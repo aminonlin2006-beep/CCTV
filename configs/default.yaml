@@ -1,0 +1,6 @@
+# Every key and its default is in cctv_pipeline/config.py. Unknown keys are rejected.
+face: {detector: retinaface, upscale: 1} # best of three on CAM3; enlarging before detection made it worse
+models:
+  enhance: [SCUNet_psnr, SwinIR_psnr_x4]   # won the 35-subject profile test on this camera's conditions
+  generative: []                            # e.g. [RestoreFormer, CodeFormer, GFPGANv1.4]: written to C_ and labelled AI-GENERATED
+runtime: {device: auto, half: true, batch: 4}

@@ -1,0 +1,19 @@
+{
+  "frames_measured": 41,
+  "blockiness_8px": 1.082510991794307,
+  "ringing_ratio": 3.866058117005883,
+  "fine_detail_mean": 9.32370751078536,
+  "fine_detail_by_frame_type": {
+    "P": 9.308637237548828,
+    "I": 9.926518440246582
+  },
+  "gop_pulsing": 0.06637719216357141,
+  "temporal_median_change": 0.05,
+  "bits_per_pixel": 0.020231481481481482,
+  "slice_qp_median": 29.0,
+  "reading": {
+    "blockiness_8px": "about 1.0 = no visible 8-px grid",
+    "ringing_ratio": "above 1 = extra activity next to strong edges",
+    "gop_pulsing": "relative detail change between I and P frames; 0 = none"
+  }
+}

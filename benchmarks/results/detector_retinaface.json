@@ -1,0 +1,71 @@
+{
+ "detector": "retinaface",
+ "profile_01-56-33": {
+  "frames": 11,
+  "x1": {
+   "hits_0.5": 9,
+   "hits_0.3": 10,
+   "best": 0.98,
+   "sec": 11.25
+  },
+  "x2": {
+   "hits_0.5": 11,
+   "hits_0.3": 11,
+   "best": 0.992,
+   "sec": 11.27
+  },
+  "x4": {
+   "hits_0.5": 7,
+   "hits_0.3": 8,
+   "best": 0.996,
+   "sec": 29.62
+  }
+ },
+ "ear_01-56-37": {
+  "frames": 8,
+  "x1": {
+   "hits_0.5": 8,
+   "hits_0.3": 8,
+   "best": 0.969,
+   "sec": 0.57
+  },
+  "x2": {
+   "hits_0.5": 7,
+   "hits_0.3": 7,
+   "best": 0.99,
+   "sec": 1.83
+  },
+  "x4": {
+   "hits_0.5": 7,
+   "hits_0.3": 8,
+   "best": 0.997,
+   "sec": 10.06
+  }
+ },
+ "close_hand_over_eyes_01-50-21": {
+  "frames": 5,
+  "x1": {
+   "hits_0.5": 2,
+   "hits_0.3": 2,
+   "best": 0.897,
+   "sec": 0.35
+  },
+  "x2": {
+   "hits_0.5": 1,
+   "hits_0.3": 1,
+   "best": 0.77,
+   "sec": 1.1
+  },
+  "x4": {
+   "hits_0.5": 2,
+   "hits_0.3": 3,
+   "best": 0.902,
+   "sec": 7.02
+  }
+ },
+ "empty_full_frames": {
+  "frames": 5,
+  "false_alarms_0.5": 0,
+  "sec_per_frame": 2.18
+ }
+}

@@ -1,0 +1,21 @@
+{
+  "reference": 942,
+  "frames": {
+    "942": "reference",
+    "941": "used, agreement 0.973",
+    "943": "used, agreement 0.979",
+    "940": "used, agreement 0.930",
+    "944": "used, agreement 0.965",
+    "939": "used, agreement 0.919",
+    "945": "used, agreement 0.950",
+    "938": "rejected: agreement 0.898 < 0.9 (other pose, occlusion or blur)",
+    "946": "used, agreement 0.942"
+  },
+  "n_used": 8,
+  "accepted": false,
+  "held_out_wins": "1/8",
+  "held_out_median_gain": -0.033281137899728974,
+  "fine_detail_kept": 0.9923141238475034,
+  "mean_support": 3.4624176025390625,
+  "reason": "rejected: no clear held-out gain or detail lost; use the single frame"
+}

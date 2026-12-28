@@ -1,0 +1,50 @@
+{
+ "GFPGANv1.4A": {
+  "aligned": 0.7545,
+  "unaligned": 0.7731,
+  "lo": -0.0889,
+  "hi": -0.0548,
+  "false": 0.8157,
+  "false_bic": 0.4048
+ },
+ "CodeFormerA": {
+  "aligned": 0.8017,
+  "unaligned": 0.7995,
+  "lo": -0.0327,
+  "hi": -0.0151,
+  "false": 0.6098,
+  "false_bic": 0.4048
+ },
+ "RestoreFormerA": {
+  "aligned": 0.7599,
+  "unaligned": 0.7717,
+  "lo": -0.0956,
+  "hi": -0.0411,
+  "false": 0.6735,
+  "false_bic": 0.4048
+ },
+ "GFPGANv1.4B": {
+  "aligned": 0.7326,
+  "unaligned": 0.7727,
+  "lo": -0.0886,
+  "hi": -0.0458,
+  "false": 0.781,
+  "false_bic": 0.4314
+ },
+ "CodeFormerB": {
+  "aligned": 0.7554,
+  "unaligned": 0.774,
+  "lo": -0.064,
+  "hi": -0.0255,
+  "false": 0.6964,
+  "false_bic": 0.4314
+ },
+ "RestoreFormerB": {
+  "aligned": 0.6268,
+  "unaligned": 0.6242,
+  "lo": -0.2228,
+  "hi": -0.1271,
+  "false": 0.7877,
+  "false_bic": 0.4314
+ }
+}
