@@ -160,25 +160,7 @@ def make_gaussian_psf(size=5, sigma=0.8):
     psf = np.exp(-(xx**2 + yy**2) / (2.0 * sigma**2))
     return (psf / psf.sum()).astype(np.float32)
 
-def make_motion_psf(vx, vy, shutter_frac=0.6, max_len=9):
-    L = float(np.hypot(vx, vy) * shutter_frac)
-    if L < 1.2:
-        return make_gaussian_psf(5, 0.75), 0.0
-    ksize = int(min(max_len, max(5, np.ceil(L) * 2 + 1)))
-    if ksize % 2 == 0: ksize += 1
-    psf = np.zeros((ksize, ksize), dtype=np.float32)
-    cx = cy = ksize // 2
-    ux, uy = vx / np.hypot(vx, vy), vy / np.hypot(vx, vy)
-    steps = 30
-    for t in np.linspace(-L/2, L/2, steps):
-        x = int(round(cx + ux * t))
-        y = int(round(cy + uy * t))
-        if 0 <= x < ksize and 0 <= y < ksize:
-            psf[y, x] += 1.0
-    psf = cv2.GaussianBlur(psf, (3, 3), 0.5)
-    psf /= (psf.sum() + 1e-9)
-    return psf, L
-
+# Directional PSF from inter-frame velocity intentionally removed; see AGENTS.md.
 def run_conservative_face(fi):
     crop, _, (vx, vy, spd) = tracked_crops[fi]
     d = os.path.join(OUT_CONS, f"f{fi:05d}")
