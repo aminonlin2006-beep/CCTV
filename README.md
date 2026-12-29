@@ -12,7 +12,7 @@ export CCTV_WEIGHTS=~/weights
 python -m cctv_pipeline fetch-weights retinaface SCUNet_psnr SwinIR_psnr_x4
 python -m cctv_pipeline run VIDEO.dav --config configs/default.yaml --out runs/NAME
 ```
-[راهنمای اجرا](docs/PIPELINE_FA.md) · [مقایسه مدل‌ها](docs/MODELS_FA.md) · [GPU و هزینه](docs/GPU_FA.md) · [گزارش مهندسی](docs/ENGINEERING_REPORT_FA.md)
+[راهنمای اجرا](docs/PIPELINE_FA.md) · [مقایسه مدل‌ها](docs/MODELS_FA.md) · [مشخصات دوربین](docs/CAMERA_FA.md) · [GPU و هزینه](docs/GPU_FA.md) · [گزارش مهندسی](docs/ENGINEERING_REPORT_FA.md)
 
 ## ساختار پوشه‌ها
 - `cctv_pipeline/`, `configs/`, `tests/`, `tools/`, `benchmarks/`, `docs/` — کد، تنظیمات، تست و مستندات Pipeline
