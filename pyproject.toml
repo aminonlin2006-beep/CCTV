@@ -13,7 +13,7 @@ dependencies = ["numpy>=1.26", "opencv-python-headless>=4.9", "PyYAML>=6"]
 # On a GPU server keep the PyTorch that matches its driver; pip leaves it alone if it is already installed.
 models = ["torch>=2.4", "torchvision>=0.19", "spandrel>=0.4", "spandrel_extra_arches>=0.2"]
 detectors = ["onnxruntime>=1.18"]
-metrics = ["lpips>=0.1.4"]
+metrics = ["lpips>=0.1.4"]  # run with --lpips; downloads the AlexNet backbone from download.pytorch.org
 dev = ["pytest>=8"]
 
 [project.scripts]

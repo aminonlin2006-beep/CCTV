@@ -1,8 +1,14 @@
 """Change and agreement measures. Without a true reference none of them shows that a detail is real."""
 from __future__ import annotations
 
+from pathlib import Path
+
 import cv2
 import numpy as np
+
+from .util import PipelineError, sha256_file
+
+LPIPS_SHA256 = "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0"
 
 
 def gray(x):
@@ -25,13 +31,23 @@ def ssim(a, b):
 _lp = {}
 
 
+def lpips_problem():
+    """Why LPIPS gave no number, or None."""
+    return _lp.get("error")
+
+
 def lpips(a, b):
     """None when the optional package or its backbone weights are not installed."""
     try:
         import torch
         if "n" not in _lp:
             import lpips as L
-            _lp["n"] = L.LPIPS(net="alex", verbose=False).eval()
+            net = L.LPIPS(net="alex", verbose=False, pretrained=False)
+            f = Path(L.__file__).parent / "weights/v0.1/alex.pth"  # old file format: opened only when it is the known file
+            if sha256_file(f) != LPIPS_SHA256:
+                raise PipelineError("unexpected LPIPS weight file")
+            net.load_state_dict(torch.load(f, map_location="cpu", weights_only=False), strict=False)
+            _lp["n"] = net.eval()
         t = lambda x: torch.from_numpy(x.astype(np.float32).transpose(2, 0, 1)[None] * 2 - 1)
         with torch.no_grad():
             return float(_lp["n"](t(a), t(b)))

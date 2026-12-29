@@ -111,7 +111,7 @@ def _have(n):
         return False
 
 
-@pytest.mark.parametrize("name", ["SCUNet_psnr", "SwinIR_psnr_x4", "FBCNN", "RealESRGAN_x4plus", "GFPGANv1.4", "CodeFormer", "RestoreFormer"])
+@pytest.mark.parametrize("name", ["SCUNet_psnr", "SwinIR_psnr_x4", "FBCNN", "NAFNet_GoPro", "RealESRGAN_x4plus", "GFPGANv1.4", "CodeFormer", "RestoreFormer"])
 def test_real_weights_run(name):
     if not _have(name):
         pytest.skip("weights not installed")

@@ -253,6 +253,8 @@ class Run:
             self.stage(f"multi-frame check, subject {k}", multi)
 
     def finish(self, status):
+        if self.cfg.get("_lpips") and metrics.lpips_problem():
+            self.skipped.append({"stage": "LPIPS", "reason": metrics.lpips_problem()})
         after = sha256_file(self.src)
         if after != self.info["sha256"]:
             raise PipelineError("the source file changed during the run")

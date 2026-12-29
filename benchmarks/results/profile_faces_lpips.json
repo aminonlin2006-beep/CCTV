@@ -1,0 +1,16 @@
+{
+ "A bicubic": 0.519,
+ "A SCUNet_psnr": 0.477,
+ "A SwinIR_psnr_x4": 0.426,
+ "A RealESRGAN_x4plus": 0.373,
+ "A GFPGANv1.4": 0.322,
+ "A CodeFormer_w1.0": 0.323,
+ "A RestoreFormer": 0.338,
+ "B bicubic": 0.429,
+ "B SCUNet_psnr": 0.418,
+ "B SwinIR_psnr_x4": 0.391,
+ "B RealESRGAN_x4plus": 0.356,
+ "B GFPGANv1.4": 0.28,
+ "B CodeFormer_w1.0": 0.273,
+ "B RestoreFormer": 0.316
+}

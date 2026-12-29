@@ -141,3 +141,10 @@ def test_config_rejects_mistakes(tmp_path):
         with pytest.raises(PipelineError):
             config.load(tmp_path / "c.yaml")
     assert config.load()["face"]["detector"] == "retinaface"
+
+
+def test_lpips_when_installed():
+    t, u = _tex(3), _tex(4)
+    if metrics.lpips(t, t) is None:
+        pytest.skip(metrics.lpips_problem())
+    assert metrics.lpips(t, t) < 1e-4 < metrics.lpips(t, u)

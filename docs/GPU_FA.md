@@ -18,6 +18,7 @@ python -m cctv_pipeline run INPUT --config configs/default.yaml --device cuda --
 | SCUNet_psnr | 128² | 39.4 | 0.41 s | 2 تا 5 ms | 0.1 GB |
 | SwinIR_psnr_x4 | 128² | 447.8 | 5.23 s | 22 تا 56 ms | 0.3 GB |
 | FBCNN | 128² | 88.7 | 0.34 s | 4 تا 11 ms | 0.3 GB |
+| NAFNet_GoPro | 128² | 31.5 | 1.23 s | 2 تا 4 ms | 0.3 GB |
 | RealESRGAN_x4plus | 128² | 587.4 | 2.58 s | 29 تا 73 ms | 0.3 GB |
 | GFPGANv1.4 | 512² | 395.6 | 2.51 s | 20 تا 49 ms | 0.8 GB |
 | CodeFormer | 512² | 809.8 | 5.04 s | 40 تا 101 ms | 0.6 GB |

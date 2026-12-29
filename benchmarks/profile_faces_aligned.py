@@ -42,6 +42,9 @@ for i, s in enumerate(prep.SUB):
     M, _ = cv2.estimateAffinePartial2D(np.float32((pts + 0.5) * S - 0.5), __import__("cctv_pipeline.models", fromlist=["FFHQ"]).FFHQ, method=cv2.LMEDS)
     cand = {"bicubic": base}
     for R in MODELS:
+        if not R.face:  # denoiser or super-resolution: plain native crop, as in exp6
+            cand[R.name] = np.clip(cv2.resize(R([x])[0], (B, B), interpolation=cv2.INTER_CUBIC if R.scale < S else cv2.INTER_AREA), 0, 1)
+            continue
         o = cv2.warpAffine(R([img])[0], M, (B, B), flags=cv2.INTER_AREA | cv2.WARP_INVERSE_MAP, borderMode=cv2.BORDER_CONSTANT, borderValue=(-1, -1, -1))
         cand[R.name] = np.where(o < 0, base, o)
     Yt, d = prep.Y(truth), {}
