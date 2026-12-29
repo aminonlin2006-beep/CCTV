@@ -2,3 +2,6 @@ _cache/
 _tmp*/
 *.tmp
 .DS_Store
+pipeline/output/
+*.dav
+__pycache__/
