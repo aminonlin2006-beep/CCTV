@@ -33,6 +33,27 @@ CASES = {
         regions={"hat": (145, 105, 160, 110), "hand_eye_occlusion": (170, 165, 180, 120),
                  "nose": (245, 248, 62, 58), "mustache_mouth": (238, 278, 70, 42),
                  "collar_jaw": (140, 272, 130, 48)}),
+    "cam1_0142": dict(
+        clip="CLIPS/cam1_01-42-39_to_56_orig_hevc.mp4",
+        dav="cam1_01-40_01-45.dav", ss_s=157, anchor=410, window=(400, 435),
+        center_frame=395, roi=(1320, 300, 320, 320), ecc_box=(120, 85, 110, 140),
+        mask_center=(165, 155), mask_axes=(58, 75), deblue=False,
+        regions={"hat_cap": (138, 88, 62, 46), "face": (142, 118, 58, 56),
+                 "torso": (132, 158, 84, 92), "legs": (138, 240, 72, 76)}),
+    "cam7_exit_0210": dict(
+        clip="CLIPS/cam7_02-10-02_to_08_orig_hevc.mp4",
+        dav="cam7_02-10_02-14.dav", ss_s=0, anchor=50, window=(35, 65),
+        center_frame=50, roi=(760, 600, 580, 480), ecc_box=(195, 235, 190, 205),
+        mask_center=(288, 338), mask_axes=(95, 98), deblue=False,
+        regions={"hat_head": (248, 238, 72, 72), "torso": (238, 300, 96, 104),
+                 "sack_arm": (318, 300, 112, 92), "legs": (248, 392, 84, 84)}),
+    "cam7_facing_0210": dict(
+        clip="CLIPS/cam7_02-10-31_to_39_orig_hevc.mp4",
+        dav="cam7_02-10_02-14.dav", ss_s=29, anchor=115, window=(100, 130),
+        center_frame=115, roi=(700, 620, 560, 460), ecc_box=(385, 135, 140, 190),
+        mask_center=(452, 228), mask_axes=(62, 92), deblue=False,
+        regions={"hat_head": (418, 138, 72, 72), "face": (428, 168, 54, 54),
+                 "torso": (408, 205, 96, 112), "legs": (418, 308, 76, 92)}),
 }
 
 def sha(path):
@@ -374,7 +395,8 @@ def selftest():
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--selftest", action="store_true")
-    ap.add_argument("--skip-inventory", action="store_true"); args = ap.parse_args()
+    ap.add_argument("--skip-inventory", action="store_true")
+    ap.add_argument("--cases", default=""); args = ap.parse_args()
     if args.selftest:
         selftest(); return
     t0 = time.time(); log = dict(
@@ -384,12 +406,18 @@ def main():
                             "MODEL-ESTIMATED", "UNVERIFIED"])
     if not args.skip_inventory:
         log["asset_inventory"] = inventory()
-    for name, cfg in CASES.items():
+    selected = [c for c in args.cases.split(",") if c] or list(CASES)
+    for name, cfg in [(n, CASES[n]) for n in selected]:
         run_case(name, cfg, log); print(name, "done", log[name]["runtime_s"], "s", flush=True)
     log["total_runtime_s"] = round(time.time()-t0, 2)
     log["peak_rss_mb"] = round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024, 1)
     log["external_cost"] = 0
-    with open(os.path.join(OUT, "run_manifest.json"), "w") as f:
+    mpath = os.path.join(OUT, "run_manifest.json")
+    if selected != list(CASES) and os.path.isfile(mpath):
+        with open(mpath) as f:
+            old = json.load(f)
+        old.update(log); log = old
+    with open(mpath, "w") as f:
         json.dump(log, f, indent=1, ensure_ascii=False)
     print("total", log["total_runtime_s"], "s peak_rss_mb", log["peak_rss_mb"])
 
