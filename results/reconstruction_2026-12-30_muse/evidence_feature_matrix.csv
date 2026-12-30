@@ -1,0 +1,12 @@
+region,second_0156_anchor_f185,first_0150_anchor_f115,provenance,best_frames,notes
+hat_edge,white knit hat edge near ear visible,white hat large and clear,SOURCE-OBSERVED,second clip 165-192; first clip 105-120,most stable feature in both ranges
+hair_hairline,short dark hair at back of head partly visible,mostly under hat UNVERIFIED,UNVERIFIED,second clip 170-190,do not invent hairline
+ear,right ear partly visible under hat edge,ear area at lower left of head partly visible,SOURCE-OBSERVED,second clip 175-190,sideburn line uncertain
+nose,nose profile line and tip visible in right profile,nose tip visible below hand,SOURCE-OBSERVED,second clip 170-190; first clip 110-118,geometry preserved in A/B/C; D edges estimated
+cheek,cheek in shadow partly visible,cheek partly under hand,PROCESSING-RECOVERED,second clip 175-190,no skin texture claimed
+mustache,occluded by hand and thin pole; cannot separate from hand shadow,thick dark mustache band below nose above upper lip preserved,SOURCE-OBSERVED in first; UNVERIFIED in second,first clip 110-118,mustache is not a full beard; no model removed it in this run
+upper_lip_mouth,mouth covered by hand and pole,mouth partly below mustache at frame bottom edge,UNVERIFIED,first clip 112-118,no teeth or mouth opening claimed
+chin_jaw,jaw line shadowed and uncertain,chin cut by frame bottom,UNVERIFIED,-,no facial hair added to jaw
+neck_collar,dark jacket collar; light inner layer hint,light blue collar under dark jacket,SOURCE-OBSERVED,first clip 110-120,second range collar mostly dark
+hand_object,hand at mouth holding thin pole diagonally,hand covers eye and brow,SOURCE-OBSERVED,both anchors,eye/brow pixels absent in first range and not created
+eye_brow,not reliably resolvable at this size,physically occluded by hand,UNVERIFIED,-,generative eye creation is a documented failure mode in this repo
