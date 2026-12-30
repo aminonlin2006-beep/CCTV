@@ -1,0 +1,259 @@
+{
+ "phase": 3,
+ "date": "2026-12-30",
+ "branch": "recon/2026-12-30-phase3",
+ "clips": {
+  "cam3_0150": {
+   "file": "CLIPS/cam3_01-50-19_to_24_orig_hevc_audio.mp4",
+   "frames_decoded": 225,
+   "osd_start": "01:50:16",
+   "sha256": "650d6e02280acdff754a6814dbe12079c3e4e2aeec305e247276aaf49378ebd0"
+  },
+  "cam3_0155": {
+   "file": "CLIPS/cam3_01-55-42_to_50_orig_hevc_audio.mp4",
+   "frames_decoded": 301,
+   "osd_start": "01:55:42±3s (filename, unverified OSD)",
+   "sha256": "365496b8a72986d2200f2b79cc7cc7cfd238f44853868b8f9014486606bce8e4"
+  },
+  "cam3_0156": {
+   "file": "CLIPS/cam3_01-56-32_to_41_orig_hevc_audio.mp4",
+   "frames_decoded": 300,
+   "osd_start": "01:56:29",
+   "sha256": "b63fb3ce4285a2c2a5904bb50588061878132fbeab5900ebe2e47a54a1c8479d"
+  },
+  "cam1_0142": {
+   "file": "CLIPS/cam1_01-42-39_to_56_orig_hevc.mp4",
+   "frames_decoded": 468,
+   "osd_start": "01:42:36",
+   "sha256": "5e9e355b502c8dcbf8428ca043309660c23e9d845e06ebeb33755a6dff98555a"
+  },
+  "cam7_0210a": {
+   "file": "CLIPS/cam7_02-10-02_to_08_orig_hevc.mp4",
+   "frames_decoded": 246,
+   "osd_start": "02:10:00",
+   "sha256": "e2c974a1239413c911a1a93c1185bef2e9e1e7e4804298ef4c3385a04e45f520"
+  },
+  "cam7_0210b": {
+   "file": "CLIPS/cam7_02-10-31_to_39_orig_hevc.mp4",
+   "frames_decoded": 300,
+   "osd_start": "02:10:28",
+   "sha256": "3e52c1d09c28930743125ae1c7bf00a8a518542935bb5179f144e04e296c3dea"
+  }
+ },
+ "total_frames_analyzed": 1840,
+ "best_real_frames": [
+  {
+   "clip": "cam3_0156",
+   "frame": 100,
+   "roi_xywh": [
+    880,
+    600,
+    320,
+    260
+   ],
+   "note": "profile upright, nose+mustache, hand away"
+  },
+  {
+   "clip": "cam3_0156",
+   "frame": 90,
+   "roi_xywh": [
+    880,
+    600,
+    320,
+    260
+   ],
+   "note": "profile, pole at mouth"
+  },
+  {
+   "clip": "cam3_0156",
+   "frame": 185,
+   "roi_xywh": [
+    880,
+    600,
+    320,
+    260
+   ],
+   "note": "phase2 anchor profile"
+  },
+  {
+   "clip": "cam3_0156",
+   "frame": 110,
+   "roi_xywh": [
+    880,
+    600,
+    320,
+    260
+   ],
+   "note": "profile, hand rising to mouth"
+  },
+  {
+   "clip": "cam3_0150",
+   "frame": 115,
+   "roi_xywh": [
+    1450,
+    780,
+    400,
+    300
+   ],
+   "note": "top-down, hand occludes eyes, nose/mustache visible"
+  },
+  {
+   "clip": "cam3_0150",
+   "frame": 120,
+   "roi_xywh": [
+    1450,
+    780,
+    400,
+    300
+   ],
+   "note": "top-down, hand occludes upper face"
+  },
+  {
+   "clip": "cam1_0142",
+   "frame": 410,
+   "roi_xywh": [
+    1300,
+    300,
+    500,
+    400
+   ],
+   "note": "distant gate figure, face blur ~30px"
+  },
+  {
+   "clip": "cam7_0210b",
+   "frame": 115,
+   "roi_xywh": [
+    700,
+    450,
+    600,
+    450
+   ],
+   "note": "fog/IR facing, no face detail"
+  }
+ ],
+ "fusion_window": {
+  "clip": "cam3_0156",
+  "frames_requested": [
+   92,
+   108
+  ],
+  "frames_used": [
+   [
+    92,
+    0.9749,
+    -0.04,
+    -0.0
+   ],
+   [
+    93,
+    0.9782,
+    -0.03,
+    0.01
+   ],
+   [
+    94,
+    0.9822,
+    -0.03,
+    0.02
+   ],
+   [
+    95,
+    0.9868,
+    -0.01,
+    0.03
+   ],
+   [
+    96,
+    0.9909,
+    -0.02,
+    0.01
+   ],
+   [
+    97,
+    0.9943,
+    -0.01,
+    0.02
+   ],
+   [
+    98,
+    0.9973,
+    -0.01,
+    0.03
+   ],
+   [
+    99,
+    0.9992,
+    -0.0,
+    0.01
+   ],
+   [
+    100,
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   [
+    101,
+    0.9992,
+    0.03,
+    -0.0
+   ],
+   [
+    102,
+    0.9973,
+    0.01,
+    0.01
+   ],
+   [
+    103,
+    0.9941,
+    0.02,
+    0.01
+   ],
+   [
+    104,
+    0.9905,
+    0.01,
+    0.0
+   ],
+   [
+    105,
+    0.9819,
+    0.04,
+    0.0
+   ],
+   [
+    106,
+    0.9805,
+    0.04,
+    -0.02
+   ],
+   [
+    107,
+    0.9774,
+    0.06,
+    -0.01
+   ],
+   [
+    108,
+    0.9752,
+    0.07,
+    0.0
+   ]
+  ]
+ },
+ "qc": {
+  "classical_vs_raw": {
+   "mean_abs_diff": 29.28,
+   "psnr_vs_raw": 17.16
+  },
+  "fusion_vs_raw": {
+   "mean_abs_diff": 28.75,
+   "psnr_vs_raw": 17.28
+  }
+ },
+ "runtime_s": 3.6,
+ "opencv": "4.10.0",
+ "identity_claim": "none",
+ "generative_output_label": "MODEL-ESTIMATED only"
+}

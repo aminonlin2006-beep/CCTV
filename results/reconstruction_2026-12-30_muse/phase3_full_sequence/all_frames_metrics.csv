@@ -1,0 +1,1841 @@
+clip,frame,t_s,osd_start,motion,lap_var,mean_brightness,person_present,note
+cam3_0150,0,0.0,01:50:16,0.0,488.4,100.5,,
+cam3_0150,1,0.04,01:50:16,0.402,483.9,100.5,,
+cam3_0150,2,0.08,01:50:16,0.208,484.9,100.5,,
+cam3_0150,3,0.12,01:50:16,0.302,484.3,100.5,,
+cam3_0150,4,0.16,01:50:16,0.308,487.1,100.5,,
+cam3_0150,5,0.2,01:50:16,0.397,484.8,100.5,,
+cam3_0150,6,0.24,01:50:16,0.282,487.3,100.5,,
+cam3_0150,7,0.28,01:50:16,0.344,485.8,100.5,,
+cam3_0150,8,0.32,01:50:16,0.278,488.2,100.5,,
+cam3_0150,9,0.36,01:50:16,0.359,488.1,100.5,,
+cam3_0150,10,0.4,01:50:16,0.302,490.1,100.5,,
+cam3_0150,11,0.44,01:50:16,0.353,488.6,100.5,,
+cam3_0150,12,0.48,01:50:16,0.303,490.5,100.5,,
+cam3_0150,13,0.52,01:50:16,0.371,489.6,100.5,,
+cam3_0150,14,0.56,01:50:16,0.274,492.0,100.6,,
+cam3_0150,15,0.6,01:50:16,0.328,489.9,100.6,,
+cam3_0150,16,0.64,01:50:16,0.27,492.1,100.5,,
+cam3_0150,17,0.68,01:50:16,0.339,491.1,100.5,,
+cam3_0150,18,0.72,01:50:16,0.283,492.7,100.5,,
+cam3_0150,19,0.76,01:50:16,0.369,493.2,100.5,,
+cam3_0150,20,0.8,01:50:16,0.276,493.9,100.5,,
+cam3_0150,21,0.84,01:50:16,0.329,492.6,100.5,,
+cam3_0150,22,0.88,01:50:16,0.286,494.1,100.5,,
+cam3_0150,23,0.92,01:50:16,0.371,494.4,100.5,,
+cam3_0150,24,0.96,01:50:16,0.281,495.7,100.6,,
+cam3_0150,25,1.0,01:50:16,0.386,494.7,100.6,,
+cam3_0150,26,1.04,01:50:16,0.277,497.1,100.6,,
+cam3_0150,27,1.08,01:50:16,0.352,496.2,100.7,,
+cam3_0150,28,1.12,01:50:16,0.257,497.3,100.7,,
+cam3_0150,29,1.16,01:50:16,0.329,497.3,100.7,,
+cam3_0150,30,1.2,01:50:16,0.288,497.7,100.7,,
+cam3_0150,31,1.24,01:50:16,3.269,538.6,100.7,,
+cam3_0150,32,1.28,01:50:16,0.487,521.2,100.7,,
+cam3_0150,33,1.32,01:50:16,0.4,520.0,100.6,,
+cam3_0150,34,1.36,01:50:16,0.377,515.8,100.6,,
+cam3_0150,35,1.4,01:50:16,0.362,515.1,100.6,,
+cam3_0150,36,1.44,01:50:16,0.379,514.4,100.6,,
+cam3_0150,37,1.48,01:50:16,0.435,512.2,100.7,,
+cam3_0150,38,1.52,01:50:16,0.455,512.8,100.8,,
+cam3_0150,39,1.56,01:50:16,0.53,513.1,100.9,,
+cam3_0150,40,1.6,01:50:16,0.442,515.9,101.0,,
+cam3_0150,41,1.64,01:50:16,0.471,515.6,101.2,,
+cam3_0150,42,1.68,01:50:16,0.504,517.2,101.3,,
+cam3_0150,43,1.72,01:50:16,0.558,514.2,101.3,,
+cam3_0150,44,1.76,01:50:16,0.484,513.6,101.4,,
+cam3_0150,45,1.8,01:50:16,0.546,512.4,101.4,,
+cam3_0150,46,1.84,01:50:16,0.521,512.9,101.5,,
+cam3_0150,47,1.88,01:50:16,0.552,514.2,101.5,,
+cam3_0150,48,1.92,01:50:16,0.477,518.6,101.5,,
+cam3_0150,49,1.96,01:50:16,0.458,521.9,101.5,,
+cam3_0150,50,2.0,01:50:16,0.353,521.9,101.4,,
+cam3_0150,51,2.04,01:50:16,0.402,521.3,101.4,,
+cam3_0150,52,2.08,01:50:16,0.458,520.2,101.4,,
+cam3_0150,53,2.12,01:50:16,0.559,515.3,101.4,,
+cam3_0150,54,2.16,01:50:16,0.451,512.9,101.4,,
+cam3_0150,55,2.2,01:50:16,0.525,511.8,101.4,,
+cam3_0150,56,2.24,01:50:16,0.522,511.4,101.4,,
+cam3_0150,57,2.28,01:50:16,0.603,510.4,101.4,,
+cam3_0150,58,2.32,01:50:16,0.539,510.5,101.4,,
+cam3_0150,59,2.36,01:50:16,0.576,509.9,101.3,,
+cam3_0150,60,2.4,01:50:16,0.588,511.5,101.3,,
+cam3_0150,61,2.44,01:50:16,0.657,510.2,101.2,,
+cam3_0150,62,2.48,01:50:16,0.519,510.3,101.1,,
+cam3_0150,63,2.52,01:50:16,0.582,509.9,101.1,,
+cam3_0150,64,2.56,01:50:16,0.482,510.6,101.0,,
+cam3_0150,65,2.6,01:50:16,0.505,512.2,101.0,,
+cam3_0150,66,2.64,01:50:16,0.451,513.9,101.0,,
+cam3_0150,67,2.68,01:50:16,0.489,514.0,100.9,,
+cam3_0150,68,2.72,01:50:16,0.333,515.3,100.9,,
+cam3_0150,69,2.76,01:50:16,0.388,515.5,100.9,,
+cam3_0150,70,2.8,01:50:16,0.331,517.8,100.9,,
+cam3_0150,71,2.84,01:50:16,0.391,517.7,100.9,,
+cam3_0150,72,2.88,01:50:16,0.335,517.9,100.9,,
+cam3_0150,73,2.92,01:50:16,0.471,516.1,100.9,,
+cam3_0150,74,2.96,01:50:16,0.472,513.2,100.9,,
+cam3_0150,75,3.0,01:50:16,0.591,509.5,100.9,,
+cam3_0150,76,3.04,01:50:16,0.618,509.2,100.9,,
+cam3_0150,77,3.08,01:50:16,0.744,508.3,100.9,,
+cam3_0150,78,3.12,01:50:16,0.677,508.9,100.9,,
+cam3_0150,79,3.16,01:50:16,0.799,508.8,100.9,,
+cam3_0150,80,3.2,01:50:16,0.796,509.1,100.9,,
+cam3_0150,81,3.24,01:50:16,4.103,490.2,100.9,,
+cam3_0150,82,3.28,01:50:16,1.364,477.3,101.0,,
+cam3_0150,83,3.32,01:50:16,1.375,477.0,101.1,,
+cam3_0150,84,3.36,01:50:16,1.304,472.6,101.2,,
+cam3_0150,85,3.4,01:50:16,1.301,471.5,101.4,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,86,3.44,01:50:16,1.231,470.4,101.5,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,87,3.48,01:50:16,1.176,470.5,101.5,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,88,3.52,01:50:16,1.128,470.8,101.5,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,89,3.56,01:50:16,1.102,470.0,101.6,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,90,3.6,01:50:16,1.037,467.7,101.6,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,91,3.64,01:50:16,1.048,467.4,101.7,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,92,3.68,01:50:16,0.941,469.9,101.7,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,93,3.72,01:50:16,0.953,468.4,101.7,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,94,3.76,01:50:16,0.843,470.9,101.6,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,95,3.8,01:50:16,0.874,469.3,101.6,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,96,3.84,01:50:16,0.801,471.9,101.5,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,97,3.88,01:50:16,0.856,471.6,101.5,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,98,3.92,01:50:16,0.741,474.7,101.5,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,99,3.96,01:50:16,0.766,473.5,101.5,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,100,4.0,01:50:16,0.76,476.2,101.5,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,101,4.04,01:50:16,0.781,476.3,101.4,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,102,4.08,01:50:16,0.636,475.4,101.4,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,103,4.12,01:50:16,0.653,474.9,101.3,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,104,4.16,01:50:16,0.72,477.5,101.2,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,105,4.2,01:50:16,0.736,476.5,101.2,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,106,4.24,01:50:16,0.557,476.9,101.2,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,107,4.28,01:50:16,0.618,478.1,101.2,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,108,4.32,01:50:16,0.557,479.7,101.2,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,109,4.36,01:50:16,0.633,478.1,101.1,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,110,4.4,01:50:16,0.567,478.3,101.1,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,111,4.44,01:50:16,0.669,477.0,101.1,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,112,4.48,01:50:16,0.576,477.4,101.1,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,113,4.52,01:50:16,0.66,478.1,101.0,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,114,4.56,01:50:16,0.593,478.1,101.0,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,115,4.6,01:50:16,0.639,477.1,101.0,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,116,4.64,01:50:16,0.533,477.1,101.0,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,117,4.68,01:50:16,0.628,476.6,100.9,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,118,4.72,01:50:16,0.536,476.8,100.8,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,119,4.76,01:50:16,0.623,476.3,100.8,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,120,4.8,01:50:16,0.547,477.1,100.7,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,121,4.84,01:50:16,0.6,476.4,100.7,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,122,4.88,01:50:16,0.552,477.1,100.7,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,123,4.92,01:50:16,0.612,476.4,100.7,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,124,4.96,01:50:16,0.45,476.9,100.7,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,125,5.0,01:50:16,0.497,476.4,100.7,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,126,5.04,01:50:16,0.513,479.2,100.7,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,127,5.08,01:50:16,0.539,477.5,100.7,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,128,5.12,01:50:16,0.455,479.2,100.8,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,129,5.16,01:50:16,0.483,478.2,100.7,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,130,5.2,01:50:16,0.333,478.7,100.7,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,131,5.24,01:50:16,3.525,524.7,100.8,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,132,5.28,01:50:16,0.603,508.2,100.8,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,133,5.32,01:50:16,0.517,507.7,100.7,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,134,5.36,01:50:16,0.488,502.6,100.7,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,135,5.4,01:50:16,0.462,501.4,100.6,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,136,5.44,01:50:16,0.431,501.1,100.6,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,137,5.48,01:50:16,0.442,499.0,100.5,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,138,5.52,01:50:16,0.403,501.7,100.5,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,139,5.56,01:50:16,0.442,500.2,100.5,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,140,5.6,01:50:16,0.378,502.0,100.5,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,141,5.64,01:50:16,0.427,499.4,100.5,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,142,5.68,01:50:16,0.362,499.9,100.5,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,143,5.72,01:50:16,0.425,498.8,100.4,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,144,5.76,01:50:16,0.366,499.2,100.4,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,145,5.8,01:50:16,0.407,498.4,100.4,yes,"head bottom-right, hand occludes eyes/brow, nose/mustache partly visible"
+cam3_0150,146,5.84,01:50:16,0.323,499.1,100.4,,
+cam3_0150,147,5.88,01:50:16,0.356,498.1,100.4,,
+cam3_0150,148,5.92,01:50:16,0.335,499.1,100.3,,
+cam3_0150,149,5.96,01:50:16,0.424,498.4,100.3,,
+cam3_0150,150,6.0,01:50:16,0.304,498.5,100.3,,
+cam3_0150,151,6.04,01:50:16,0.391,498.3,100.3,,
+cam3_0150,152,6.08,01:50:16,0.262,499.2,100.3,,
+cam3_0150,153,6.12,01:50:16,0.335,499.1,100.3,,
+cam3_0150,154,6.16,01:50:16,0.273,499.4,100.3,,
+cam3_0150,155,6.2,01:50:16,0.355,498.5,100.4,,
+cam3_0150,156,6.24,01:50:16,0.282,499.1,100.4,,
+cam3_0150,157,6.28,01:50:16,0.338,498.6,100.5,,
+cam3_0150,158,6.32,01:50:16,0.268,499.5,100.5,,
+cam3_0150,159,6.36,01:50:16,0.339,499.5,100.5,,
+cam3_0150,160,6.4,01:50:16,0.228,500.8,100.5,,
+cam3_0150,161,6.44,01:50:16,0.317,500.7,100.5,,
+cam3_0150,162,6.48,01:50:16,0.249,500.9,100.4,,
+cam3_0150,163,6.52,01:50:16,0.334,500.6,100.4,,
+cam3_0150,164,6.56,01:50:16,0.227,501.3,100.4,,
+cam3_0150,165,6.6,01:50:16,0.308,501.6,100.4,,
+cam3_0150,166,6.64,01:50:16,0.289,503.6,100.4,,
+cam3_0150,167,6.68,01:50:16,0.339,502.2,100.4,,
+cam3_0150,168,6.72,01:50:16,0.27,503.5,100.4,,
+cam3_0150,169,6.76,01:50:16,0.348,502.5,100.4,,
+cam3_0150,170,6.8,01:50:16,0.272,503.4,100.4,,
+cam3_0150,171,6.84,01:50:16,0.32,502.5,100.4,,
+cam3_0150,172,6.88,01:50:16,0.247,503.5,100.4,,
+cam3_0150,173,6.92,01:50:16,0.346,504.0,100.4,,
+cam3_0150,174,6.96,01:50:16,0.269,504.6,100.5,,
+cam3_0150,175,7.0,01:50:16,0.338,504.1,100.4,,
+cam3_0150,176,7.04,01:50:16,0.257,504.1,100.4,,
+cam3_0150,177,7.08,01:50:16,0.319,504.0,100.4,,
+cam3_0150,178,7.12,01:50:16,0.171,504.1,100.4,,
+cam3_0150,179,7.16,01:50:16,0.297,505.1,100.4,,
+cam3_0150,180,7.2,01:50:16,0.234,505.5,100.4,,
+cam3_0150,181,7.24,01:50:16,3.451,491.1,100.4,,
+cam3_0150,182,7.28,01:50:16,0.61,478.7,100.3,,
+cam3_0150,183,7.32,01:50:16,0.525,479.2,100.3,,
+cam3_0150,184,7.36,01:50:16,0.516,475.5,100.3,,
+cam3_0150,185,7.4,01:50:16,0.5,474.4,100.3,,
+cam3_0150,186,7.44,01:50:16,0.433,473.9,100.4,,
+cam3_0150,187,7.48,01:50:16,0.427,473.2,100.4,,
+cam3_0150,188,7.52,01:50:16,0.354,472.8,100.4,,
+cam3_0150,189,7.56,01:50:16,0.373,473.4,100.4,,
+cam3_0150,190,7.6,01:50:16,0.332,474.2,100.4,,
+cam3_0150,191,7.64,01:50:16,0.432,474.5,100.4,,
+cam3_0150,192,7.68,01:50:16,0.307,476.3,100.4,,
+cam3_0150,193,7.72,01:50:16,0.419,475.7,100.4,,
+cam3_0150,194,7.76,01:50:16,0.293,476.9,100.5,,
+cam3_0150,195,7.8,01:50:16,0.413,477.5,100.5,,
+cam3_0150,196,7.84,01:50:16,0.297,477.8,100.5,,
+cam3_0150,197,7.88,01:50:16,0.416,477.5,100.4,,
+cam3_0150,198,7.92,01:50:16,0.285,480.3,100.5,,
+cam3_0150,199,7.96,01:50:16,0.397,479.5,100.5,,
+cam3_0150,200,8.0,01:50:16,0.407,482.8,100.5,,
+cam3_0150,201,8.04,01:50:16,0.461,480.7,100.5,,
+cam3_0150,202,8.08,01:50:16,0.23,482.6,100.5,,
+cam3_0150,203,8.12,01:50:16,0.365,483.4,100.5,,
+cam3_0150,204,8.16,01:50:16,0.269,484.3,100.5,,
+cam3_0150,205,8.2,01:50:16,0.358,484.6,100.5,,
+cam3_0150,206,8.24,01:50:16,0.263,486.1,100.5,,
+cam3_0150,207,8.28,01:50:16,0.346,486.1,100.5,,
+cam3_0150,208,8.32,01:50:16,0.265,487.0,100.5,,
+cam3_0150,209,8.36,01:50:16,0.351,487.0,100.5,,
+cam3_0150,210,8.4,01:50:16,0.311,488.3,100.4,,
+cam3_0150,211,8.44,01:50:16,0.384,487.4,100.4,,
+cam3_0150,212,8.48,01:50:16,0.286,489.3,100.4,,
+cam3_0150,213,8.52,01:50:16,0.353,488.8,100.4,,
+cam3_0150,214,8.56,01:50:16,0.33,490.0,100.4,,
+cam3_0150,215,8.6,01:50:16,0.395,488.9,100.4,,
+cam3_0150,216,8.64,01:50:16,0.32,490.8,100.3,,
+cam3_0150,217,8.68,01:50:16,0.397,489.7,100.3,,
+cam3_0150,218,8.72,01:50:16,0.32,491.9,100.2,,
+cam3_0150,219,8.76,01:50:16,0.375,490.7,100.2,,
+cam3_0150,220,8.8,01:50:16,0.273,492.0,100.2,,
+cam3_0150,221,8.84,01:50:16,0.345,491.4,100.2,,
+cam3_0150,222,8.88,01:50:16,0.299,493.6,100.2,,
+cam3_0150,223,8.92,01:50:16,0.367,492.0,100.2,,
+cam3_0150,224,8.96,01:50:16,0.306,494.0,100.3,,
+cam3_0155,0,0.0,"01:55:42±3s (filename, unverified OSD)",0.0,789.6,116.8,,
+cam3_0155,1,0.04,"01:55:42±3s (filename, unverified OSD)",0.246,788.8,116.8,,
+cam3_0155,2,0.08,"01:55:42±3s (filename, unverified OSD)",0.163,788.7,116.8,,
+cam3_0155,3,0.12,"01:55:42±3s (filename, unverified OSD)",0.219,788.9,116.8,,
+cam3_0155,4,0.16,"01:55:42±3s (filename, unverified OSD)",0.163,790.2,116.8,,
+cam3_0155,5,0.2,"01:55:42±3s (filename, unverified OSD)",3.15,741.4,116.7,,
+cam3_0155,6,0.24,"01:55:42±3s (filename, unverified OSD)",0.528,730.0,116.7,,
+cam3_0155,7,0.28,"01:55:42±3s (filename, unverified OSD)",0.377,729.1,116.7,,
+cam3_0155,8,0.32,"01:55:42±3s (filename, unverified OSD)",0.436,726.2,116.6,,
+cam3_0155,9,0.36,"01:55:42±3s (filename, unverified OSD)",0.341,725.7,116.6,,
+cam3_0155,10,0.4,"01:55:42±3s (filename, unverified OSD)",0.434,728.3,116.6,,
+cam3_0155,11,0.44,"01:55:42±3s (filename, unverified OSD)",0.357,725.8,116.6,,
+cam3_0155,12,0.48,"01:55:42±3s (filename, unverified OSD)",0.296,727.6,116.6,,
+cam3_0155,13,0.52,"01:55:42±3s (filename, unverified OSD)",0.327,726.4,116.6,,
+cam3_0155,14,0.56,"01:55:42±3s (filename, unverified OSD)",0.332,730.9,116.6,,
+cam3_0155,15,0.6,"01:55:42±3s (filename, unverified OSD)",0.494,733.0,116.7,,
+cam3_0155,16,0.64,"01:55:42±3s (filename, unverified OSD)",0.302,733.7,116.7,,
+cam3_0155,17,0.68,"01:55:42±3s (filename, unverified OSD)",0.386,735.6,116.7,,
+cam3_0155,18,0.72,"01:55:42±3s (filename, unverified OSD)",0.344,739.6,116.8,,
+cam3_0155,19,0.76,"01:55:42±3s (filename, unverified OSD)",0.291,738.7,116.7,,
+cam3_0155,20,0.8,"01:55:42±3s (filename, unverified OSD)",0.255,740.7,116.7,,
+cam3_0155,21,0.84,"01:55:42±3s (filename, unverified OSD)",0.283,739.2,116.7,,
+cam3_0155,22,0.88,"01:55:42±3s (filename, unverified OSD)",0.181,741.1,116.6,,
+cam3_0155,23,0.92,"01:55:42±3s (filename, unverified OSD)",0.272,740.4,116.6,,
+cam3_0155,24,0.96,"01:55:42±3s (filename, unverified OSD)",0.226,742.5,116.6,,
+cam3_0155,25,1.0,"01:55:42±3s (filename, unverified OSD)",0.274,743.0,116.6,,
+cam3_0155,26,1.04,"01:55:42±3s (filename, unverified OSD)",0.228,743.9,116.6,,
+cam3_0155,27,1.08,"01:55:42±3s (filename, unverified OSD)",0.272,744.5,116.6,,
+cam3_0155,28,1.12,"01:55:42±3s (filename, unverified OSD)",0.197,746.1,116.6,,
+cam3_0155,29,1.16,"01:55:42±3s (filename, unverified OSD)",0.193,745.5,116.6,,
+cam3_0155,30,1.2,"01:55:42±3s (filename, unverified OSD)",0.201,747.2,116.6,,
+cam3_0155,31,1.24,"01:55:42±3s (filename, unverified OSD)",0.244,747.5,116.6,,
+cam3_0155,32,1.28,"01:55:42±3s (filename, unverified OSD)",0.186,749.6,116.6,,
+cam3_0155,33,1.32,"01:55:42±3s (filename, unverified OSD)",0.221,749.2,116.6,,
+cam3_0155,34,1.36,"01:55:42±3s (filename, unverified OSD)",0.188,751.2,116.6,,
+cam3_0155,35,1.4,"01:55:42±3s (filename, unverified OSD)",0.232,751.3,116.6,,
+cam3_0155,36,1.44,"01:55:42±3s (filename, unverified OSD)",0.129,751.1,116.6,,
+cam3_0155,37,1.48,"01:55:42±3s (filename, unverified OSD)",0.179,751.6,116.6,,
+cam3_0155,38,1.52,"01:55:42±3s (filename, unverified OSD)",0.253,754.4,116.6,,
+cam3_0155,39,1.56,"01:55:42±3s (filename, unverified OSD)",0.31,752.6,116.6,,
+cam3_0155,40,1.6,"01:55:42±3s (filename, unverified OSD)",0.099,752.5,116.6,,
+cam3_0155,41,1.64,"01:55:42±3s (filename, unverified OSD)",0.296,754.8,116.6,,
+cam3_0155,42,1.68,"01:55:42±3s (filename, unverified OSD)",0.211,756.6,116.6,,
+cam3_0155,43,1.72,"01:55:42±3s (filename, unverified OSD)",0.318,756.5,116.6,,
+cam3_0155,44,1.76,"01:55:42±3s (filename, unverified OSD)",0.235,758.6,116.6,,
+cam3_0155,45,1.8,"01:55:42±3s (filename, unverified OSD)",0.259,757.9,116.6,,
+cam3_0155,46,1.84,"01:55:42±3s (filename, unverified OSD)",0.182,758.3,116.6,,
+cam3_0155,47,1.88,"01:55:42±3s (filename, unverified OSD)",0.294,758.0,116.6,,
+cam3_0155,48,1.92,"01:55:42±3s (filename, unverified OSD)",0.198,760.7,116.6,,
+cam3_0155,49,1.96,"01:55:42±3s (filename, unverified OSD)",0.244,758.0,116.5,,
+cam3_0155,50,2.0,"01:55:42±3s (filename, unverified OSD)",0.235,760.6,116.5,,
+cam3_0155,51,2.04,"01:55:42±3s (filename, unverified OSD)",0.319,759.3,116.4,,
+cam3_0155,52,2.08,"01:55:42±3s (filename, unverified OSD)",0.21,763.6,116.4,,
+cam3_0155,53,2.12,"01:55:42±3s (filename, unverified OSD)",0.24,763.3,116.4,,
+cam3_0155,54,2.16,"01:55:42±3s (filename, unverified OSD)",0.179,764.8,116.4,,
+cam3_0155,55,2.2,"01:55:42±3s (filename, unverified OSD)",2.904,793.6,116.3,,
+cam3_0155,56,2.24,"01:55:42±3s (filename, unverified OSD)",0.398,777.9,116.3,,
+cam3_0155,57,2.28,"01:55:42±3s (filename, unverified OSD)",0.291,778.0,116.3,,
+cam3_0155,58,2.32,"01:55:42±3s (filename, unverified OSD)",0.323,773.5,116.3,,
+cam3_0155,59,2.36,"01:55:42±3s (filename, unverified OSD)",0.274,772.9,116.3,,
+cam3_0155,60,2.4,"01:55:42±3s (filename, unverified OSD)",0.263,770.9,116.3,,
+cam3_0155,61,2.44,"01:55:42±3s (filename, unverified OSD)",0.27,768.8,116.3,,
+cam3_0155,62,2.48,"01:55:42±3s (filename, unverified OSD)",0.23,770.7,116.3,,
+cam3_0155,63,2.52,"01:55:42±3s (filename, unverified OSD)",0.273,770.4,116.3,,
+cam3_0155,64,2.56,"01:55:42±3s (filename, unverified OSD)",0.204,769.2,116.3,,
+cam3_0155,65,2.6,"01:55:42±3s (filename, unverified OSD)",0.239,769.2,116.3,,
+cam3_0155,66,2.64,"01:55:42±3s (filename, unverified OSD)",0.194,771.3,116.3,,
+cam3_0155,67,2.68,"01:55:42±3s (filename, unverified OSD)",0.253,769.9,116.3,,
+cam3_0155,68,2.72,"01:55:42±3s (filename, unverified OSD)",0.173,770.6,116.3,,
+cam3_0155,69,2.76,"01:55:42±3s (filename, unverified OSD)",0.2,770.2,116.2,,
+cam3_0155,70,2.8,"01:55:42±3s (filename, unverified OSD)",0.189,770.8,116.3,,
+cam3_0155,71,2.84,"01:55:42±3s (filename, unverified OSD)",0.256,770.1,116.3,,
+cam3_0155,72,2.88,"01:55:42±3s (filename, unverified OSD)",0.297,772.5,116.4,,
+cam3_0155,73,2.92,"01:55:42±3s (filename, unverified OSD)",0.305,771.8,116.4,,
+cam3_0155,74,2.96,"01:55:42±3s (filename, unverified OSD)",0.171,772.5,116.4,,
+cam3_0155,75,3.0,"01:55:42±3s (filename, unverified OSD)",0.219,772.3,116.4,,
+cam3_0155,76,3.04,"01:55:42±3s (filename, unverified OSD)",0.125,773.0,116.4,,
+cam3_0155,77,3.08,"01:55:42±3s (filename, unverified OSD)",0.19,771.4,116.4,,
+cam3_0155,78,3.12,"01:55:42±3s (filename, unverified OSD)",0.22,773.0,116.5,,
+cam3_0155,79,3.16,"01:55:42±3s (filename, unverified OSD)",0.245,771.2,116.5,,
+cam3_0155,80,3.2,"01:55:42±3s (filename, unverified OSD)",0.179,773.5,116.5,,
+cam3_0155,81,3.24,"01:55:42±3s (filename, unverified OSD)",0.227,772.4,116.5,,
+cam3_0155,82,3.28,"01:55:42±3s (filename, unverified OSD)",0.177,774.0,116.5,,
+cam3_0155,83,3.32,"01:55:42±3s (filename, unverified OSD)",0.261,773.8,116.5,,
+cam3_0155,84,3.36,"01:55:42±3s (filename, unverified OSD)",0.189,775.4,116.5,,
+cam3_0155,85,3.4,"01:55:42±3s (filename, unverified OSD)",0.277,774.0,116.5,,
+cam3_0155,86,3.44,"01:55:42±3s (filename, unverified OSD)",0.207,775.8,116.6,,
+cam3_0155,87,3.48,"01:55:42±3s (filename, unverified OSD)",0.26,775.9,116.6,,
+cam3_0155,88,3.52,"01:55:42±3s (filename, unverified OSD)",0.152,777.2,116.6,,
+cam3_0155,89,3.56,"01:55:42±3s (filename, unverified OSD)",0.233,777.0,116.6,,
+cam3_0155,90,3.6,"01:55:42±3s (filename, unverified OSD)",0.162,777.9,116.6,,
+cam3_0155,91,3.64,"01:55:42±3s (filename, unverified OSD)",0.238,778.1,116.6,,
+cam3_0155,92,3.68,"01:55:42±3s (filename, unverified OSD)",0.176,778.8,116.6,,
+cam3_0155,93,3.72,"01:55:42±3s (filename, unverified OSD)",0.249,778.2,116.6,,
+cam3_0155,94,3.76,"01:55:42±3s (filename, unverified OSD)",0.168,779.6,116.6,,
+cam3_0155,95,3.8,"01:55:42±3s (filename, unverified OSD)",0.222,779.0,116.6,,
+cam3_0155,96,3.84,"01:55:42±3s (filename, unverified OSD)",0.156,780.2,116.6,,
+cam3_0155,97,3.88,"01:55:42±3s (filename, unverified OSD)",0.201,780.2,116.6,,
+cam3_0155,98,3.92,"01:55:42±3s (filename, unverified OSD)",0.167,781.0,116.7,,
+cam3_0155,99,3.96,"01:55:42±3s (filename, unverified OSD)",0.216,781.1,116.7,,
+cam3_0155,100,4.0,"01:55:42±3s (filename, unverified OSD)",0.15,782.2,116.7,,
+cam3_0155,101,4.04,"01:55:42±3s (filename, unverified OSD)",0.214,782.3,116.7,,
+cam3_0155,102,4.08,"01:55:42±3s (filename, unverified OSD)",0.144,783.7,116.7,,
+cam3_0155,103,4.12,"01:55:42±3s (filename, unverified OSD)",0.185,782.9,116.7,,
+cam3_0155,104,4.16,"01:55:42±3s (filename, unverified OSD)",0.145,783.5,116.7,,
+cam3_0155,105,4.2,"01:55:42±3s (filename, unverified OSD)",3.148,738.1,116.7,,
+cam3_0155,106,4.24,"01:55:42±3s (filename, unverified OSD)",0.533,728.7,116.6,,
+cam3_0155,107,4.28,"01:55:42±3s (filename, unverified OSD)",0.391,727.5,116.6,,
+cam3_0155,108,4.32,"01:55:42±3s (filename, unverified OSD)",0.447,726.7,116.6,,
+cam3_0155,109,4.36,"01:55:42±3s (filename, unverified OSD)",0.407,728.2,116.6,,
+cam3_0155,110,4.4,"01:55:42±3s (filename, unverified OSD)",0.354,726.2,116.6,,
+cam3_0155,111,4.44,"01:55:42±3s (filename, unverified OSD)",0.329,726.5,116.7,,
+cam3_0155,112,4.48,"01:55:42±3s (filename, unverified OSD)",0.398,731.6,116.7,,
+cam3_0155,113,4.52,"01:55:42±3s (filename, unverified OSD)",0.352,727.9,116.7,,
+cam3_0155,114,4.56,"01:55:42±3s (filename, unverified OSD)",0.324,730.0,116.8,,
+cam3_0155,115,4.6,"01:55:42±3s (filename, unverified OSD)",0.277,730.2,116.8,,
+cam3_0155,116,4.64,"01:55:42±3s (filename, unverified OSD)",0.269,733.6,116.8,,
+cam3_0155,117,4.68,"01:55:42±3s (filename, unverified OSD)",0.339,731.9,116.7,,
+cam3_0155,118,4.72,"01:55:42±3s (filename, unverified OSD)",0.31,734.8,116.7,,
+cam3_0155,119,4.76,"01:55:42±3s (filename, unverified OSD)",0.331,732.1,116.7,,
+cam3_0155,120,4.8,"01:55:42±3s (filename, unverified OSD)",0.329,735.3,116.6,,
+cam3_0155,121,4.84,"01:55:42±3s (filename, unverified OSD)",0.318,734.2,116.6,,
+cam3_0155,122,4.88,"01:55:42±3s (filename, unverified OSD)",0.308,737.7,116.6,,
+cam3_0155,123,4.92,"01:55:42±3s (filename, unverified OSD)",0.395,736.1,116.6,,
+cam3_0155,124,4.96,"01:55:42±3s (filename, unverified OSD)",0.217,737.2,116.5,,
+cam3_0155,125,5.0,"01:55:42±3s (filename, unverified OSD)",0.263,737.0,116.5,,
+cam3_0155,126,5.04,"01:55:42±3s (filename, unverified OSD)",0.251,741.2,116.6,,
+cam3_0155,127,5.08,"01:55:42±3s (filename, unverified OSD)",0.359,740.0,116.6,,
+cam3_0155,128,5.12,"01:55:42±3s (filename, unverified OSD)",0.268,743.8,116.6,,
+cam3_0155,129,5.16,"01:55:42±3s (filename, unverified OSD)",0.274,741.5,116.6,,
+cam3_0155,130,5.2,"01:55:42±3s (filename, unverified OSD)",0.259,744.7,116.6,,
+cam3_0155,131,5.24,"01:55:42±3s (filename, unverified OSD)",0.287,746.3,116.6,,
+cam3_0155,132,5.28,"01:55:42±3s (filename, unverified OSD)",0.27,749.0,116.6,,
+cam3_0155,133,5.32,"01:55:42±3s (filename, unverified OSD)",0.279,748.2,116.6,,
+cam3_0155,134,5.36,"01:55:42±3s (filename, unverified OSD)",0.159,749.0,116.6,,
+cam3_0155,135,5.4,"01:55:42±3s (filename, unverified OSD)",0.18,749.7,116.6,,
+cam3_0155,136,5.44,"01:55:42±3s (filename, unverified OSD)",0.223,752.3,116.6,,
+cam3_0155,137,5.48,"01:55:42±3s (filename, unverified OSD)",0.306,751.0,116.7,,
+cam3_0155,138,5.52,"01:55:42±3s (filename, unverified OSD)",0.181,752.9,116.7,,
+cam3_0155,139,5.56,"01:55:42±3s (filename, unverified OSD)",0.239,753.1,116.7,,
+cam3_0155,140,5.6,"01:55:42±3s (filename, unverified OSD)",0.18,754.4,116.7,,
+cam3_0155,141,5.64,"01:55:42±3s (filename, unverified OSD)",0.245,753.5,116.7,,
+cam3_0155,142,5.68,"01:55:42±3s (filename, unverified OSD)",0.138,754.7,116.7,,
+cam3_0155,143,5.72,"01:55:42±3s (filename, unverified OSD)",0.203,755.7,116.8,,
+cam3_0155,144,5.76,"01:55:42±3s (filename, unverified OSD)",0.107,755.5,116.8,,
+cam3_0155,145,5.8,"01:55:42±3s (filename, unverified OSD)",0.167,756.0,116.7,,
+cam3_0155,146,5.84,"01:55:42±3s (filename, unverified OSD)",0.241,759.2,116.8,,
+cam3_0155,147,5.88,"01:55:42±3s (filename, unverified OSD)",0.329,758.1,116.7,,
+cam3_0155,148,5.92,"01:55:42±3s (filename, unverified OSD)",0.236,761.0,116.7,,
+cam3_0155,149,5.96,"01:55:42±3s (filename, unverified OSD)",0.294,759.5,116.7,,
+cam3_0155,150,6.0,"01:55:42±3s (filename, unverified OSD)",0.217,760.6,116.7,,
+cam3_0155,151,6.04,"01:55:42±3s (filename, unverified OSD)",0.259,758.9,116.7,,
+cam3_0155,152,6.08,"01:55:42±3s (filename, unverified OSD)",0.235,761.7,116.7,,
+cam3_0155,153,6.12,"01:55:42±3s (filename, unverified OSD)",0.298,760.8,116.7,,
+cam3_0155,154,6.16,"01:55:42±3s (filename, unverified OSD)",0.158,761.5,116.7,,
+cam3_0155,155,6.2,"01:55:42±3s (filename, unverified OSD)",2.929,796.0,116.6,,
+cam3_0155,156,6.24,"01:55:42±3s (filename, unverified OSD)",0.4,779.5,116.6,,
+cam3_0155,157,6.28,"01:55:42±3s (filename, unverified OSD)",0.305,778.6,116.6,,
+cam3_0155,158,6.32,"01:55:42±3s (filename, unverified OSD)",0.334,776.0,116.6,,
+cam3_0155,159,6.36,"01:55:42±3s (filename, unverified OSD)",0.298,775.3,116.6,,
+cam3_0155,160,6.4,"01:55:42±3s (filename, unverified OSD)",0.281,773.9,116.6,,
+cam3_0155,161,6.44,"01:55:42±3s (filename, unverified OSD)",0.285,773.5,116.6,,
+cam3_0155,162,6.48,"01:55:42±3s (filename, unverified OSD)",0.264,773.3,116.6,,
+cam3_0155,163,6.52,"01:55:42±3s (filename, unverified OSD)",0.282,772.8,116.6,,
+cam3_0155,164,6.56,"01:55:42±3s (filename, unverified OSD)",0.23,771.8,116.6,,
+cam3_0155,165,6.6,"01:55:42±3s (filename, unverified OSD)",0.27,771.8,116.6,,
+cam3_0155,166,6.64,"01:55:42±3s (filename, unverified OSD)",0.222,773.5,116.6,,
+cam3_0155,167,6.68,"01:55:42±3s (filename, unverified OSD)",0.252,772.8,116.6,,
+cam3_0155,168,6.72,"01:55:42±3s (filename, unverified OSD)",0.277,775.2,116.7,,
+cam3_0155,169,6.76,"01:55:42±3s (filename, unverified OSD)",0.325,774.1,116.7,,
+cam3_0155,170,6.8,"01:55:42±3s (filename, unverified OSD)",0.185,774.6,116.7,,
+cam3_0155,171,6.84,"01:55:42±3s (filename, unverified OSD)",0.242,774.5,116.7,,
+cam3_0155,172,6.88,"01:55:42±3s (filename, unverified OSD)",0.181,775.5,116.7,,
+cam3_0155,173,6.92,"01:55:42±3s (filename, unverified OSD)",0.242,775.5,116.7,,
+cam3_0155,174,6.96,"01:55:42±3s (filename, unverified OSD)",0.214,777.5,116.7,,
+cam3_0155,175,7.0,"01:55:42±3s (filename, unverified OSD)",0.26,776.0,116.7,,
+cam3_0155,176,7.04,"01:55:42±3s (filename, unverified OSD)",0.133,774.2,116.7,,
+cam3_0155,177,7.08,"01:55:42±3s (filename, unverified OSD)",0.174,775.0,116.7,,
+cam3_0155,178,7.12,"01:55:42±3s (filename, unverified OSD)",0.236,776.7,116.7,,
+cam3_0155,179,7.16,"01:55:42±3s (filename, unverified OSD)",0.279,775.5,116.7,,
+cam3_0155,180,7.2,"01:55:42±3s (filename, unverified OSD)",0.227,778.2,116.7,,
+cam3_0155,181,7.24,"01:55:42±3s (filename, unverified OSD)",0.268,776.1,116.7,,
+cam3_0155,182,7.28,"01:55:42±3s (filename, unverified OSD)",0.209,777.7,116.7,,
+cam3_0155,183,7.32,"01:55:42±3s (filename, unverified OSD)",0.284,777.1,116.6,,
+cam3_0155,184,7.36,"01:55:42±3s (filename, unverified OSD)",0.189,778.7,116.6,,
+cam3_0155,185,7.4,"01:55:42±3s (filename, unverified OSD)",0.24,777.0,116.6,,
+cam3_0155,186,7.44,"01:55:42±3s (filename, unverified OSD)",0.221,778.4,116.6,,
+cam3_0155,187,7.48,"01:55:42±3s (filename, unverified OSD)",0.259,778.0,116.6,,
+cam3_0155,188,7.52,"01:55:42±3s (filename, unverified OSD)",0.193,779.4,116.5,,
+cam3_0155,189,7.56,"01:55:42±3s (filename, unverified OSD)",0.29,779.7,116.5,,
+cam3_0155,190,7.6,"01:55:42±3s (filename, unverified OSD)",0.206,780.9,116.5,,
+cam3_0155,191,7.64,"01:55:42±3s (filename, unverified OSD)",0.239,778.5,116.5,,
+cam3_0155,192,7.68,"01:55:42±3s (filename, unverified OSD)",0.191,780.4,116.5,,
+cam3_0155,193,7.72,"01:55:42±3s (filename, unverified OSD)",0.238,780.2,116.5,,
+cam3_0155,194,7.76,"01:55:42±3s (filename, unverified OSD)",0.173,781.1,116.5,,
+cam3_0155,195,7.8,"01:55:42±3s (filename, unverified OSD)",0.235,781.0,116.5,,
+cam3_0155,196,7.84,"01:55:42±3s (filename, unverified OSD)",0.143,781.9,116.5,,
+cam3_0155,197,7.88,"01:55:42±3s (filename, unverified OSD)",0.206,781.8,116.5,,
+cam3_0155,198,7.92,"01:55:42±3s (filename, unverified OSD)",0.175,783.1,116.5,,
+cam3_0155,199,7.96,"01:55:42±3s (filename, unverified OSD)",0.238,782.5,116.4,,
+cam3_0155,200,8.0,"01:55:42±3s (filename, unverified OSD)",0.172,783.4,116.4,,
+cam3_0155,201,8.04,"01:55:42±3s (filename, unverified OSD)",0.216,784.2,116.4,,
+cam3_0155,202,8.08,"01:55:42±3s (filename, unverified OSD)",0.16,784.7,116.4,,
+cam3_0155,203,8.12,"01:55:42±3s (filename, unverified OSD)",0.212,784.7,116.4,,
+cam3_0155,204,8.16,"01:55:42±3s (filename, unverified OSD)",0.166,785.1,116.4,,
+cam3_0155,205,8.2,"01:55:42±3s (filename, unverified OSD)",3.148,734.3,116.3,,
+cam3_0155,206,8.24,"01:55:42±3s (filename, unverified OSD)",0.537,725.7,116.3,,
+cam3_0155,207,8.28,"01:55:42±3s (filename, unverified OSD)",0.389,726.0,116.3,,
+cam3_0155,208,8.32,"01:55:42±3s (filename, unverified OSD)",0.527,725.9,116.4,,
+cam3_0155,209,8.36,"01:55:42±3s (filename, unverified OSD)",0.385,723.7,116.4,,
+cam3_0155,210,8.4,"01:55:42±3s (filename, unverified OSD)",0.497,731.3,116.4,,
+cam3_0155,211,8.44,"01:55:42±3s (filename, unverified OSD)",0.502,724.5,116.5,,
+cam3_0155,212,8.48,"01:55:42±3s (filename, unverified OSD)",0.306,726.2,116.5,,
+cam3_0155,213,8.52,"01:55:42±3s (filename, unverified OSD)",0.461,728.7,116.5,,
+cam3_0155,214,8.56,"01:55:42±3s (filename, unverified OSD)",0.285,728.7,116.6,,
+cam3_0155,215,8.6,"01:55:42±3s (filename, unverified OSD)",0.39,732.3,116.6,,
+cam3_0155,216,8.64,"01:55:42±3s (filename, unverified OSD)",0.305,734.8,116.5,,
+cam3_0155,217,8.68,"01:55:42±3s (filename, unverified OSD)",0.304,733.7,116.5,,
+cam3_0155,218,8.72,"01:55:42±3s (filename, unverified OSD)",0.345,737.4,116.5,,
+cam3_0155,219,8.76,"01:55:42±3s (filename, unverified OSD)",0.398,736.6,116.5,,
+cam3_0155,220,8.8,"01:55:42±3s (filename, unverified OSD)",0.268,737.9,116.5,,
+cam3_0155,221,8.84,"01:55:42±3s (filename, unverified OSD)",0.329,737.8,116.5,,
+cam3_0155,222,8.88,"01:55:42±3s (filename, unverified OSD)",0.189,740.5,116.5,,
+cam3_0155,223,8.92,"01:55:42±3s (filename, unverified OSD)",0.304,740.4,116.5,,
+cam3_0155,224,8.96,"01:55:42±3s (filename, unverified OSD)",0.25,743.1,116.5,,
+cam3_0155,225,9.0,"01:55:42±3s (filename, unverified OSD)",0.327,742.8,116.6,,
+cam3_0155,226,9.04,"01:55:42±3s (filename, unverified OSD)",0.237,743.6,116.6,,
+cam3_0155,227,9.08,"01:55:42±3s (filename, unverified OSD)",0.315,743.5,116.6,,
+cam3_0155,228,9.12,"01:55:42±3s (filename, unverified OSD)",0.236,745.7,116.6,,
+cam3_0155,229,9.16,"01:55:42±3s (filename, unverified OSD)",0.332,744.2,116.6,,
+cam3_0155,230,9.2,"01:55:42±3s (filename, unverified OSD)",0.204,744.9,116.6,,
+cam3_0155,231,9.24,"01:55:42±3s (filename, unverified OSD)",0.3,745.4,116.6,,
+cam3_0155,232,9.28,"01:55:42±3s (filename, unverified OSD)",0.208,747.7,116.5,,
+cam3_0155,233,9.32,"01:55:42±3s (filename, unverified OSD)",0.27,746.2,116.5,,
+cam3_0155,234,9.36,"01:55:42±3s (filename, unverified OSD)",0.234,747.8,116.5,,
+cam3_0155,235,9.4,"01:55:42±3s (filename, unverified OSD)",0.245,747.5,116.5,,
+cam3_0155,236,9.44,"01:55:42±3s (filename, unverified OSD)",0.191,748.7,116.5,,
+cam3_0155,237,9.48,"01:55:42±3s (filename, unverified OSD)",0.207,749.3,116.5,,
+cam3_0155,238,9.52,"01:55:42±3s (filename, unverified OSD)",0.168,751.6,116.5,,
+cam3_0155,239,9.56,"01:55:42±3s (filename, unverified OSD)",0.225,750.9,116.5,,
+cam3_0155,240,9.6,"01:55:42±3s (filename, unverified OSD)",0.148,751.6,116.5,,
+cam3_0155,241,9.64,"01:55:42±3s (filename, unverified OSD)",0.215,752.0,116.5,,
+cam3_0155,242,9.68,"01:55:42±3s (filename, unverified OSD)",0.115,752.6,116.6,,
+cam3_0155,243,9.72,"01:55:42±3s (filename, unverified OSD)",0.186,753.0,116.6,,
+cam3_0155,244,9.76,"01:55:42±3s (filename, unverified OSD)",0.232,754.6,116.6,,
+cam3_0155,245,9.8,"01:55:42±3s (filename, unverified OSD)",0.301,756.2,116.6,,
+cam3_0155,246,9.84,"01:55:42±3s (filename, unverified OSD)",0.248,758.7,116.6,,
+cam3_0155,247,9.88,"01:55:42±3s (filename, unverified OSD)",0.276,756.4,116.6,,
+cam3_0155,248,9.92,"01:55:42±3s (filename, unverified OSD)",0.214,758.0,116.7,,
+cam3_0155,249,9.96,"01:55:42±3s (filename, unverified OSD)",0.316,758.3,116.7,,
+cam3_0155,250,10.0,"01:55:42±3s (filename, unverified OSD)",0.189,759.0,116.7,,
+cam3_0155,251,10.04,"01:55:42±3s (filename, unverified OSD)",0.252,759.6,116.7,,
+cam3_0155,252,10.08,"01:55:42±3s (filename, unverified OSD)",0.208,760.4,116.7,,
+cam3_0155,253,10.12,"01:55:42±3s (filename, unverified OSD)",0.283,760.7,116.8,,
+cam3_0155,254,10.16,"01:55:42±3s (filename, unverified OSD)",0.102,761.2,116.8,,
+cam3_0155,255,10.2,"01:55:42±3s (filename, unverified OSD)",2.913,790.5,116.8,,
+cam3_0155,256,10.24,"01:55:42±3s (filename, unverified OSD)",0.391,777.3,116.8,,
+cam3_0155,257,10.28,"01:55:42±3s (filename, unverified OSD)",0.275,777.8,116.8,,
+cam3_0155,258,10.32,"01:55:42±3s (filename, unverified OSD)",0.295,773.1,116.7,,
+cam3_0155,259,10.36,"01:55:42±3s (filename, unverified OSD)",0.23,773.2,116.7,,
+cam3_0155,260,10.4,"01:55:42±3s (filename, unverified OSD)",0.236,768.9,116.7,,
+cam3_0155,261,10.44,"01:55:42±3s (filename, unverified OSD)",0.233,768.7,116.7,,
+cam3_0155,262,10.48,"01:55:42±3s (filename, unverified OSD)",0.223,769.8,116.7,,
+cam3_0155,263,10.52,"01:55:42±3s (filename, unverified OSD)",0.226,768.7,116.7,,
+cam3_0155,264,10.56,"01:55:42±3s (filename, unverified OSD)",0.206,770.2,116.7,,
+cam3_0155,265,10.6,"01:55:42±3s (filename, unverified OSD)",0.225,770.0,116.7,,
+cam3_0155,266,10.64,"01:55:42±3s (filename, unverified OSD)",0.2,771.5,116.7,,
+cam3_0155,267,10.68,"01:55:42±3s (filename, unverified OSD)",0.219,771.2,116.7,,
+cam3_0155,268,10.72,"01:55:42±3s (filename, unverified OSD)",0.183,771.4,116.7,,
+cam3_0155,269,10.76,"01:55:42±3s (filename, unverified OSD)",0.244,771.3,116.7,,
+cam3_0155,270,10.8,"01:55:42±3s (filename, unverified OSD)",0.216,772.6,116.7,,
+cam3_0155,271,10.84,"01:55:42±3s (filename, unverified OSD)",0.244,772.0,116.7,,
+cam3_0155,272,10.88,"01:55:42±3s (filename, unverified OSD)",0.157,772.0,116.7,,
+cam3_0155,273,10.92,"01:55:42±3s (filename, unverified OSD)",0.209,773.2,116.7,,
+cam3_0155,274,10.96,"01:55:42±3s (filename, unverified OSD)",0.187,774.7,116.7,,
+cam3_0155,275,11.0,"01:55:42±3s (filename, unverified OSD)",0.224,773.2,116.7,,
+cam3_0155,276,11.04,"01:55:42±3s (filename, unverified OSD)",0.204,774.5,116.7,,
+cam3_0155,277,11.08,"01:55:42±3s (filename, unverified OSD)",0.252,773.2,116.7,,
+cam3_0155,278,11.12,"01:55:42±3s (filename, unverified OSD)",0.239,775.8,116.7,,
+cam3_0155,279,11.16,"01:55:42±3s (filename, unverified OSD)",0.314,775.4,116.7,,
+cam3_0155,280,11.2,"01:55:42±3s (filename, unverified OSD)",0.211,776.5,116.7,,
+cam3_0155,281,11.24,"01:55:42±3s (filename, unverified OSD)",0.244,775.8,116.7,,
+cam3_0155,282,11.28,"01:55:42±3s (filename, unverified OSD)",0.203,777.1,116.7,,
+cam3_0155,283,11.32,"01:55:42±3s (filename, unverified OSD)",0.235,775.6,116.7,,
+cam3_0155,284,11.36,"01:55:42±3s (filename, unverified OSD)",0.223,776.6,116.7,,
+cam3_0155,285,11.4,"01:55:42±3s (filename, unverified OSD)",0.31,774.9,116.7,,
+cam3_0155,286,11.44,"01:55:42±3s (filename, unverified OSD)",0.194,775.1,116.7,,
+cam3_0155,287,11.48,"01:55:42±3s (filename, unverified OSD)",0.288,775.1,116.7,,
+cam3_0155,288,11.52,"01:55:42±3s (filename, unverified OSD)",0.199,776.9,116.7,,
+cam3_0155,289,11.56,"01:55:42±3s (filename, unverified OSD)",0.295,775.7,116.7,,
+cam3_0155,290,11.6,"01:55:42±3s (filename, unverified OSD)",0.185,777.2,116.7,,
+cam3_0155,291,11.64,"01:55:42±3s (filename, unverified OSD)",0.291,776.9,116.7,,
+cam3_0155,292,11.68,"01:55:42±3s (filename, unverified OSD)",0.183,779.1,116.6,,
+cam3_0155,293,11.72,"01:55:42±3s (filename, unverified OSD)",0.215,778.2,116.6,,
+cam3_0155,294,11.76,"01:55:42±3s (filename, unverified OSD)",0.183,779.0,116.6,,
+cam3_0155,295,11.8,"01:55:42±3s (filename, unverified OSD)",0.242,778.6,116.6,,
+cam3_0155,296,11.84,"01:55:42±3s (filename, unverified OSD)",0.174,779.3,116.6,,
+cam3_0155,297,11.88,"01:55:42±3s (filename, unverified OSD)",0.243,778.8,116.6,,
+cam3_0155,298,11.92,"01:55:42±3s (filename, unverified OSD)",0.209,780.6,116.5,,
+cam3_0155,299,11.96,"01:55:42±3s (filename, unverified OSD)",0.282,779.2,116.5,,
+cam3_0155,300,12.0,"01:55:42±3s (filename, unverified OSD)",0.149,780.3,116.5,,
+cam3_0156,0,0.0,01:56:29,0.0,746.2,116.8,,
+cam3_0156,1,0.04,01:56:29,0.255,745.1,116.8,,
+cam3_0156,2,0.08,01:56:29,0.245,747.6,116.8,,
+cam3_0156,3,0.12,01:56:29,0.29,745.1,116.7,,
+cam3_0156,4,0.16,01:56:29,0.117,746.7,116.7,,
+cam3_0156,5,0.2,01:56:29,3.005,783.8,116.7,,
+cam3_0156,6,0.24,01:56:29,0.444,770.1,116.7,,
+cam3_0156,7,0.28,01:56:29,0.336,768.7,116.7,,
+cam3_0156,8,0.32,01:56:29,0.36,763.6,116.7,,
+cam3_0156,9,0.36,01:56:29,0.349,763.5,116.7,,
+cam3_0156,10,0.4,01:56:29,0.323,762.9,116.7,,
+cam3_0156,11,0.44,01:56:29,0.319,761.2,116.7,,
+cam3_0156,12,0.48,01:56:29,0.296,761.0,116.7,,
+cam3_0156,13,0.52,01:56:29,0.354,758.3,116.7,,
+cam3_0156,14,0.56,01:56:29,0.345,756.2,116.6,,
+cam3_0156,15,0.6,01:56:29,0.352,752.5,116.5,,
+cam3_0156,16,0.64,01:56:29,0.228,751.7,116.5,,
+cam3_0156,17,0.68,01:56:29,0.214,751.1,116.5,,
+cam3_0156,18,0.72,01:56:29,0.17,751.0,116.5,,
+cam3_0156,19,0.76,01:56:29,0.194,752.2,116.5,,
+cam3_0156,20,0.8,01:56:29,0.258,753.0,116.5,,
+cam3_0156,21,0.84,01:56:29,0.287,751.5,116.5,,
+cam3_0156,22,0.88,01:56:29,0.25,752.2,116.5,,
+cam3_0156,23,0.92,01:56:29,0.281,752.4,116.5,,
+cam3_0156,24,0.96,01:56:29,0.242,753.0,116.4,,
+cam3_0156,25,1.0,01:56:29,0.342,752.9,116.4,,
+cam3_0156,26,1.04,01:56:29,0.233,753.8,116.4,,
+cam3_0156,27,1.08,01:56:29,0.28,750.0,116.4,,
+cam3_0156,28,1.12,01:56:29,0.206,750.8,116.3,,
+cam3_0156,29,1.16,01:56:29,0.302,751.3,116.3,,
+cam3_0156,30,1.2,01:56:29,0.224,753.5,116.3,,
+cam3_0156,31,1.24,01:56:29,0.252,751.6,116.3,,
+cam3_0156,32,1.28,01:56:29,0.212,752.9,116.3,,
+cam3_0156,33,1.32,01:56:29,0.311,752.6,116.3,,
+cam3_0156,34,1.36,01:56:29,0.2,754.7,116.3,,
+cam3_0156,35,1.4,01:56:29,0.277,754.3,116.3,,
+cam3_0156,36,1.44,01:56:29,0.206,755.8,116.3,,
+cam3_0156,37,1.48,01:56:29,0.234,755.0,116.3,,
+cam3_0156,38,1.52,01:56:29,0.199,755.7,116.3,,
+cam3_0156,39,1.56,01:56:29,0.236,754.8,116.3,,
+cam3_0156,40,1.6,01:56:29,0.209,757.9,116.3,,
+cam3_0156,41,1.64,01:56:29,0.283,757.8,116.3,,
+cam3_0156,42,1.68,01:56:29,0.167,758.9,116.3,,
+cam3_0156,43,1.72,01:56:29,0.215,758.7,116.3,,
+cam3_0156,44,1.76,01:56:29,0.167,760.1,116.3,,
+cam3_0156,45,1.8,01:56:29,0.213,760.5,116.3,,
+cam3_0156,46,1.84,01:56:29,0.124,761.3,116.3,,
+cam3_0156,47,1.88,01:56:29,0.182,761.0,116.3,,
+cam3_0156,48,1.92,01:56:29,0.124,760.8,116.4,,
+cam3_0156,49,1.96,01:56:29,0.202,760.9,116.4,,
+cam3_0156,50,2.0,01:56:29,0.233,762.3,116.4,,
+cam3_0156,51,2.04,01:56:29,0.312,763.1,116.4,,
+cam3_0156,52,2.08,01:56:29,0.168,763.3,116.4,,
+cam3_0156,53,2.12,01:56:29,0.305,764.6,116.4,,
+cam3_0156,54,2.16,01:56:29,0.182,765.5,116.4,,
+cam3_0156,55,2.2,01:56:29,3.233,726.1,116.4,,
+cam3_0156,56,2.24,01:56:29,0.616,714.2,116.4,,
+cam3_0156,57,2.28,01:56:29,0.524,712.0,116.4,,
+cam3_0156,58,2.32,01:56:29,0.504,711.3,116.5,,
+cam3_0156,59,2.36,01:56:29,0.477,711.8,116.5,,
+cam3_0156,60,2.4,01:56:29,0.434,712.2,116.5,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,61,2.44,01:56:29,0.426,712.1,116.5,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,62,2.48,01:56:29,0.405,716.1,116.5,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,63,2.52,01:56:29,0.386,716.5,116.4,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,64,2.56,01:56:29,0.386,718.0,116.4,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,65,2.6,01:56:29,0.416,715.4,116.4,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,66,2.64,01:56:29,0.459,717.3,116.3,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,67,2.68,01:56:29,0.549,713.2,116.3,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,68,2.72,01:56:29,0.343,715.2,116.3,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,69,2.76,01:56:29,0.399,713.6,116.2,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,70,2.8,01:56:29,0.352,715.1,116.2,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,71,2.84,01:56:29,0.354,714.1,116.2,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,72,2.88,01:56:29,0.267,716.6,116.2,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,73,2.92,01:56:29,0.285,715.8,116.2,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,74,2.96,01:56:29,0.328,717.1,116.2,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,75,3.0,01:56:29,0.371,714.3,116.2,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,76,3.04,01:56:29,0.247,714.4,116.2,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,77,3.08,01:56:29,0.361,713.9,116.2,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,78,3.12,01:56:29,0.223,713.6,116.2,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,79,3.16,01:56:29,0.266,711.6,116.2,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,80,3.2,01:56:29,0.253,713.0,116.2,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,81,3.24,01:56:29,0.323,712.0,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,82,3.28,01:56:29,0.226,713.2,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,83,3.32,01:56:29,0.267,713.6,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,84,3.36,01:56:29,0.243,714.5,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,85,3.4,01:56:29,0.304,714.9,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,86,3.44,01:56:29,0.213,716.9,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,87,3.48,01:56:29,0.298,716.9,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,88,3.52,01:56:29,0.19,718.1,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,89,3.56,01:56:29,0.251,717.5,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,90,3.6,01:56:29,0.207,719.3,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,91,3.64,01:56:29,0.247,719.1,116.2,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,92,3.68,01:56:29,0.201,720.5,116.2,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,93,3.72,01:56:29,0.254,720.6,116.2,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,94,3.76,01:56:29,0.198,721.4,116.2,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,95,3.8,01:56:29,0.235,718.9,116.2,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,96,3.84,01:56:29,0.208,720.2,116.2,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,97,3.88,01:56:29,0.249,720.2,116.2,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,98,3.92,01:56:29,0.231,721.6,116.2,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,99,3.96,01:56:29,0.264,720.9,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,100,4.0,01:56:29,0.198,721.6,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,101,4.04,01:56:29,0.271,720.4,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,102,4.08,01:56:29,0.172,721.3,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,103,4.12,01:56:29,0.24,722.1,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,104,4.16,01:56:29,0.195,724.4,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,105,4.2,01:56:29,3.042,751.5,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,106,4.24,01:56:29,0.449,738.2,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,107,4.28,01:56:29,0.32,738.4,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,108,4.32,01:56:29,0.398,735.0,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,109,4.36,01:56:29,0.365,733.4,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,110,4.4,01:56:29,0.338,735.9,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,111,4.44,01:56:29,0.376,734.7,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,112,4.48,01:56:29,0.301,737.5,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,113,4.52,01:56:29,0.322,737.1,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,114,4.56,01:56:29,0.285,735.3,115.7,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,115,4.6,01:56:29,0.311,735.8,115.7,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,116,4.64,01:56:29,0.321,735.9,115.7,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,117,4.68,01:56:29,0.333,733.5,115.7,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,118,4.72,01:56:29,0.279,733.3,115.7,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,119,4.76,01:56:29,0.343,732.0,115.7,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,120,4.8,01:56:29,0.375,729.7,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,121,4.84,01:56:29,0.384,726.0,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,122,4.88,01:56:29,0.284,724.7,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,123,4.92,01:56:29,0.313,720.7,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,124,4.96,01:56:29,0.272,720.3,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,125,5.0,01:56:29,0.315,718.1,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,126,5.04,01:56:29,0.305,721.7,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,127,5.08,01:56:29,0.325,720.2,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,128,5.12,01:56:29,0.276,721.9,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,129,5.16,01:56:29,0.327,720.3,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,130,5.2,01:56:29,0.259,722.0,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,131,5.24,01:56:29,0.291,721.6,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,132,5.28,01:56:29,0.266,723.4,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,133,5.32,01:56:29,0.299,723.4,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,134,5.36,01:56:29,0.192,725.8,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,135,5.4,01:56:29,0.2,722.5,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,136,5.44,01:56:29,0.23,725.7,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,137,5.48,01:56:29,0.261,724.4,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,138,5.52,01:56:29,0.181,724.3,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,139,5.56,01:56:29,0.206,725.1,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,140,5.6,01:56:29,0.124,725.4,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,141,5.64,01:56:29,0.189,725.5,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,142,5.68,01:56:29,0.238,727.9,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,143,5.72,01:56:29,0.281,726.0,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,144,5.76,01:56:29,0.251,729.0,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,145,5.8,01:56:29,0.36,728.3,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,146,5.84,01:56:29,0.278,730.6,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,147,5.88,01:56:29,0.301,729.5,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,148,5.92,01:56:29,0.232,732.2,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,149,5.96,01:56:29,0.354,732.2,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,150,6.0,01:56:29,0.234,734.4,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,151,6.04,01:56:29,0.33,734.7,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,152,6.08,01:56:29,0.249,734.8,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,153,6.12,01:56:29,0.313,735.5,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,154,6.16,01:56:29,0.132,735.6,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,155,6.2,01:56:29,3.285,692.9,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,156,6.24,01:56:29,0.667,681.2,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,157,6.28,01:56:29,0.481,681.6,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,158,6.32,01:56:29,0.636,684.9,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,159,6.36,01:56:29,0.541,683.3,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,160,6.4,01:56:29,0.588,692.3,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,161,6.44,01:56:29,0.528,692.8,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,162,6.48,01:56:29,0.473,694.9,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,163,6.52,01:56:29,0.428,693.3,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,164,6.56,01:56:29,0.37,696.2,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,165,6.6,01:56:29,0.496,689.2,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,166,6.64,01:56:29,0.484,685.0,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,167,6.68,01:56:29,0.514,684.7,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,168,6.72,01:56:29,0.348,684.5,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,169,6.76,01:56:29,0.387,684.0,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,170,6.8,01:56:29,0.32,688.2,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,171,6.84,01:56:29,0.539,689.4,115.7,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,172,6.88,01:56:29,0.313,692.0,115.7,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,173,6.92,01:56:29,0.405,691.6,115.7,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,174,6.96,01:56:29,0.315,696.6,115.7,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,175,7.0,01:56:29,0.407,692.1,115.7,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,176,7.04,01:56:29,0.266,693.4,115.7,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,177,7.08,01:56:29,0.29,691.2,115.7,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,178,7.12,01:56:29,0.217,692.6,115.7,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,179,7.16,01:56:29,0.259,693.8,115.7,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,180,7.2,01:56:29,0.259,695.4,115.7,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,181,7.24,01:56:29,0.293,695.2,115.7,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,182,7.28,01:56:29,0.312,699.5,115.7,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,183,7.32,01:56:29,0.363,699.4,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,184,7.36,01:56:29,0.307,702.4,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,185,7.4,01:56:29,0.358,699.0,115.8,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,186,7.44,01:56:29,0.268,701.5,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,187,7.48,01:56:29,0.279,700.6,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,188,7.52,01:56:29,0.284,704.5,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,189,7.56,01:56:29,0.395,705.1,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,190,7.6,01:56:29,0.314,710.3,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,191,7.64,01:56:29,0.333,705.6,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,192,7.68,01:56:29,0.313,707.8,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,193,7.72,01:56:29,0.323,703.7,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,194,7.76,01:56:29,0.252,706.1,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,195,7.8,01:56:29,0.355,702.8,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,196,7.84,01:56:29,0.362,702.8,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,197,7.88,01:56:29,0.358,701.7,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,198,7.92,01:56:29,0.266,704.8,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,199,7.96,01:56:29,0.274,702.4,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,200,8.0,01:56:29,0.225,704.5,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,201,8.04,01:56:29,0.338,706.3,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,202,8.08,01:56:29,0.245,708.4,116.2,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,203,8.12,01:56:29,0.304,709.6,116.2,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,204,8.16,01:56:29,0.267,713.4,116.2,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,205,8.2,01:56:29,3.179,739.3,116.2,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,206,8.24,01:56:29,0.491,727.6,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,207,8.28,01:56:29,0.329,726.2,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,208,8.32,01:56:29,0.459,723.9,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,209,8.36,01:56:29,0.459,721.1,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,210,8.4,01:56:29,0.322,720.3,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,211,8.44,01:56:29,0.302,720.6,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,212,8.48,01:56:29,0.36,722.8,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,213,8.52,01:56:29,0.388,721.1,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,214,8.56,01:56:29,0.256,721.3,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,215,8.6,01:56:29,0.283,719.2,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,216,8.64,01:56:29,0.346,721.8,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,217,8.68,01:56:29,0.369,718.8,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,218,8.72,01:56:29,0.337,720.9,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,219,8.76,01:56:29,0.352,718.6,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,220,8.8,01:56:29,0.298,720.2,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,221,8.84,01:56:29,0.38,718.5,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,222,8.88,01:56:29,0.276,721.7,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,223,8.92,01:56:29,0.297,719.2,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,224,8.96,01:56:29,0.249,722.0,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,225,9.0,01:56:29,0.349,722.1,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,226,9.04,01:56:29,0.239,724.6,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,227,9.08,01:56:29,0.364,724.9,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,228,9.12,01:56:29,0.246,726.8,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,229,9.16,01:56:29,0.334,727.0,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,230,9.2,01:56:29,0.222,727.4,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,231,9.24,01:56:29,0.232,726.9,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,232,9.28,01:56:29,0.16,727.8,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,233,9.32,01:56:29,0.22,727.8,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,234,9.36,01:56:29,0.17,729.2,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,235,9.4,01:56:29,0.23,729.9,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,236,9.44,01:56:29,0.261,731.8,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,237,9.48,01:56:29,0.335,731.5,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,238,9.52,01:56:29,0.166,731.6,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,239,9.56,01:56:29,0.209,730.7,115.9,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,240,9.6,01:56:29,0.282,732.5,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,241,9.64,01:56:29,0.346,730.8,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,242,9.68,01:56:29,0.31,732.9,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,243,9.72,01:56:29,0.404,733.0,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,244,9.76,01:56:29,0.306,735.1,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,245,9.8,01:56:29,0.369,733.3,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,246,9.84,01:56:29,0.31,735.3,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,247,9.88,01:56:29,0.376,735.5,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,248,9.92,01:56:29,0.285,738.8,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,249,9.96,01:56:29,0.332,738.6,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,250,10.0,01:56:29,0.288,741.2,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,251,10.04,01:56:29,0.329,737.6,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,252,10.08,01:56:29,0.11,737.5,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,253,10.12,01:56:29,0.27,739.5,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,254,10.16,01:56:29,0.22,742.0,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,255,10.2,01:56:29,3.287,694.0,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,256,10.24,01:56:29,0.601,686.5,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,257,10.28,01:56:29,0.483,687.2,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,258,10.32,01:56:29,0.487,687.2,116.0,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,259,10.36,01:56:29,0.519,685.9,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,260,10.4,01:56:29,0.572,688.7,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,261,10.44,01:56:29,0.57,685.3,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,262,10.48,01:56:29,0.351,687.4,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,263,10.52,01:56:29,0.443,686.9,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,264,10.56,01:56:29,0.328,686.6,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,265,10.6,01:56:29,0.456,689.8,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,266,10.64,01:56:29,0.431,695.6,116.2,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,267,10.68,01:56:29,0.475,694.0,116.2,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,268,10.72,01:56:29,0.315,696.5,116.2,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,269,10.76,01:56:29,0.389,695.1,116.2,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,270,10.8,01:56:29,0.292,696.2,116.2,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,271,10.84,01:56:29,0.385,696.1,116.2,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,272,10.88,01:56:29,0.329,698.3,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,273,10.92,01:56:29,0.444,698.5,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,274,10.96,01:56:29,0.276,701.8,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,275,11.0,01:56:29,0.355,701.9,116.1,yes,"right profile, white knit cap, pole crosses mouth area"
+cam3_0156,276,11.04,01:56:29,0.275,702.4,116.1,,
+cam3_0156,277,11.08,01:56:29,0.292,702.2,116.1,,
+cam3_0156,278,11.12,01:56:29,0.295,704.8,116.2,,
+cam3_0156,279,11.16,01:56:29,0.289,704.5,116.2,,
+cam3_0156,280,11.2,01:56:29,0.254,706.7,116.2,,
+cam3_0156,281,11.24,01:56:29,0.26,703.7,116.2,,
+cam3_0156,282,11.28,01:56:29,0.248,707.1,116.2,,
+cam3_0156,283,11.32,01:56:29,0.342,707.0,116.2,,
+cam3_0156,284,11.36,01:56:29,0.253,708.4,116.2,,
+cam3_0156,285,11.4,01:56:29,0.304,708.8,116.3,,
+cam3_0156,286,11.44,01:56:29,0.19,710.0,116.3,,
+cam3_0156,287,11.48,01:56:29,0.23,709.5,116.3,,
+cam3_0156,288,11.52,01:56:29,0.167,709.7,116.3,,
+cam3_0156,289,11.56,01:56:29,0.222,709.6,116.4,,
+cam3_0156,290,11.6,01:56:29,0.275,712.5,116.4,,
+cam3_0156,291,11.64,01:56:29,0.358,709.6,116.4,,
+cam3_0156,292,11.68,01:56:29,0.355,713.0,116.5,,
+cam3_0156,293,11.72,01:56:29,0.439,709.1,116.5,,
+cam3_0156,294,11.76,01:56:29,0.177,709.4,116.6,,
+cam3_0156,295,11.8,01:56:29,0.252,711.3,116.6,,
+cam3_0156,296,11.84,01:56:29,0.284,714.9,116.6,,
+cam3_0156,297,11.88,01:56:29,0.328,715.4,116.6,,
+cam3_0156,298,11.92,01:56:29,0.257,719.0,116.6,,
+cam3_0156,299,11.96,01:56:29,0.399,717.7,116.6,,
+cam1_0142,0,0.0,01:42:36,0.0,545.9,95.2,,
+cam1_0142,1,0.04,01:42:36,0.232,544.2,95.2,,
+cam1_0142,2,0.08,01:42:36,0.21,543.7,95.2,,
+cam1_0142,3,0.12,01:42:36,0.237,542.2,95.2,,
+cam1_0142,4,0.16,01:42:36,0.135,542.8,95.1,,
+cam1_0142,5,0.2,01:42:36,0.18,542.4,95.1,,
+cam1_0142,6,0.24,01:42:36,0.209,545.0,95.1,,
+cam1_0142,7,0.28,01:42:36,0.254,542.5,95.1,,
+cam1_0142,8,0.32,01:42:36,0.137,542.9,95.1,,
+cam1_0142,9,0.36,01:42:36,0.198,542.7,95.0,,
+cam1_0142,10,0.4,01:42:36,0.181,544.6,95.0,,
+cam1_0142,11,0.44,01:42:36,0.24,544.5,95.0,,
+cam1_0142,12,0.48,01:42:36,0.194,545.7,95.0,,
+cam1_0142,13,0.52,01:42:36,0.257,545.0,95.0,,
+cam1_0142,14,0.56,01:42:36,0.12,546.0,95.0,,
+cam1_0142,15,0.6,01:42:36,0.234,546.0,95.0,,
+cam1_0142,16,0.64,01:42:36,0.203,547.6,95.0,,
+cam1_0142,17,0.68,01:42:36,0.257,545.8,94.9,,
+cam1_0142,18,0.72,01:42:36,0.223,547.8,94.9,,
+cam1_0142,19,0.76,01:42:36,0.298,547.8,94.8,,
+cam1_0142,20,0.8,01:42:36,0.112,548.0,94.8,,
+cam1_0142,21,0.84,01:42:36,0.189,548.6,94.8,,
+cam1_0142,22,0.88,01:42:36,0.197,549.8,94.7,,
+cam1_0142,23,0.92,01:42:36,0.219,548.7,94.7,,
+cam1_0142,24,0.96,01:42:36,0.205,550.8,94.7,,
+cam1_0142,25,1.0,01:42:36,0.286,549.8,94.6,,
+cam1_0142,26,1.04,01:42:36,0.172,551.6,94.6,,
+cam1_0142,27,1.08,01:42:36,0.248,552.3,94.6,,
+cam1_0142,28,1.12,01:42:36,0.198,554.8,94.6,,
+cam1_0142,29,1.16,01:42:36,0.21,554.5,94.6,,
+cam1_0142,30,1.2,01:42:36,0.13,555.1,94.5,,
+cam1_0142,31,1.24,01:42:36,3.409,532.6,94.4,,
+cam1_0142,32,1.28,01:42:36,0.579,517.0,94.4,,
+cam1_0142,33,1.32,01:42:36,0.347,515.9,94.4,,
+cam1_0142,34,1.36,01:42:36,0.608,521.5,94.4,,
+cam1_0142,35,1.4,01:42:36,0.488,514.3,94.4,,
+cam1_0142,36,1.44,01:42:36,0.441,519.4,94.4,,
+cam1_0142,37,1.48,01:42:36,0.432,516.3,94.4,,
+cam1_0142,38,1.52,01:42:36,0.421,518.8,94.4,,
+cam1_0142,39,1.56,01:42:36,0.402,517.6,94.4,,
+cam1_0142,40,1.6,01:42:36,0.447,520.9,94.4,,
+cam1_0142,41,1.64,01:42:36,0.382,518.0,94.3,,
+cam1_0142,42,1.68,01:42:36,0.304,518.8,94.3,,
+cam1_0142,43,1.72,01:42:36,0.294,519.0,94.4,,
+cam1_0142,44,1.76,01:42:36,0.235,520.3,94.4,,
+cam1_0142,45,1.8,01:42:36,0.229,520.3,94.4,,
+cam1_0142,46,1.84,01:42:36,0.206,520.1,94.4,,
+cam1_0142,47,1.88,01:42:36,0.218,519.7,94.4,,
+cam1_0142,48,1.92,01:42:36,0.136,519.9,94.4,,
+cam1_0142,49,1.96,01:42:36,0.182,520.6,94.4,,
+cam1_0142,50,2.0,01:42:36,0.253,521.8,94.4,,
+cam1_0142,51,2.04,01:42:36,0.318,519.7,94.4,,
+cam1_0142,52,2.08,01:42:36,0.202,521.9,94.4,,
+cam1_0142,53,2.12,01:42:36,0.214,521.3,94.4,,
+cam1_0142,54,2.16,01:42:36,0.202,523.4,94.4,,
+cam1_0142,55,2.2,01:42:36,0.341,523.7,94.4,,
+cam1_0142,56,2.24,01:42:36,0.237,526.9,94.4,,
+cam1_0142,57,2.28,01:42:36,0.289,523.9,94.4,,
+cam1_0142,58,2.32,01:42:36,0.229,526.0,94.3,,
+cam1_0142,59,2.36,01:42:36,0.31,525.2,94.4,,
+cam1_0142,60,2.4,01:42:36,0.119,525.1,94.3,,
+cam1_0142,61,2.44,01:42:36,0.247,525.6,94.3,,
+cam1_0142,62,2.48,01:42:36,0.21,527.2,94.3,,
+cam1_0142,63,2.52,01:42:36,0.237,526.1,94.3,,
+cam1_0142,64,2.56,01:42:36,0.225,528.3,94.3,,
+cam1_0142,65,2.6,01:42:36,0.294,527.5,94.3,,
+cam1_0142,66,2.64,01:42:36,0.197,529.3,94.3,,
+cam1_0142,67,2.68,01:42:36,0.224,528.0,94.3,,
+cam1_0142,68,2.72,01:42:36,0.206,529.2,94.3,,
+cam1_0142,69,2.76,01:42:36,0.314,529.2,94.3,,
+cam1_0142,70,2.8,01:42:36,0.187,530.9,94.3,,
+cam1_0142,71,2.84,01:42:36,0.27,530.2,94.3,,
+cam1_0142,72,2.88,01:42:36,0.203,533.2,94.3,,
+cam1_0142,73,2.92,01:42:36,0.326,532.5,94.2,,
+cam1_0142,74,2.96,01:42:36,0.181,533.9,94.2,,
+cam1_0142,75,3.0,01:42:36,0.235,533.1,94.2,,
+cam1_0142,76,3.04,01:42:36,0.178,534.6,94.2,,
+cam1_0142,77,3.08,01:42:36,0.225,531.3,94.2,,
+cam1_0142,78,3.12,01:42:36,0.166,533.2,94.2,,
+cam1_0142,79,3.16,01:42:36,0.199,532.8,94.2,,
+cam1_0142,80,3.2,01:42:36,0.197,535.3,94.1,,
+cam1_0142,81,3.24,01:42:36,3.183,578.1,94.1,,
+cam1_0142,82,3.28,01:42:36,0.348,558.8,94.1,,
+cam1_0142,83,3.32,01:42:36,0.219,557.6,94.1,,
+cam1_0142,84,3.36,01:42:36,0.288,554.3,94.1,,
+cam1_0142,85,3.4,01:42:36,0.232,552.3,94.1,,
+cam1_0142,86,3.44,01:42:36,0.229,551.2,94.1,,
+cam1_0142,87,3.48,01:42:36,0.191,550.5,94.1,,
+cam1_0142,88,3.52,01:42:36,0.201,552.4,94.1,,
+cam1_0142,89,3.56,01:42:36,0.221,550.9,94.1,,
+cam1_0142,90,3.6,01:42:36,0.191,550.5,94.1,,
+cam1_0142,91,3.64,01:42:36,0.205,549.9,94.1,,
+cam1_0142,92,3.68,01:42:36,0.192,550.5,94.1,,
+cam1_0142,93,3.72,01:42:36,0.221,549.5,94.1,,
+cam1_0142,94,3.76,01:42:36,0.179,549.5,94.1,,
+cam1_0142,95,3.8,01:42:36,0.246,548.8,94.1,,
+cam1_0142,96,3.84,01:42:36,0.182,549.0,94.1,,
+cam1_0142,97,3.88,01:42:36,0.21,548.1,94.2,,
+cam1_0142,98,3.92,01:42:36,0.169,548.6,94.2,,
+cam1_0142,99,3.96,01:42:36,0.22,548.6,94.2,,
+cam1_0142,100,4.0,01:42:36,0.144,548.8,94.2,,
+cam1_0142,101,4.04,01:42:36,0.198,546.6,94.2,,
+cam1_0142,102,4.08,01:42:36,0.193,547.5,94.2,,
+cam1_0142,103,4.12,01:42:36,0.268,546.8,94.3,,
+cam1_0142,104,4.16,01:42:36,0.119,546.9,94.3,,
+cam1_0142,105,4.2,01:42:36,0.261,548.1,94.3,,
+cam1_0142,106,4.24,01:42:36,0.173,548.6,94.3,,
+cam1_0142,107,4.28,01:42:36,0.241,547.9,94.3,,
+cam1_0142,108,4.32,01:42:36,0.194,549.2,94.4,,
+cam1_0142,109,4.36,01:42:36,0.323,548.7,94.4,,
+cam1_0142,110,4.4,01:42:36,0.139,548.4,94.4,,
+cam1_0142,111,4.44,01:42:36,0.188,548.2,94.5,,
+cam1_0142,112,4.48,01:42:36,0.181,549.6,94.5,,
+cam1_0142,113,4.52,01:42:36,0.278,549.8,94.5,,
+cam1_0142,114,4.56,01:42:36,0.193,551.2,94.6,,
+cam1_0142,115,4.6,01:42:36,0.285,551.0,94.6,,
+cam1_0142,116,4.64,01:42:36,0.171,551.5,94.6,,
+cam1_0142,117,4.68,01:42:36,0.212,550.6,94.6,,
+cam1_0142,118,4.72,01:42:36,0.188,551.6,94.7,,
+cam1_0142,119,4.76,01:42:36,0.214,550.6,94.7,,
+cam1_0142,120,4.8,01:42:36,0.162,551.6,94.7,,
+cam1_0142,121,4.84,01:42:36,0.251,551.2,94.7,,
+cam1_0142,122,4.88,01:42:36,0.18,552.0,94.8,,
+cam1_0142,123,4.92,01:42:36,0.286,551.9,94.8,,
+cam1_0142,124,4.96,01:42:36,0.182,552.1,94.8,,
+cam1_0142,125,5.0,01:42:36,0.243,551.2,94.9,,
+cam1_0142,126,5.04,01:42:36,0.212,553.4,95.0,,
+cam1_0142,127,5.08,01:42:36,0.236,552.3,95.0,,
+cam1_0142,128,5.12,01:42:36,0.213,552.6,95.0,,
+cam1_0142,129,5.16,01:42:36,0.247,551.5,95.1,,
+cam1_0142,130,5.2,01:42:36,0.09,551.6,95.1,,
+cam1_0142,131,5.24,01:42:36,3.383,525.8,95.2,,
+cam1_0142,132,5.28,01:42:36,0.53,509.6,95.2,,
+cam1_0142,133,5.32,01:42:36,0.37,506.9,95.2,,
+cam1_0142,134,5.36,01:42:36,0.384,504.9,95.2,,
+cam1_0142,135,5.4,01:42:36,0.264,504.5,95.2,,
+cam1_0142,136,5.44,01:42:36,0.36,503.8,95.3,,
+cam1_0142,137,5.48,01:42:36,0.271,503.2,95.3,,
+cam1_0142,138,5.52,01:42:36,0.416,509.5,95.2,,
+cam1_0142,139,5.56,01:42:36,0.339,509.0,95.2,,
+cam1_0142,140,5.6,01:42:36,0.405,511.2,95.2,,
+cam1_0142,141,5.64,01:42:36,0.401,511.0,95.2,,
+cam1_0142,142,5.68,01:42:36,0.293,510.5,95.2,,
+cam1_0142,143,5.72,01:42:36,0.265,510.8,95.1,,
+cam1_0142,144,5.76,01:42:36,0.183,511.1,95.1,,
+cam1_0142,145,5.8,01:42:36,0.243,510.4,95.1,,
+cam1_0142,146,5.84,01:42:36,0.173,510.7,95.0,,
+cam1_0142,147,5.88,01:42:36,0.222,510.5,95.0,,
+cam1_0142,148,5.92,01:42:36,0.21,513.0,95.0,,
+cam1_0142,149,5.96,01:42:36,0.283,513.3,94.9,,
+cam1_0142,150,6.0,01:42:36,0.209,516.0,94.9,,
+cam1_0142,151,6.04,01:42:36,0.258,514.6,94.9,,
+cam1_0142,152,6.08,01:42:36,0.228,516.7,94.8,,
+cam1_0142,153,6.12,01:42:36,0.338,516.3,94.8,,
+cam1_0142,154,6.16,01:42:36,0.213,517.7,94.8,,
+cam1_0142,155,6.2,01:42:36,0.26,516.6,94.8,,
+cam1_0142,156,6.24,01:42:36,0.231,518.8,94.7,,
+cam1_0142,157,6.28,01:42:36,0.344,518.7,94.7,,
+cam1_0142,158,6.32,01:42:36,0.273,521.2,94.7,,
+cam1_0142,159,6.36,01:42:36,0.312,518.5,94.7,,
+cam1_0142,160,6.4,01:42:36,0.218,520.6,94.7,,
+cam1_0142,161,6.44,01:42:36,0.36,519.6,94.7,,
+cam1_0142,162,6.48,01:42:36,0.25,522.4,94.7,,
+cam1_0142,163,6.52,01:42:36,0.336,521.0,94.7,,
+cam1_0142,164,6.56,01:42:36,0.238,523.0,94.8,,
+cam1_0142,165,6.6,01:42:36,0.301,522.6,94.8,,
+cam1_0142,166,6.64,01:42:36,0.184,524.1,94.8,,
+cam1_0142,167,6.68,01:42:36,0.302,525.0,94.8,,
+cam1_0142,168,6.72,01:42:36,0.193,527.3,94.8,,
+cam1_0142,169,6.76,01:42:36,0.232,524.8,94.8,,
+cam1_0142,170,6.8,01:42:36,0.208,527.0,94.8,,
+cam1_0142,171,6.84,01:42:36,0.275,526.1,94.8,,
+cam1_0142,172,6.88,01:42:36,0.243,527.6,94.8,,
+cam1_0142,173,6.92,01:42:36,0.304,526.7,94.8,,
+cam1_0142,174,6.96,01:42:36,0.204,529.2,94.8,,
+cam1_0142,175,7.0,01:42:36,0.239,527.8,94.8,,
+cam1_0142,176,7.04,01:42:36,0.201,530.1,94.8,,
+cam1_0142,177,7.08,01:42:36,0.305,527.0,94.8,,
+cam1_0142,178,7.12,01:42:36,0.186,528.3,94.8,,
+cam1_0142,179,7.16,01:42:36,0.208,527.3,94.8,,
+cam1_0142,180,7.2,01:42:36,0.197,529.5,94.8,,
+cam1_0142,181,7.24,01:42:36,3.2,562.4,94.8,,
+cam1_0142,182,7.28,01:42:36,0.357,540.9,94.8,,
+cam1_0142,183,7.32,01:42:36,0.274,540.2,94.8,,
+cam1_0142,184,7.36,01:42:36,0.316,539.3,94.8,,
+cam1_0142,185,7.4,01:42:36,0.266,538.8,94.8,,
+cam1_0142,186,7.44,01:42:36,0.247,534.8,94.8,,
+cam1_0142,187,7.48,01:42:36,0.235,533.6,94.8,,
+cam1_0142,188,7.52,01:42:36,0.223,534.5,94.8,,
+cam1_0142,189,7.56,01:42:36,0.237,532.4,94.8,,
+cam1_0142,190,7.6,01:42:36,0.218,534.0,94.8,,
+cam1_0142,191,7.64,01:42:36,0.257,532.5,94.9,,
+cam1_0142,192,7.68,01:42:36,0.217,533.5,94.9,,
+cam1_0142,193,7.72,01:42:36,0.263,533.8,94.9,,
+cam1_0142,194,7.76,01:42:36,0.2,534.9,94.9,,
+cam1_0142,195,7.8,01:42:36,0.21,534.7,94.9,,
+cam1_0142,196,7.84,01:42:36,0.196,535.5,94.9,,
+cam1_0142,197,7.88,01:42:36,0.259,534.9,95.0,,
+cam1_0142,198,7.92,01:42:36,0.195,534.5,95.0,,
+cam1_0142,199,7.96,01:42:36,0.227,533.9,95.0,,
+cam1_0142,200,8.0,01:42:36,0.189,535.2,95.0,,
+cam1_0142,201,8.04,01:42:36,0.217,534.8,95.0,,
+cam1_0142,202,8.08,01:42:36,0.197,535.0,95.1,,
+cam1_0142,203,8.12,01:42:36,0.246,535.3,95.1,,
+cam1_0142,204,8.16,01:42:36,0.202,536.1,95.1,,
+cam1_0142,205,8.2,01:42:36,0.235,534.6,95.1,,
+cam1_0142,206,8.24,01:42:36,0.232,535.7,95.1,,
+cam1_0142,207,8.28,01:42:36,0.29,535.6,95.1,,
+cam1_0142,208,8.32,01:42:36,0.179,536.9,95.2,,
+cam1_0142,209,8.36,01:42:36,0.23,536.3,95.2,,
+cam1_0142,210,8.4,01:42:36,0.198,537.3,95.2,,
+cam1_0142,211,8.44,01:42:36,0.237,536.7,95.2,,
+cam1_0142,212,8.48,01:42:36,0.198,537.1,95.1,,
+cam1_0142,213,8.52,01:42:36,0.251,536.4,95.1,,
+cam1_0142,214,8.56,01:42:36,0.188,536.6,95.1,,
+cam1_0142,215,8.6,01:42:36,0.244,536.8,95.1,,
+cam1_0142,216,8.64,01:42:36,0.154,536.9,95.1,,
+cam1_0142,217,8.68,01:42:36,0.199,536.4,95.0,,
+cam1_0142,218,8.72,01:42:36,0.147,537.0,95.0,,
+cam1_0142,219,8.76,01:42:36,0.19,536.8,95.0,,
+cam1_0142,220,8.8,01:42:36,0.195,538.8,95.0,,
+cam1_0142,221,8.84,01:42:36,0.264,537.8,95.0,,
+cam1_0142,222,8.88,01:42:36,0.214,539.3,95.0,,
+cam1_0142,223,8.92,01:42:36,0.274,538.6,95.0,,
+cam1_0142,224,8.96,01:42:36,0.115,538.7,95.0,,
+cam1_0142,225,9.0,01:42:36,0.244,539.3,95.1,,
+cam1_0142,226,9.04,01:42:36,0.196,540.3,95.1,,
+cam1_0142,227,9.08,01:42:36,0.242,539.0,95.1,,
+cam1_0142,228,9.12,01:42:36,0.196,541.2,95.1,,
+cam1_0142,229,9.16,01:42:36,0.273,539.3,95.2,,
+cam1_0142,230,9.2,01:42:36,0.236,540.8,95.2,,
+cam1_0142,231,9.24,01:42:36,3.37,525.1,95.3,,
+cam1_0142,232,9.28,01:42:36,0.53,506.9,95.3,,
+cam1_0142,233,9.32,01:42:36,0.316,504.9,95.4,,
+cam1_0142,234,9.36,01:42:36,0.53,505.7,95.4,,
+cam1_0142,235,9.4,01:42:36,0.358,503.9,95.4,,
+cam1_0142,236,9.44,01:42:36,0.473,504.8,95.5,,
+cam1_0142,237,9.48,01:42:36,0.307,503.9,95.5,,
+cam1_0142,238,9.52,01:42:36,0.361,505.1,95.5,,
+cam1_0142,239,9.56,01:42:36,0.281,502.8,95.5,,
+cam1_0142,240,9.6,01:42:36,0.21,502.8,95.6,,
+cam1_0142,241,9.64,01:42:36,0.202,501.9,95.6,,
+cam1_0142,242,9.68,01:42:36,0.217,502.4,95.6,,
+cam1_0142,243,9.72,01:42:36,0.265,502.0,95.6,,
+cam1_0142,244,9.76,01:42:36,0.252,504.3,95.6,,
+cam1_0142,245,9.8,01:42:36,0.305,503.4,95.6,,
+cam1_0142,246,9.84,01:42:36,0.245,505.8,95.7,,
+cam1_0142,247,9.88,01:42:36,0.333,504.4,95.7,,
+cam1_0142,248,9.92,01:42:36,0.242,506.1,95.7,,
+cam1_0142,249,9.96,01:42:36,0.305,503.3,95.8,,
+cam1_0142,250,10.0,01:42:36,0.287,505.8,95.8,,
+cam1_0142,251,10.04,01:42:36,0.403,502.4,95.8,,
+cam1_0142,252,10.08,01:42:36,0.123,502.5,95.8,,
+cam1_0142,253,10.12,01:42:36,0.329,505.7,95.9,,
+cam1_0142,254,10.16,01:42:36,0.263,507.5,95.9,,
+cam1_0142,255,10.2,01:42:36,0.295,506.5,95.9,,
+cam1_0142,256,10.24,01:42:36,0.245,508.3,95.9,,
+cam1_0142,257,10.28,01:42:36,0.278,507.2,95.9,,
+cam1_0142,258,10.32,01:42:36,0.24,508.6,96.0,,
+cam1_0142,259,10.36,01:42:36,0.281,508.1,96.0,,
+cam1_0142,260,10.4,01:42:36,0.199,510.0,96.0,,
+cam1_0142,261,10.44,01:42:36,0.238,508.1,96.0,,
+cam1_0142,262,10.48,01:42:36,0.251,510.5,96.0,,
+cam1_0142,263,10.52,01:42:36,0.337,509.3,96.0,,
+cam1_0142,264,10.56,01:42:36,0.233,512.5,96.0,,
+cam1_0142,265,10.6,01:42:36,0.268,511.6,96.0,,
+cam1_0142,266,10.64,01:42:36,0.225,513.4,96.0,,
+cam1_0142,267,10.68,01:42:36,0.263,512.3,96.0,,
+cam1_0142,268,10.72,01:42:36,0.089,512.3,96.0,,
+cam1_0142,269,10.76,01:42:36,0.249,514.7,96.0,,
+cam1_0142,270,10.8,01:42:36,0.221,516.0,96.0,,
+cam1_0142,271,10.84,01:42:36,0.266,516.2,96.0,,
+cam1_0142,272,10.88,01:42:36,0.157,516.3,96.0,,
+cam1_0142,273,10.92,01:42:36,0.214,516.7,95.9,,
+cam1_0142,274,10.96,01:42:36,0.129,516.9,95.9,,
+cam1_0142,275,11.0,01:42:36,0.184,517.3,95.9,,
+cam1_0142,276,11.04,01:42:36,0.233,521.4,95.9,,
+cam1_0142,277,11.08,01:42:36,0.298,519.9,95.9,,
+cam1_0142,278,11.12,01:42:36,0.102,520.5,95.9,,
+cam1_0142,279,11.16,01:42:36,0.273,521.9,95.9,,
+cam1_0142,280,11.2,01:42:36,0.213,524.1,95.9,,
+cam1_0142,281,11.24,01:42:36,3.103,568.7,95.8,,
+cam1_0142,282,11.28,01:42:36,0.361,548.0,95.8,,
+cam1_0142,283,11.32,01:42:36,0.262,547.8,95.7,,
+cam1_0142,284,11.36,01:42:36,0.274,545.7,95.6,,
+cam1_0142,285,11.4,01:42:36,0.248,544.1,95.6,,
+cam1_0142,286,11.44,01:42:36,0.214,541.1,95.5,,
+cam1_0142,287,11.48,01:42:36,0.237,540.6,95.5,,
+cam1_0142,288,11.52,01:42:36,0.185,539.8,95.5,,
+cam1_0142,289,11.56,01:42:36,0.244,539.0,95.4,,
+cam1_0142,290,11.6,01:42:36,0.182,538.2,95.4,,
+cam1_0142,291,11.64,01:42:36,0.201,537.5,95.3,,
+cam1_0142,292,11.68,01:42:36,0.17,536.9,95.3,,
+cam1_0142,293,11.72,01:42:36,0.212,536.1,95.3,,
+cam1_0142,294,11.76,01:42:36,0.192,537.9,95.2,,
+cam1_0142,295,11.8,01:42:36,0.23,536.8,95.2,,
+cam1_0142,296,11.84,01:42:36,0.199,538.7,95.2,,
+cam1_0142,297,11.88,01:42:36,0.207,538.6,95.2,,
+cam1_0142,298,11.92,01:42:36,0.144,539.7,95.2,,
+cam1_0142,299,11.96,01:42:36,0.181,539.1,95.2,,
+cam1_0142,300,12.0,01:42:36,0.207,540.3,95.2,,
+cam1_0142,301,12.04,01:42:36,0.265,537.7,95.2,,
+cam1_0142,302,12.08,01:42:36,0.177,538.9,95.2,,
+cam1_0142,303,12.12,01:42:36,0.208,538.0,95.2,,
+cam1_0142,304,12.16,01:42:36,0.111,537.6,95.2,,
+cam1_0142,305,12.2,01:42:36,0.165,537.2,95.2,,
+cam1_0142,306,12.24,01:42:36,0.194,538.5,95.2,,
+cam1_0142,307,12.28,01:42:36,0.239,538.9,95.2,,
+cam1_0142,308,12.32,01:42:36,0.158,539.4,95.2,,
+cam1_0142,309,12.36,01:42:36,0.213,539.0,95.2,,
+cam1_0142,310,12.4,01:42:36,0.192,539.6,95.2,,
+cam1_0142,311,12.44,01:42:36,0.271,539.3,95.2,,
+cam1_0142,312,12.48,01:42:36,0.188,540.4,95.2,,
+cam1_0142,313,12.52,01:42:36,0.251,540.0,95.2,,
+cam1_0142,314,12.56,01:42:36,0.211,541.9,95.2,,
+cam1_0142,315,12.6,01:42:36,0.256,540.2,95.2,,
+cam1_0142,316,12.64,01:42:36,0.083,539.9,95.2,,
+cam1_0142,317,12.68,01:42:36,0.225,541.4,95.2,,
+cam1_0142,318,12.72,01:42:36,0.21,543.5,95.2,,
+cam1_0142,319,12.76,01:42:36,0.272,542.8,95.2,,
+cam1_0142,320,12.8,01:42:36,0.206,544.2,95.2,,
+cam1_0142,321,12.84,01:42:36,0.227,543.1,95.2,,
+cam1_0142,322,12.88,01:42:36,0.179,544.4,95.2,,
+cam1_0142,323,12.92,01:42:36,0.208,543.0,95.2,,
+cam1_0142,324,12.96,01:42:36,0.182,544.6,95.2,,
+cam1_0142,325,13.0,01:42:36,0.269,543.9,95.2,,
+cam1_0142,326,13.04,01:42:36,0.09,544.2,95.2,,
+cam1_0142,327,13.08,01:42:36,0.233,543.5,95.2,,
+cam1_0142,328,13.12,01:42:36,0.19,545.9,95.2,,
+cam1_0142,329,13.16,01:42:36,0.247,544.7,95.2,,
+cam1_0142,330,13.2,01:42:36,0.163,546.1,95.2,,
+cam1_0142,331,13.24,01:42:36,3.326,530.4,95.2,,
+cam1_0142,332,13.28,01:42:36,0.572,514.4,95.3,,
+cam1_0142,333,13.32,01:42:36,0.357,512.6,95.3,,
+cam1_0142,334,13.36,01:42:36,0.408,512.4,95.3,,
+cam1_0142,335,13.4,01:42:36,0.423,514.2,95.3,,
+cam1_0142,336,13.44,01:42:36,0.53,517.3,95.3,,
+cam1_0142,337,13.48,01:42:36,0.415,514.0,95.3,,
+cam1_0142,338,13.52,01:42:36,0.369,516.0,95.3,,
+cam1_0142,339,13.56,01:42:36,0.33,515.1,95.3,,
+cam1_0142,340,13.6,01:42:36,0.313,515.0,95.3,,
+cam1_0142,341,13.64,01:42:36,0.3,513.9,95.3,,
+cam1_0142,342,13.68,01:42:36,0.234,514.6,95.3,,
+cam1_0142,343,13.72,01:42:36,0.264,514.5,95.3,,
+cam1_0142,344,13.76,01:42:36,0.201,515.7,95.3,,
+cam1_0142,345,13.8,01:42:36,0.261,515.5,95.3,,
+cam1_0142,346,13.84,01:42:36,0.21,517.0,95.2,,
+cam1_0142,347,13.88,01:42:36,0.328,516.6,95.2,,
+cam1_0142,348,13.92,01:42:36,0.236,518.9,95.2,,
+cam1_0142,349,13.96,01:42:36,0.296,517.0,95.2,,
+cam1_0142,350,14.0,01:42:36,0.225,518.3,95.2,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,351,14.04,01:42:36,0.256,517.7,95.2,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,352,14.08,01:42:36,0.24,519.9,95.2,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,353,14.12,01:42:36,0.294,519.1,95.2,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,354,14.16,01:42:36,0.192,520.5,95.2,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,355,14.2,01:42:36,0.286,519.5,95.2,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,356,14.24,01:42:36,0.199,522.1,95.1,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,357,14.28,01:42:36,0.235,519.8,95.1,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,358,14.32,01:42:36,0.216,522.2,95.1,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,359,14.36,01:42:36,0.289,519.2,95.1,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,360,14.4,01:42:36,0.202,521.3,95.1,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,361,14.44,01:42:36,0.229,520.3,95.1,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,362,14.48,01:42:36,0.206,521.8,95.1,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,363,14.52,01:42:36,0.306,521.7,95.1,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,364,14.56,01:42:36,0.078,520.8,95.1,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,365,14.6,01:42:36,0.239,523.3,95.1,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,366,14.64,01:42:36,0.22,526.0,95.0,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,367,14.68,01:42:36,0.266,525.1,95.0,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,368,14.72,01:42:36,0.204,526.8,95.0,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,369,14.76,01:42:36,0.268,527.2,95.0,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,370,14.8,01:42:36,0.181,528.1,95.0,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,371,14.84,01:42:36,0.234,527.9,94.9,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,372,14.88,01:42:36,0.177,528.5,94.9,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,373,14.92,01:42:36,0.249,528.9,94.9,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,374,14.96,01:42:36,0.151,529.2,94.9,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,375,15.0,01:42:36,0.182,529.2,94.9,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,376,15.04,01:42:36,0.161,530.2,94.8,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,377,15.08,01:42:36,0.223,529.5,94.8,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,378,15.12,01:42:36,0.163,530.8,94.8,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,379,15.16,01:42:36,0.196,531.0,94.8,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,380,15.2,01:42:36,0.146,532.2,94.8,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,381,15.24,01:42:36,3.166,566.1,94.7,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,382,15.28,01:42:36,0.377,543.8,94.7,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,383,15.32,01:42:36,0.247,543.2,94.7,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,384,15.36,01:42:36,0.287,543.7,94.7,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,385,15.4,01:42:36,0.238,541.6,94.7,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,386,15.44,01:42:36,0.229,540.7,94.7,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,387,15.48,01:42:36,0.217,539.0,94.7,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,388,15.52,01:42:36,0.194,539.7,94.7,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,389,15.56,01:42:36,0.207,538.4,94.7,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,390,15.6,01:42:36,0.209,539.1,94.7,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,391,15.64,01:42:36,0.23,538.2,94.7,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,392,15.68,01:42:36,0.196,537.1,94.7,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,393,15.72,01:42:36,0.239,536.6,94.7,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,394,15.76,01:42:36,0.183,538.6,94.7,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,395,15.8,01:42:36,0.206,537.6,94.7,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,396,15.84,01:42:36,0.187,537.1,94.6,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,397,15.88,01:42:36,0.251,536.0,94.6,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,398,15.92,01:42:36,0.181,538.4,94.6,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,399,15.96,01:42:36,0.238,538.4,94.6,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,400,16.0,01:42:36,0.174,538.6,94.6,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,401,16.04,01:42:36,0.214,538.1,94.6,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,402,16.08,01:42:36,0.175,539.0,94.5,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,403,16.12,01:42:36,0.249,539.3,94.5,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,404,16.16,01:42:36,0.167,540.6,94.5,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,405,16.2,01:42:36,0.225,540.7,94.5,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,406,16.24,01:42:36,0.17,541.7,94.5,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,407,16.28,01:42:36,0.242,541.9,94.5,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,408,16.32,01:42:36,0.145,542.4,94.4,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,409,16.36,01:42:36,0.208,542.1,94.4,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,410,16.4,01:42:36,0.128,542.2,94.4,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,411,16.44,01:42:36,0.179,542.6,94.4,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,412,16.48,01:42:36,0.218,543.8,94.4,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,413,16.52,01:42:36,0.27,542.6,94.3,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,414,16.56,01:42:36,0.208,544.8,94.3,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,415,16.6,01:42:36,0.288,544.3,94.3,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,416,16.64,01:42:36,0.232,545.7,94.3,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,417,16.68,01:42:36,0.285,544.3,94.3,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,418,16.72,01:42:36,0.206,546.8,94.3,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,419,16.76,01:42:36,0.261,544.8,94.3,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,420,16.8,01:42:36,0.124,544.4,94.2,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,421,16.84,01:42:36,0.176,544.3,94.2,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,422,16.88,01:42:36,0.222,547.2,94.2,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,423,16.92,01:42:36,0.239,546.9,94.2,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,424,16.96,01:42:36,0.204,547.7,94.2,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,425,17.0,01:42:36,0.247,546.7,94.2,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,426,17.04,01:42:36,0.208,548.3,94.1,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,427,17.08,01:42:36,0.239,548.2,94.1,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,428,17.12,01:42:36,0.163,549.6,94.1,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,429,17.16,01:42:36,0.212,548.3,94.1,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,430,17.2,01:42:36,0.247,550.1,94.1,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,431,17.24,01:42:36,3.403,529.2,94.0,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,432,17.28,01:42:36,0.567,515.2,94.0,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,433,17.32,01:42:36,0.408,512.2,94.0,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,434,17.36,01:42:36,0.502,509.9,94.0,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,435,17.4,01:42:36,0.395,505.6,94.0,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,436,17.44,01:42:36,0.361,504.6,94.0,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,437,17.48,01:42:36,0.356,505.8,94.0,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,438,17.52,01:42:36,0.329,509.1,94.1,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,439,17.56,01:42:36,0.258,509.8,94.1,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,440,17.6,01:42:36,0.482,514.5,94.0,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,441,17.64,01:42:36,0.512,511.1,94.0,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,442,17.68,01:42:36,0.307,512.2,94.0,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,443,17.72,01:42:36,0.328,512.3,94.0,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,444,17.76,01:42:36,0.287,514.5,94.0,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,445,17.8,01:42:36,0.261,514.0,94.1,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,446,17.84,01:42:36,0.214,514.1,94.1,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,447,17.88,01:42:36,0.234,513.6,94.1,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,448,17.92,01:42:36,0.148,513.6,94.1,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,449,17.96,01:42:36,0.213,514.0,94.1,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,450,18.0,01:42:36,0.281,517.1,94.1,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,451,18.04,01:42:36,0.372,514.8,94.1,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,452,18.08,01:42:36,0.278,517.2,94.2,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,453,18.12,01:42:36,0.358,516.8,94.2,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,454,18.16,01:42:36,0.25,517.9,94.2,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,455,18.2,01:42:36,0.298,517.1,94.2,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,456,18.24,01:42:36,0.29,520.2,94.3,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,457,18.28,01:42:36,0.396,519.1,94.3,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,458,18.32,01:42:36,0.25,521.5,94.3,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,459,18.36,01:42:36,0.292,519.7,94.4,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,460,18.4,01:42:36,0.235,522.0,94.4,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,461,18.44,01:42:36,0.285,521.6,94.4,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,462,18.48,01:42:36,0.114,521.3,94.4,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,463,18.52,01:42:36,0.346,524.1,94.4,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,464,18.56,01:42:36,0.243,526.3,94.4,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,465,18.6,01:42:36,0.246,526.0,94.4,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,466,18.64,01:42:36,0.246,527.9,94.4,yes,"distant figure at gate arch, face ~30px blur"
+cam1_0142,467,18.68,01:42:36,0.327,527.6,94.4,yes,"distant figure at gate arch, face ~30px blur"
+cam7_0210a,0,0.0,02:10:00,0.0,81.1,105.0,,
+cam7_0210a,1,0.04,02:10:00,3.007,81.1,104.3,,
+cam7_0210a,2,0.08,02:10:00,3.154,81.5,103.2,,
+cam7_0210a,3,0.12,02:10:00,3.756,82.3,101.1,,
+cam7_0210a,4,0.16,02:10:00,3.696,79.6,100.7,,
+cam7_0210a,5,0.2,02:10:00,4.067,80.5,102.1,,
+cam7_0210a,6,0.24,02:10:00,3.932,80.3,103.2,,
+cam7_0210a,7,0.28,02:10:00,5.132,80.7,106.5,,
+cam7_0210a,8,0.32,02:10:00,6.253,82.8,110.9,,
+cam7_0210a,9,0.36,02:10:00,5.329,84.5,112.9,,
+cam7_0210a,10,0.4,02:10:00,5.04,85.4,112.6,,
+cam7_0210a,11,0.44,02:10:00,3.776,86.1,111.5,,
+cam7_0210a,12,0.48,02:10:00,3.954,84.3,109.3,,
+cam7_0210a,13,0.52,02:10:00,2.95,83.5,108.2,,
+cam7_0210a,14,0.56,02:10:00,3.244,83.3,106.9,,
+cam7_0210a,15,0.6,02:10:00,4.1,83.8,105.5,,
+cam7_0210a,16,0.64,02:10:00,4.617,82.4,103.9,,
+cam7_0210a,17,0.68,02:10:00,2.912,81.4,104.0,,
+cam7_0210a,18,0.72,02:10:00,2.596,82.1,103.2,,
+cam7_0210a,19,0.76,02:10:00,2.746,82.1,100.9,,
+cam7_0210a,20,0.8,02:10:00,2.302,81.9,99.6,,
+cam7_0210a,21,0.84,02:10:00,1.581,82.7,99.6,,
+cam7_0210a,22,0.88,02:10:00,1.761,79.7,100.0,,
+cam7_0210a,23,0.92,02:10:00,1.678,80.6,100.5,,
+cam7_0210a,24,0.96,02:10:00,2.322,81.2,102.1,,
+cam7_0210a,25,1.0,02:10:00,2.402,82.0,103.7,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,26,1.04,02:10:00,2.743,81.8,105.3,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,27,1.08,02:10:00,3.641,82.5,108.4,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,28,1.12,02:10:00,3.088,84.4,109.5,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,29,1.16,02:10:00,2.675,83.7,108.3,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,30,1.2,02:10:00,2.011,82.4,107.5,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,31,1.24,02:10:00,1.413,82.1,107.1,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,32,1.28,02:10:00,1.442,82.0,106.6,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,33,1.32,02:10:00,1.13,82.4,106.0,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,34,1.36,02:10:00,1.473,81.9,105.4,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,35,1.4,02:10:00,1.317,82.1,104.6,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,36,1.44,02:10:00,1.605,81.7,104.2,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,37,1.48,02:10:00,1.406,82.6,104.5,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,38,1.52,02:10:00,1.945,81.8,105.6,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,39,1.56,02:10:00,2.132,81.9,107.3,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,40,1.6,02:10:00,2.541,81.7,109.4,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,41,1.64,02:10:00,2.263,81.2,110.4,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,42,1.68,02:10:00,2.863,81.9,109.9,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,43,1.72,02:10:00,2.282,81.8,108.8,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,44,1.76,02:10:00,2.411,82.4,107.4,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,45,1.8,02:10:00,2.835,83.5,104.9,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,46,1.84,02:10:00,3.217,82.1,102.1,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,47,1.88,02:10:00,2.132,83.6,100.3,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,48,1.92,02:10:00,1.941,83.6,99.1,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,49,1.96,02:10:00,1.954,84.6,97.6,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,50,2.0,02:10:00,2.987,85.1,96.2,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,51,2.04,02:10:00,1.867,83.6,95.3,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,52,2.08,02:10:00,2.067,83.5,95.3,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,53,2.12,02:10:00,2.395,84.8,96.4,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,54,2.16,02:10:00,3.408,84.4,98.9,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,55,2.2,02:10:00,3.647,85.9,101.1,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,56,2.24,02:10:00,3.348,85.9,103.1,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,57,2.28,02:10:00,2.888,86.4,104.9,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,58,2.32,02:10:00,2.554,84.4,105.9,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,59,2.36,02:10:00,2.208,85.3,107.4,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,60,2.4,02:10:00,2.358,85.4,109.0,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,61,2.44,02:10:00,1.694,85.9,110.3,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,62,2.48,02:10:00,2.186,85.8,111.5,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,63,2.52,02:10:00,2.045,86.6,112.1,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,64,2.56,02:10:00,2.115,86.8,111.9,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,65,2.6,02:10:00,1.993,88.8,111.9,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,66,2.64,02:10:00,2.305,88.0,112.8,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,67,2.68,02:10:00,2.281,89.3,113.6,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,68,2.72,02:10:00,2.163,89.5,114.3,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,69,2.76,02:10:00,1.359,89.2,114.7,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,70,2.8,02:10:00,1.431,89.0,114.6,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,71,2.84,02:10:00,1.163,89.7,114.6,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,72,2.88,02:10:00,1.407,89.0,114.6,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,73,2.92,02:10:00,1.439,88.2,114.9,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,74,2.96,02:10:00,2.9,88.1,116.9,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,75,3.0,02:10:00,3.266,87.9,119.1,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,76,3.04,02:10:00,3.545,88.6,121.3,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,77,3.08,02:10:00,4.441,87.5,124.4,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,78,3.12,02:10:00,6.04,86.6,129.4,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,79,3.16,02:10:00,5.341,89.2,133.8,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,80,3.2,02:10:00,4.189,88.3,136.1,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,81,3.24,02:10:00,3.198,91.0,135.0,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,82,3.28,02:10:00,5.855,90.7,130.3,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,83,3.32,02:10:00,6.873,90.6,123.7,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,84,3.36,02:10:00,4.77,89.7,120.9,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,85,3.4,02:10:00,2.936,89.3,120.9,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,86,3.44,02:10:00,2.712,90.0,120.5,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,87,3.48,02:10:00,1.89,90.2,119.7,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,88,3.52,02:10:00,2.37,90.3,119.0,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,89,3.56,02:10:00,2.168,90.4,118.1,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,90,3.6,02:10:00,2.81,90.2,116.5,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,91,3.64,02:10:00,2.583,90.8,114.9,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,92,3.68,02:10:00,3.024,90.9,113.6,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,93,3.72,02:10:00,2.428,91.0,113.1,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,94,3.76,02:10:00,2.831,91.5,113.6,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,95,3.8,02:10:00,3.232,91.1,114.9,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,96,3.84,02:10:00,4.033,91.6,117.1,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,97,3.88,02:10:00,3.711,90.5,119.5,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,98,3.92,02:10:00,4.008,90.7,121.4,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,99,3.96,02:10:00,3.542,90.4,122.5,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,100,4.0,02:10:00,4.392,80.2,123.6,yes,"figure with sack in fog/IR, no face detail"
+cam7_0210a,101,4.04,02:10:00,3.286,79.1,124.6,,
+cam7_0210a,102,4.08,02:10:00,3.826,84.1,125.7,,
+cam7_0210a,103,4.12,02:10:00,3.933,85.0,126.7,,
+cam7_0210a,104,4.16,02:10:00,4.373,83.9,127.7,,
+cam7_0210a,105,4.2,02:10:00,4.998,86.4,130.1,,
+cam7_0210a,106,4.24,02:10:00,5.195,86.4,132.7,,
+cam7_0210a,107,4.28,02:10:00,4.771,86.7,134.2,,
+cam7_0210a,108,4.32,02:10:00,4.691,83.9,134.7,,
+cam7_0210a,109,4.36,02:10:00,4.909,86.0,134.6,,
+cam7_0210a,110,4.4,02:10:00,5.098,85.7,135.1,,
+cam7_0210a,111,4.44,02:10:00,4.656,87.3,135.7,,
+cam7_0210a,112,4.48,02:10:00,4.669,86.8,136.3,,
+cam7_0210a,113,4.52,02:10:00,4.618,88.8,136.8,,
+cam7_0210a,114,4.56,02:10:00,4.174,88.8,136.8,,
+cam7_0210a,115,4.6,02:10:00,3.671,90.0,137.6,,
+cam7_0210a,116,4.64,02:10:00,4.436,88.3,136.5,,
+cam7_0210a,117,4.68,02:10:00,3.693,88.4,136.9,,
+cam7_0210a,118,4.72,02:10:00,4.166,90.6,134.5,,
+cam7_0210a,119,4.76,02:10:00,4.086,90.5,133.0,,
+cam7_0210a,120,4.8,02:10:00,4.765,88.3,133.0,,
+cam7_0210a,121,4.84,02:10:00,4.132,88.4,134.5,,
+cam7_0210a,122,4.88,02:10:00,4.064,87.1,133.6,,
+cam7_0210a,123,4.92,02:10:00,4.026,87.7,132.3,,
+cam7_0210a,124,4.96,02:10:00,3.883,88.2,132.3,,
+cam7_0210a,125,5.0,02:10:00,2.826,87.5,131.6,,
+cam7_0210a,126,5.04,02:10:00,3.739,88.1,130.8,,
+cam7_0210a,127,5.08,02:10:00,3.194,89.5,129.9,,
+cam7_0210a,128,5.12,02:10:00,3.335,89.3,129.2,,
+cam7_0210a,129,5.16,02:10:00,3.043,88.8,128.5,,
+cam7_0210a,130,5.2,02:10:00,2.8,89.0,128.1,,
+cam7_0210a,131,5.24,02:10:00,2.309,88.7,127.0,,
+cam7_0210a,132,5.28,02:10:00,2.868,88.7,125.8,,
+cam7_0210a,133,5.32,02:10:00,2.755,89.1,124.2,,
+cam7_0210a,134,5.36,02:10:00,2.798,89.2,123.5,,
+cam7_0210a,135,5.4,02:10:00,2.98,89.7,122.2,,
+cam7_0210a,136,5.44,02:10:00,3.316,89.0,121.6,,
+cam7_0210a,137,5.48,02:10:00,3.327,89.7,121.3,,
+cam7_0210a,138,5.52,02:10:00,3.326,89.1,120.5,,
+cam7_0210a,139,5.56,02:10:00,3.987,89.3,119.2,,
+cam7_0210a,140,5.6,02:10:00,3.839,88.3,118.6,,
+cam7_0210a,141,5.64,02:10:00,3.378,88.5,118.1,,
+cam7_0210a,142,5.68,02:10:00,3.459,87.8,117.4,,
+cam7_0210a,143,5.72,02:10:00,3.618,86.8,116.5,,
+cam7_0210a,144,5.76,02:10:00,3.768,86.5,115.6,,
+cam7_0210a,145,5.8,02:10:00,3.137,86.0,115.2,,
+cam7_0210a,146,5.84,02:10:00,2.927,86.9,114.7,,
+cam7_0210a,147,5.88,02:10:00,3.016,87.5,114.8,,
+cam7_0210a,148,5.92,02:10:00,3.383,88.5,114.8,,
+cam7_0210a,149,5.96,02:10:00,3.286,88.0,115.1,,
+cam7_0210a,150,6.0,02:10:00,3.871,82.7,115.7,,
+cam7_0210a,151,6.04,02:10:00,3.65,84.6,115.9,,
+cam7_0210a,152,6.08,02:10:00,3.699,84.7,116.2,,
+cam7_0210a,153,6.12,02:10:00,3.547,85.4,116.3,,
+cam7_0210a,154,6.16,02:10:00,3.838,87.6,116.4,,
+cam7_0210a,155,6.2,02:10:00,3.709,84.6,116.2,,
+cam7_0210a,156,6.24,02:10:00,4.233,83.9,115.7,,
+cam7_0210a,157,6.28,02:10:00,4.108,85.2,115.6,,
+cam7_0210a,158,6.32,02:10:00,4.107,86.6,115.6,,
+cam7_0210a,159,6.36,02:10:00,3.609,89.0,115.3,,
+cam7_0210a,160,6.4,02:10:00,3.942,87.6,113.4,,
+cam7_0210a,161,6.44,02:10:00,3.951,87.1,111.5,,
+cam7_0210a,162,6.48,02:10:00,3.868,87.2,109.7,,
+cam7_0210a,163,6.52,02:10:00,3.656,86.9,108.1,,
+cam7_0210a,164,6.56,02:10:00,4.136,86.5,106.2,,
+cam7_0210a,165,6.6,02:10:00,4.081,87.1,103.7,,
+cam7_0210a,166,6.64,02:10:00,4.554,85.6,101.1,,
+cam7_0210a,167,6.68,02:10:00,5.07,85.6,98.4,,
+cam7_0210a,168,6.72,02:10:00,5.453,83.7,95.9,,
+cam7_0210a,169,6.76,02:10:00,5.039,85.0,94.3,,
+cam7_0210a,170,6.8,02:10:00,4.788,85.2,92.9,,
+cam7_0210a,171,6.84,02:10:00,4.382,85.1,93.0,,
+cam7_0210a,172,6.88,02:10:00,5.587,85.3,95.0,,
+cam7_0210a,173,6.92,02:10:00,6.473,87.7,99.3,,
+cam7_0210a,174,6.96,02:10:00,4.971,86.2,101.2,,
+cam7_0210a,175,7.0,02:10:00,5.701,89.6,105.8,,
+cam7_0210a,176,7.04,02:10:00,5.112,89.6,108.4,,
+cam7_0210a,177,7.08,02:10:00,5.75,89.9,112.1,,
+cam7_0210a,178,7.12,02:10:00,5.613,90.3,114.0,,
+cam7_0210a,179,7.16,02:10:00,5.335,89.4,117.3,,
+cam7_0210a,180,7.2,02:10:00,5.671,92.1,121.2,,
+cam7_0210a,181,7.24,02:10:00,4.636,92.9,123.2,,
+cam7_0210a,182,7.28,02:10:00,4.462,92.6,125.0,,
+cam7_0210a,183,7.32,02:10:00,3.868,92.6,126.6,,
+cam7_0210a,184,7.36,02:10:00,3.714,91.5,127.9,,
+cam7_0210a,185,7.4,02:10:00,3.158,89.7,129.3,,
+cam7_0210a,186,7.44,02:10:00,3.268,90.5,130.4,,
+cam7_0210a,187,7.48,02:10:00,2.921,90.9,129.8,,
+cam7_0210a,188,7.52,02:10:00,3.718,90.9,128.3,,
+cam7_0210a,189,7.56,02:10:00,3.886,92.3,126.0,,
+cam7_0210a,190,7.6,02:10:00,3.978,90.2,123.9,,
+cam7_0210a,191,7.64,02:10:00,3.619,89.2,122.5,,
+cam7_0210a,192,7.68,02:10:00,3.997,90.6,121.7,,
+cam7_0210a,193,7.72,02:10:00,3.546,89.7,121.7,,
+cam7_0210a,194,7.76,02:10:00,4.147,89.9,123.0,,
+cam7_0210a,195,7.8,02:10:00,4.231,88.8,124.5,,
+cam7_0210a,196,7.84,02:10:00,4.335,89.2,125.8,,
+cam7_0210a,197,7.88,02:10:00,3.568,89.1,126.8,,
+cam7_0210a,198,7.92,02:10:00,2.958,89.4,126.5,,
+cam7_0210a,199,7.96,02:10:00,3.014,88.8,125.5,,
+cam7_0210a,200,8.0,02:10:00,4.162,77.4,123.3,,
+cam7_0210a,201,8.04,02:10:00,4.709,73.5,120.0,,
+cam7_0210a,202,8.08,02:10:00,4.711,73.9,117.7,,
+cam7_0210a,203,8.12,02:10:00,4.79,74.0,116.9,,
+cam7_0210a,204,8.16,02:10:00,4.706,74.0,116.8,,
+cam7_0210a,205,8.2,02:10:00,4.316,74.2,117.3,,
+cam7_0210a,206,8.24,02:10:00,4.366,76.1,118.7,,
+cam7_0210a,207,8.28,02:10:00,3.812,80.4,119.8,,
+cam7_0210a,208,8.32,02:10:00,4.251,79.2,121.3,,
+cam7_0210a,209,8.36,02:10:00,4.022,78.2,122.6,,
+cam7_0210a,210,8.4,02:10:00,4.475,77.8,123.8,,
+cam7_0210a,211,8.44,02:10:00,4.303,78.8,123.5,,
+cam7_0210a,212,8.48,02:10:00,5.633,79.4,122.2,,
+cam7_0210a,213,8.52,02:10:00,4.912,79.9,120.8,,
+cam7_0210a,214,8.56,02:10:00,5.136,79.6,119.8,,
+cam7_0210a,215,8.6,02:10:00,4.996,79.3,119.4,,
+cam7_0210a,216,8.64,02:10:00,4.711,80.6,119.6,,
+cam7_0210a,217,8.68,02:10:00,3.845,81.3,119.5,,
+cam7_0210a,218,8.72,02:10:00,3.676,81.7,119.9,,
+cam7_0210a,219,8.76,02:10:00,3.062,83.2,120.1,,
+cam7_0210a,220,8.8,02:10:00,3.43,82.1,120.7,,
+cam7_0210a,221,8.84,02:10:00,2.958,83.2,121.5,,
+cam7_0210a,222,8.88,02:10:00,3.354,81.9,122.7,,
+cam7_0210a,223,8.92,02:10:00,3.252,84.3,123.5,,
+cam7_0210a,224,8.96,02:10:00,4.044,83.2,124.6,,
+cam7_0210a,225,9.0,02:10:00,4.264,83.5,125.5,,
+cam7_0210a,226,9.04,02:10:00,4.396,83.0,125.9,,
+cam7_0210a,227,9.08,02:10:00,4.182,84.3,126.1,,
+cam7_0210a,228,9.12,02:10:00,4.065,85.7,126.1,,
+cam7_0210a,229,9.16,02:10:00,3.59,85.1,125.5,,
+cam7_0210a,230,9.2,02:10:00,3.574,86.9,125.3,,
+cam7_0210a,231,9.24,02:10:00,3.495,87.0,124.6,,
+cam7_0210a,232,9.28,02:10:00,4.289,85.8,124.8,,
+cam7_0210a,233,9.32,02:10:00,4.564,85.5,125.7,,
+cam7_0210a,234,9.36,02:10:00,4.672,83.4,126.6,,
+cam7_0210a,235,9.4,02:10:00,4.52,83.5,127.9,,
+cam7_0210a,236,9.44,02:10:00,4.596,84.4,128.5,,
+cam7_0210a,237,9.48,02:10:00,4.244,85.5,128.1,,
+cam7_0210a,238,9.52,02:10:00,4.909,84.5,126.7,,
+cam7_0210a,239,9.56,02:10:00,4.887,85.9,124.2,,
+cam7_0210a,240,9.6,02:10:00,4.756,85.2,122.6,,
+cam7_0210a,241,9.64,02:10:00,4.076,85.7,122.3,,
+cam7_0210a,242,9.68,02:10:00,4.379,84.0,121.5,,
+cam7_0210a,243,9.72,02:10:00,4.284,83.4,122.4,,
+cam7_0210a,244,9.76,02:10:00,4.932,83.6,123.6,,
+cam7_0210a,245,9.8,02:10:00,4.577,84.8,124.9,,
+cam7_0210b,0,0.0,02:10:28,0.0,87.5,123.6,,
+cam7_0210b,1,0.04,02:10:28,1.089,87.8,123.8,,
+cam7_0210b,2,0.08,02:10:28,1.215,87.3,123.8,,
+cam7_0210b,3,0.12,02:10:28,1.069,86.7,123.9,,
+cam7_0210b,4,0.16,02:10:28,1.198,86.8,124.1,,
+cam7_0210b,5,0.2,02:10:28,1.104,87.4,124.4,,
+cam7_0210b,6,0.24,02:10:28,1.328,87.9,124.7,,
+cam7_0210b,7,0.28,02:10:28,1.207,89.2,124.9,,
+cam7_0210b,8,0.32,02:10:28,1.318,88.9,124.8,,
+cam7_0210b,9,0.36,02:10:28,1.06,89.0,124.7,,
+cam7_0210b,10,0.4,02:10:28,1.116,89.6,124.7,,
+cam7_0210b,11,0.44,02:10:28,0.883,90.1,124.7,,
+cam7_0210b,12,0.48,02:10:28,1.021,89.1,124.8,,
+cam7_0210b,13,0.52,02:10:28,0.898,88.9,124.8,,
+cam7_0210b,14,0.56,02:10:28,1.128,89.0,124.9,,
+cam7_0210b,15,0.6,02:10:28,1.0,89.4,124.4,,
+cam7_0210b,16,0.64,02:10:28,1.055,90.1,124.2,,
+cam7_0210b,17,0.68,02:10:28,0.913,90.4,124.0,,
+cam7_0210b,18,0.72,02:10:28,1.053,90.5,123.9,,
+cam7_0210b,19,0.76,02:10:28,0.846,91.2,124.0,,
+cam7_0210b,20,0.8,02:10:28,1.112,90.9,124.1,,
+cam7_0210b,21,0.84,02:10:28,1.133,90.9,124.2,,
+cam7_0210b,22,0.88,02:10:28,1.275,91.1,124.4,,
+cam7_0210b,23,0.92,02:10:28,1.063,90.7,124.7,,
+cam7_0210b,24,0.96,02:10:28,1.204,91.7,124.9,,
+cam7_0210b,25,1.0,02:10:28,1.04,92.4,125.0,,
+cam7_0210b,26,1.04,02:10:28,1.162,92.6,125.1,,
+cam7_0210b,27,1.08,02:10:28,1.108,91.0,125.3,,
+cam7_0210b,28,1.12,02:10:28,1.286,90.8,125.4,,
+cam7_0210b,29,1.16,02:10:28,1.2,91.2,125.5,,
+cam7_0210b,30,1.2,02:10:28,1.63,90.5,125.5,,
+cam7_0210b,31,1.24,02:10:28,1.019,89.9,125.4,,
+cam7_0210b,32,1.28,02:10:28,1.175,89.7,125.0,,
+cam7_0210b,33,1.32,02:10:28,1.003,89.0,124.7,,
+cam7_0210b,34,1.36,02:10:28,1.142,89.5,124.5,,
+cam7_0210b,35,1.4,02:10:28,0.962,90.0,124.4,,
+cam7_0210b,36,1.44,02:10:28,1.012,89.6,124.4,,
+cam7_0210b,37,1.48,02:10:28,0.918,89.5,124.4,,
+cam7_0210b,38,1.52,02:10:28,1.141,88.8,124.2,,
+cam7_0210b,39,1.56,02:10:28,1.116,89.1,123.9,,
+cam7_0210b,40,1.6,02:10:28,1.736,89.3,123.1,,
+cam7_0210b,41,1.64,02:10:28,2.705,90.3,121.1,,
+cam7_0210b,42,1.68,02:10:28,3.7,90.8,118.2,,
+cam7_0210b,43,1.72,02:10:28,4.14,91.3,114.8,,
+cam7_0210b,44,1.76,02:10:28,4.78,91.2,110.5,,
+cam7_0210b,45,1.8,02:10:28,5.715,91.8,105.2,,
+cam7_0210b,46,1.84,02:10:28,5.794,92.6,100.1,,
+cam7_0210b,47,1.88,02:10:28,5.064,95.4,95.7,,
+cam7_0210b,48,1.92,02:10:28,3.385,94.8,94.7,,
+cam7_0210b,49,1.96,02:10:28,2.831,96.0,94.0,,
+cam7_0210b,50,2.0,02:10:28,2.803,97.5,94.5,,
+cam7_0210b,51,2.04,02:10:28,2.546,98.8,94.8,,
+cam7_0210b,52,2.08,02:10:28,2.963,94.9,93.6,,
+cam7_0210b,53,2.12,02:10:28,3.181,95.9,95.9,,
+cam7_0210b,54,2.16,02:10:28,3.231,96.0,97.8,,
+cam7_0210b,55,2.2,02:10:28,2.876,95.5,98.8,,
+cam7_0210b,56,2.24,02:10:28,4.804,96.2,102.6,,
+cam7_0210b,57,2.28,02:10:28,5.973,97.7,107.6,,
+cam7_0210b,58,2.32,02:10:28,5.908,97.7,112.4,,
+cam7_0210b,59,2.36,02:10:28,4.693,100.3,115.6,,
+cam7_0210b,60,2.4,02:10:28,5.705,100.8,119.9,,
+cam7_0210b,61,2.44,02:10:28,4.979,102.8,122.8,,
+cam7_0210b,62,2.48,02:10:28,4.358,102.8,124.5,,
+cam7_0210b,63,2.52,02:10:28,3.637,104.3,126.3,,
+cam7_0210b,64,2.56,02:10:28,4.095,103.5,128.3,,
+cam7_0210b,65,2.6,02:10:28,4.101,101.9,130.2,,
+cam7_0210b,66,2.64,02:10:28,4.287,101.3,132.2,,
+cam7_0210b,67,2.68,02:10:28,4.162,98.9,132.8,,
+cam7_0210b,68,2.72,02:10:28,4.108,98.5,132.6,,
+cam7_0210b,69,2.76,02:10:28,3.842,97.2,130.9,,
+cam7_0210b,70,2.8,02:10:28,3.859,96.8,128.9,,
+cam7_0210b,71,2.84,02:10:28,3.724,94.7,126.5,,
+cam7_0210b,72,2.88,02:10:28,3.719,94.1,124.9,,
+cam7_0210b,73,2.92,02:10:28,3.72,92.1,123.0,,
+cam7_0210b,74,2.96,02:10:28,4.731,92.0,119.8,,
+cam7_0210b,75,3.0,02:10:28,4.64,89.7,116.5,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,76,3.04,02:10:28,4.85,89.9,112.9,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,77,3.08,02:10:28,4.789,89.5,109.1,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,78,3.12,02:10:28,5.759,88.0,104.6,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,79,3.16,02:10:28,6.127,84.1,99.6,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,80,3.2,02:10:28,6.374,84.4,94.7,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,81,3.24,02:10:28,4.354,82.5,92.7,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,82,3.28,02:10:28,4.027,83.3,91.0,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,83,3.32,02:10:28,3.637,83.2,89.3,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,84,3.36,02:10:28,3.551,83.3,88.5,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,85,3.4,02:10:28,3.526,85.8,87.5,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,86,3.44,02:10:28,3.633,86.5,86.4,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,87,3.48,02:10:28,3.715,88.8,84.3,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,88,3.52,02:10:28,3.463,89.0,83.7,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,89,3.56,02:10:28,3.708,89.6,84.2,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,90,3.6,02:10:28,4.497,91.6,86.8,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,91,3.64,02:10:28,3.557,92.7,86.8,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,92,3.68,02:10:28,5.472,93.4,89.4,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,93,3.72,02:10:28,3.667,94.3,89.2,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,94,3.76,02:10:28,4.853,94.5,93.4,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,95,3.8,02:10:28,4.968,96.2,98.1,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,96,3.84,02:10:28,3.253,95.9,99.9,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,97,3.88,02:10:28,2.966,98.0,102.4,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,98,3.92,02:10:28,3.005,97.7,104.4,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,99,3.96,02:10:28,2.062,98.8,105.1,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,100,4.0,02:10:28,2.499,99.2,106.3,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,101,4.04,02:10:28,2.771,97.1,108.1,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,102,4.08,02:10:28,3.434,98.1,110.4,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,103,4.12,02:10:28,3.098,98.3,112.2,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,104,4.16,02:10:28,3.501,98.0,113.3,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,105,4.2,02:10:28,3.006,98.7,112.9,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,106,4.24,02:10:28,3.572,97.7,112.0,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,107,4.28,02:10:28,3.321,98.3,112.3,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,108,4.32,02:10:28,3.254,98.5,113.3,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,109,4.36,02:10:28,2.346,97.3,113.7,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,110,4.4,02:10:28,2.226,97.2,114.1,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,111,4.44,02:10:28,1.719,96.8,114.3,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,112,4.48,02:10:28,2.156,97.1,115.0,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,113,4.52,02:10:28,1.93,97.7,115.9,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,114,4.56,02:10:28,2.166,97.3,116.7,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,115,4.6,02:10:28,1.827,97.5,116.9,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,116,4.64,02:10:28,2.067,97.6,116.7,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,117,4.68,02:10:28,1.825,97.1,116.5,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,118,4.72,02:10:28,2.201,97.7,116.3,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,119,4.76,02:10:28,2.189,97.1,115.6,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,120,4.8,02:10:28,2.833,97.2,114.6,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,121,4.84,02:10:28,2.577,96.4,113.5,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,122,4.88,02:10:28,2.736,96.4,112.6,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,123,4.92,02:10:28,2.35,95.9,112.0,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,124,4.96,02:10:28,2.685,95.6,111.6,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,125,5.0,02:10:28,2.583,95.5,111.2,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,126,5.04,02:10:28,2.997,93.8,110.3,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,127,5.08,02:10:28,2.673,93.8,109.9,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,128,5.12,02:10:28,2.971,94.0,110.0,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,129,5.16,02:10:28,2.92,94.4,110.3,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,130,5.2,02:10:28,3.906,84.7,111.0,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,131,5.24,02:10:28,3.462,87.4,111.7,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,132,5.28,02:10:28,3.889,86.3,112.3,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,133,5.32,02:10:28,3.755,88.2,112.6,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,134,5.36,02:10:28,4.091,89.3,112.8,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,135,5.4,02:10:28,3.634,87.0,112.8,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,136,5.44,02:10:28,3.613,87.5,113.0,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,137,5.48,02:10:28,3.094,89.6,113.4,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,138,5.52,02:10:28,3.597,88.7,114.7,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,139,5.56,02:10:28,3.503,90.7,115.8,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,140,5.6,02:10:28,4.092,90.1,117.4,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,141,5.64,02:10:28,4.188,92.5,119.4,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,142,5.68,02:10:28,4.746,91.6,121.5,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,143,5.72,02:10:28,5.14,93.8,123.9,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,144,5.76,02:10:28,5.996,93.7,126.4,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,145,5.8,02:10:28,6.619,91.5,130.1,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,146,5.84,02:10:28,8.396,92.1,134.7,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,147,5.88,02:10:28,9.102,91.3,138.3,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,148,5.92,02:10:28,8.761,92.1,139.0,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,149,5.96,02:10:28,7.751,91.2,136.3,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,150,6.0,02:10:28,7.783,88.3,131.1,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,151,6.04,02:10:28,6.669,87.3,126.0,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,152,6.08,02:10:28,6.299,87.3,121.5,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,153,6.12,02:10:28,4.72,86.3,118.6,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,154,6.16,02:10:28,4.924,88.6,115.8,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,155,6.2,02:10:28,4.23,91.6,115.6,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,156,6.24,02:10:28,4.77,92.3,116.7,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,157,6.28,02:10:28,4.787,96.0,118.3,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,158,6.32,02:10:28,5.614,96.0,120.8,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,159,6.36,02:10:28,5.634,95.3,123.8,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,160,6.4,02:10:28,5.876,94.3,126.3,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,161,6.44,02:10:28,5.195,90.5,126.1,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,162,6.48,02:10:28,5.298,90.0,125.3,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,163,6.52,02:10:28,5.254,88.5,123.5,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,164,6.56,02:10:28,5.59,87.6,120.3,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,165,6.6,02:10:28,5.391,86.3,116.5,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,166,6.64,02:10:28,5.259,84.9,114.1,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,167,6.68,02:10:28,4.264,84.7,113.8,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,168,6.72,02:10:28,4.381,84.6,113.9,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,169,6.76,02:10:28,4.218,85.0,113.7,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,170,6.8,02:10:28,4.276,85.5,113.4,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,171,6.84,02:10:28,3.83,86.6,112.8,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,172,6.88,02:10:28,4.294,85.5,111.4,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,173,6.92,02:10:28,3.701,85.7,110.3,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,174,6.96,02:10:28,3.438,85.2,109.3,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,175,7.0,02:10:28,3.124,85.6,108.2,yes,"figure facing camera direction in fog/IR, no face detail"
+cam7_0210b,176,7.04,02:10:28,3.278,87.5,107.4,,
+cam7_0210b,177,7.08,02:10:28,3.091,87.2,106.6,,
+cam7_0210b,178,7.12,02:10:28,3.475,88.7,106.2,,
+cam7_0210b,179,7.16,02:10:28,2.963,88.9,106.1,,
+cam7_0210b,180,7.2,02:10:28,3.685,78.0,106.5,,
+cam7_0210b,181,7.24,02:10:28,3.443,80.2,107.4,,
+cam7_0210b,182,7.28,02:10:28,4.075,78.5,109.0,,
+cam7_0210b,183,7.32,02:10:28,3.784,77.4,110.0,,
+cam7_0210b,184,7.36,02:10:28,4.183,78.3,110.8,,
+cam7_0210b,185,7.4,02:10:28,3.73,80.3,111.0,,
+cam7_0210b,186,7.44,02:10:28,4.046,79.7,110.8,,
+cam7_0210b,187,7.48,02:10:28,3.426,80.2,110.2,,
+cam7_0210b,188,7.52,02:10:28,4.056,79.2,109.4,,
+cam7_0210b,189,7.56,02:10:28,3.67,78.0,108.8,,
+cam7_0210b,190,7.6,02:10:28,3.971,80.0,108.6,,
+cam7_0210b,191,7.64,02:10:28,3.545,80.3,108.8,,
+cam7_0210b,192,7.68,02:10:28,3.963,80.5,109.3,,
+cam7_0210b,193,7.72,02:10:28,4.4,81.8,109.8,,
+cam7_0210b,194,7.76,02:10:28,4.84,80.2,109.4,,
+cam7_0210b,195,7.8,02:10:28,4.695,83.1,108.4,,
+cam7_0210b,196,7.84,02:10:28,4.737,81.3,106.9,,
+cam7_0210b,197,7.88,02:10:28,4.19,80.9,105.3,,
+cam7_0210b,198,7.92,02:10:28,4.01,81.4,104.3,,
+cam7_0210b,199,7.96,02:10:28,3.44,83.6,104.3,,
+cam7_0210b,200,8.0,02:10:28,3.768,83.2,104.9,,
+cam7_0210b,201,8.04,02:10:28,3.777,82.7,106.4,,
+cam7_0210b,202,8.08,02:10:28,4.063,81.3,107.8,,
+cam7_0210b,203,8.12,02:10:28,3.406,81.9,108.4,,
+cam7_0210b,204,8.16,02:10:28,3.316,82.0,109.4,,
+cam7_0210b,205,8.2,02:10:28,2.814,83.8,109.5,,
+cam7_0210b,206,8.24,02:10:28,3.053,83.2,110.2,,
+cam7_0210b,207,8.28,02:10:28,2.702,84.5,110.0,,
+cam7_0210b,208,8.32,02:10:28,2.72,84.3,109.6,,
+cam7_0210b,209,8.36,02:10:28,2.526,84.6,109.1,,
+cam7_0210b,210,8.4,02:10:28,3.276,83.8,107.7,,
+cam7_0210b,211,8.44,02:10:28,3.206,83.3,106.4,,
+cam7_0210b,212,8.48,02:10:28,3.426,83.5,105.2,,
+cam7_0210b,213,8.52,02:10:28,3.411,83.9,103.7,,
+cam7_0210b,214,8.56,02:10:28,3.345,83.7,103.7,,
+cam7_0210b,215,8.6,02:10:28,3.141,84.0,103.7,,
+cam7_0210b,216,8.64,02:10:28,3.816,83.6,103.8,,
+cam7_0210b,217,8.68,02:10:28,3.896,83.3,104.5,,
+cam7_0210b,218,8.72,02:10:28,4.098,83.9,104.9,,
+cam7_0210b,219,8.76,02:10:28,3.612,84.0,104.6,,
+cam7_0210b,220,8.8,02:10:28,4.311,83.5,105.2,,
+cam7_0210b,221,8.84,02:10:28,4.287,83.8,105.0,,
+cam7_0210b,222,8.88,02:10:28,4.339,85.4,104.4,,
+cam7_0210b,223,8.92,02:10:28,3.663,85.5,104.3,,
+cam7_0210b,224,8.96,02:10:28,4.045,85.1,103.6,,
+cam7_0210b,225,9.0,02:10:28,3.67,85.1,103.0,,
+cam7_0210b,226,9.04,02:10:28,3.775,85.8,102.8,,
+cam7_0210b,227,9.08,02:10:28,3.401,86.7,102.7,,
+cam7_0210b,228,9.12,02:10:28,3.735,86.5,102.9,,
+cam7_0210b,229,9.16,02:10:28,3.529,86.8,103.4,,
+cam7_0210b,230,9.2,02:10:28,4.523,79.4,104.0,,
+cam7_0210b,231,9.24,02:10:28,3.549,79.6,104.1,,
+cam7_0210b,232,9.28,02:10:28,3.768,79.1,105.0,,
+cam7_0210b,233,9.32,02:10:28,3.694,77.9,105.2,,
+cam7_0210b,234,9.36,02:10:28,3.811,80.1,105.2,,
+cam7_0210b,235,9.4,02:10:28,3.346,81.1,105.2,,
+cam7_0210b,236,9.44,02:10:28,3.711,81.2,104.9,,
+cam7_0210b,237,9.48,02:10:28,3.257,80.7,104.9,,
+cam7_0210b,238,9.52,02:10:28,3.434,80.6,104.9,,
+cam7_0210b,239,9.56,02:10:28,2.963,81.6,104.6,,
+cam7_0210b,240,9.6,02:10:28,3.03,81.5,104.5,,
+cam7_0210b,241,9.64,02:10:28,2.639,83.0,104.7,,
+cam7_0210b,242,9.68,02:10:28,2.911,82.8,104.8,,
+cam7_0210b,243,9.72,02:10:28,2.617,81.4,105.1,,
+cam7_0210b,244,9.76,02:10:28,2.916,81.3,105.7,,
+cam7_0210b,245,9.8,02:10:28,2.398,82.4,106.1,,
+cam7_0210b,246,9.84,02:10:28,2.506,82.5,106.6,,
+cam7_0210b,247,9.88,02:10:28,2.175,83.2,107.5,,
+cam7_0210b,248,9.92,02:10:28,2.657,83.0,108.6,,
+cam7_0210b,249,9.96,02:10:28,2.464,83.4,109.7,,
+cam7_0210b,250,10.0,02:10:28,2.679,83.6,110.2,,
+cam7_0210b,251,10.04,02:10:28,2.397,84.0,110.5,,
+cam7_0210b,252,10.08,02:10:28,2.508,83.8,110.7,,
+cam7_0210b,253,10.12,02:10:28,2.09,83.2,111.2,,
+cam7_0210b,254,10.16,02:10:28,2.427,83.9,111.6,,
+cam7_0210b,255,10.2,02:10:28,2.231,84.7,112.1,,
+cam7_0210b,256,10.24,02:10:28,2.363,85.2,112.2,,
+cam7_0210b,257,10.28,02:10:28,1.891,85.4,112.4,,
+cam7_0210b,258,10.32,02:10:28,2.191,85.4,111.9,,
+cam7_0210b,259,10.36,02:10:28,2.122,86.0,111.4,,
+cam7_0210b,260,10.4,02:10:28,2.233,86.2,110.5,,
+cam7_0210b,261,10.44,02:10:28,1.693,86.4,110.1,,
+cam7_0210b,262,10.48,02:10:28,1.753,86.3,109.8,,
+cam7_0210b,263,10.52,02:10:28,1.456,85.8,109.8,,
+cam7_0210b,264,10.56,02:10:28,1.812,86.0,109.9,,
+cam7_0210b,265,10.6,02:10:28,1.573,85.9,110.2,,
+cam7_0210b,266,10.64,02:10:28,1.889,85.5,110.7,,
+cam7_0210b,267,10.68,02:10:28,1.504,86.0,111.3,,
+cam7_0210b,268,10.72,02:10:28,1.847,85.5,111.9,,
+cam7_0210b,269,10.76,02:10:28,1.444,85.7,112.3,,
+cam7_0210b,270,10.8,02:10:28,1.638,86.1,112.5,,
+cam7_0210b,271,10.84,02:10:28,1.289,86.8,112.4,,
+cam7_0210b,272,10.88,02:10:28,1.519,86.6,112.8,,
+cam7_0210b,273,10.92,02:10:28,1.454,86.8,113.4,,
+cam7_0210b,274,10.96,02:10:28,1.942,87.6,114.2,,
+cam7_0210b,275,11.0,02:10:28,1.747,87.7,114.7,,
+cam7_0210b,276,11.04,02:10:28,1.802,87.3,114.9,,
+cam7_0210b,277,11.08,02:10:28,1.352,85.1,115.1,,
+cam7_0210b,278,11.12,02:10:28,1.485,85.2,115.3,,
+cam7_0210b,279,11.16,02:10:28,1.444,86.1,115.9,,
+cam7_0210b,280,11.2,02:10:28,2.249,80.6,116.4,,
+cam7_0210b,281,11.24,02:10:28,1.52,81.4,116.8,,
+cam7_0210b,282,11.28,02:10:28,1.745,81.2,116.7,,
+cam7_0210b,283,11.32,02:10:28,1.549,79.5,116.4,,
+cam7_0210b,284,11.36,02:10:28,1.819,79.1,116.2,,
+cam7_0210b,285,11.4,02:10:28,1.399,82.6,115.8,,
+cam7_0210b,286,11.44,02:10:28,1.456,81.9,115.7,,
+cam7_0210b,287,11.48,02:10:28,1.442,81.3,115.9,,
+cam7_0210b,288,11.52,02:10:28,2.188,81.4,116.4,,
+cam7_0210b,289,11.56,02:10:28,2.315,83.4,117.4,,
+cam7_0210b,290,11.6,02:10:28,3.167,84.3,118.8,,
+cam7_0210b,291,11.64,02:10:28,2.802,83.3,119.1,,
+cam7_0210b,292,11.68,02:10:28,2.671,84.9,119.5,,
+cam7_0210b,293,11.72,02:10:28,2.75,85.4,120.8,,
+cam7_0210b,294,11.76,02:10:28,3.305,85.3,122.6,,
+cam7_0210b,295,11.8,02:10:28,3.238,85.1,123.9,,
+cam7_0210b,296,11.84,02:10:28,3.422,84.8,124.0,,
+cam7_0210b,297,11.88,02:10:28,3.369,85.3,124.2,,
+cam7_0210b,298,11.92,02:10:28,3.703,86.2,123.2,,
+cam7_0210b,299,11.96,02:10:28,3.296,86.0,121.4,,
