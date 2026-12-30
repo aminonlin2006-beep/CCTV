@@ -5,3 +5,4 @@ _tmp*/
 pipeline/output/
 *.dav
 __pycache__/
+.raw_dav/
