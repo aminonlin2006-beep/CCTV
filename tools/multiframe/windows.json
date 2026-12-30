@@ -1,0 +1,13 @@
+{
+ "_note": "Full-frame pixel boxes [x0,y0,x1,y1] in the reference frame of each window, read by eye on the raw frame. visible: open | partial | occluded.",
+ "_occluders": "Frames are rejected by eye when a hand, torch or pole newly covers the head; reasons are listed per window.",
+ "M": {"ref": 186, "range": [168, 206], "osd": "01:56:37", "head": [[990,752],[1050,752],[1056,790],[1050,815],[1036,822],[1030,834],[1018,836],[1000,820],[985,800]],
+  "hand_reject": {},
+  "roi": {"face": [1012,793,1052,836,"partial"], "ear": [1012,794,1031,812,"partial"], "nose": [1039,800,1051,816,"open"], "moustache": [1036,814,1048,820,"occluded"], "mouth": [1030,816,1050,828,"occluded"], "hand": [1030,815,1068,850,"open"], "hat": [986,752,1051,800,"open"]}},
+ "L": {"ref": 176, "range": [168, 186], "osd": "01:56:36", "head": [[985,755],[1046,770],[1050,795],[1046,812],[1036,822],[1024,826],[1005,815],[985,802]],
+  "hand_reject": {},
+  "roi": {"face": [1008,790,1047,828,"open"], "ear": [1012,792,1031,808,"partial"], "nose": [1037,796,1047,813,"open"], "moustache": [1034,811,1043,818,"partial"], "mouth": [1030,814,1042,824,"partial"], "hand": [1046,820,1074,846,"open"], "hat": [986,752,1047,798,"open"]}},
+ "P": {"ref": 103, "range": [94, 112], "osd": "01:56:34", "head": [[990,745],[1050,762],[1058,795],[1050,803],[1049,816],[1030,826],[995,806],[985,790]],
+  "hand_reject": {"105": "hand enters the mouth", "106": "hand on mouth", "107": "hand on mouth", "108": "hand on mouth", "109": "hand on mouth", "110": "hand on mouth", "111": "hand on mouth", "112": "hand on mouth"},
+  "roi": {"face": [1008,775,1055,828,"partial"], "ear": [1009,787,1026,806,"partial"], "nose": [1040,781,1055,802,"open"], "moustache": [1037,800,1050,808,"partial"], "mouth": [1036,804,1052,815,"occluded"], "hand": [1045,825,1070,840,"partial"], "hat": [988,742,1052,792,"open"]}}
+}
