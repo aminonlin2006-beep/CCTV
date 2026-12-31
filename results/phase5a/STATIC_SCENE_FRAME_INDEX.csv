@@ -1,0 +1,4 @@
+source,range,lighting,class,note
+cam3_01-50_01-55.dav,70-250s,lamp,CCTV_EMPTY_SCENE_POST,empty after lamp on
+cam3_01-55_02-00.dav,0-120s,lamp,CCTV_EMPTY_SCENE_POST,before lens covered ~130s
+cam3_01-50_01-55.dav,0-17s,camera LED,CCTV_CAMERA_LED_PRE,pre-adjustment

@@ -1,0 +1,25 @@
+{
+  "model": "DH-HAC-HFW1209CMP-A-LED",
+  "sensor": "1/2.8in CMOS",
+  "sensor_chip": "UNVERIFIED candidates IMX307 / OS02G10",
+  "output": [
+    1920,
+    1080
+  ],
+  "lens_mm": 3.6,
+  "aperture": "F1.6",
+  "fov_deg": {
+    "h": 86.9,
+    "v": 46.3,
+    "d": 103.6
+  },
+  "fx_px_est": 1013,
+  "fy_px_est": 1263,
+  "distortion": "barrel, uncalibrated exact coefficients",
+  "psf_sigma_px_measured": 0.85,
+  "noise_sigma": {
+    "led": 3.42,
+    "lamp": 2.79
+  },
+  "smart_light": "warm LED 20m nominal"
+}

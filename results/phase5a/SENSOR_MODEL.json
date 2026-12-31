@@ -1,0 +1,10 @@
+{
+  "sensor": "1/2.8in CMOS",
+  "chip": "UNVERIFIED IMX307/OS02G10 candidates",
+  "pixel_um_est": [
+    2.8,
+    2.9
+  ],
+  "bayer": "RGGB assumed",
+  "rolling_shutter": true
+}
