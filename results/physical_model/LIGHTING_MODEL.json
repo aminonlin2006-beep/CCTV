@@ -1,0 +1,20 @@
+{
+  "lamp": {
+    "brand": "Dena Noor",
+    "type": "LED SMD bulb",
+    "power_w": 12,
+    "color": "moonlight",
+    "cct_k_est": [
+      6000,
+      6500
+    ],
+    "distance_from_camera_m_est": 2.0,
+    "below_ceiling_m_est": 0.5
+  },
+  "states": [
+    "camera LED, lamp off",
+    "lamp on, blue cast, auto exposure changed"
+  ],
+  "shadow_ratio_measured": 0.779,
+  "illumination_field": "from empty-scene background plate, gaussian sigma 60"
+}
