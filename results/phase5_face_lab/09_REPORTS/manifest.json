@@ -1,0 +1,82 @@
+{
+  "targets": {
+    "A_f100": {
+      "frame": 100,
+      "window": [
+        92,
+        108
+      ],
+      "used": 17,
+      "rejected": [],
+      "psnr_classical_vs_source": 13.69,
+      "psnr_ecc_vs_classical": 27.51,
+      "psnr_gfpgan_vs_ecc": 18.75,
+      "psnr_span_vs_ecc": 22.15,
+      "seconds": 19.1
+    },
+    "B_f185": {
+      "frame": 185,
+      "window": [
+        165,
+        192
+      ],
+      "used": 28,
+      "rejected": [],
+      "psnr_classical_vs_source": 13.96,
+      "psnr_ecc_vs_classical": 26.06,
+      "psnr_gfpgan_vs_ecc": 19.1,
+      "psnr_span_vs_ecc": 22.52,
+      "seconds": 20.4
+    },
+    "C_f200": {
+      "frame": 200,
+      "window": [
+        188,
+        212
+      ],
+      "used": 25,
+      "rejected": [],
+      "psnr_classical_vs_source": 13.89,
+      "psnr_ecc_vs_classical": 24.92,
+      "psnr_gfpgan_vs_ecc": 19.03,
+      "psnr_span_vs_ecc": 22.62,
+      "seconds": 19.1
+    },
+    "REF_f115": {
+      "frame": 115,
+      "window": [
+        100,
+        122
+      ],
+      "used": 23,
+      "rejected": [],
+      "psnr_classical_vs_source": 19.86,
+      "psnr_ecc_vs_classical": 18.09,
+      "psnr_gfpgan_vs_ecc": 27.18,
+      "psnr_span_vs_ecc": 33.15,
+      "seconds": 21.2
+    }
+  },
+  "env": {
+    "cpu": 4,
+    "ram_gb": 7.8,
+    "gpu": null
+  },
+  "not_run": [
+    "CodeFormer",
+    "RestoreFormer++",
+    "GPEN",
+    "VQFR",
+    "BasicVSR++",
+    "RVRT",
+    "RealBasicVSR",
+    "RAFT",
+    "HAT",
+    "DiffBIR/diffusion",
+    "BM3D"
+  ],
+  "synthetic": {
+    "bicubic_psnr_vs_ref": 20.13,
+    "classical_psnr_vs_ref": 17.67
+  }
+}
